@@ -356,6 +356,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Staatsballett Berlin",
+  "title": "The Nutcracker",
+  "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html",
+  "opens": "2026-11-29",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Volksbühne",
   "title": "Alles Glück der Welt",
   "url": "https://www.volksbuehne-berlin.de/en/productions/vb04-alles-glueck-der-welt/20261130-1930/",
@@ -1229,14 +1237,6 @@
   "title": "2020",
   "url": "https://www.berlinerfestspiele.de/en/performing-arts-season/programm/2026/spielplan/2020",
   "opens": "2027-01-15",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsballett Berlin",
-  "title": "The Nutcracker",
-  "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-nussknacker-en/348.html",
-  "opens": "2027-01-16",
   "aliases": []
  },
  {
