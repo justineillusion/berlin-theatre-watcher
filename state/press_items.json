@@ -1,18 +1,10 @@
 [
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "Disrupt the Default: Translating Experience",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/disrupt-the-default-translating-experience/20261128-1900/",
-  "opens": "2026-11-28",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "English Theatre Berlin",
   "title": "It’s Gonna Rain",
   "url": "https://www.etberlin.de/production/its-gonna-rain/",
-  "opens": "2026-11-28",
+  "opens": "2026-11-29",
   "aliases": []
  },
  {
@@ -43,7 +35,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Twelfth Night (Was ihr wollt)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/twelfth-night-was-ihr-wollt",
+  "url": "https://www.berliner-ensemble.de/en/production/twelfth-night-was-ihr-wollt",
   "opens": "2026-12-08",
   "aliases": [
    "Twelfth Night",
@@ -102,7 +94,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "De Profundis",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/de-profundis",
+  "url": "https://www.berliner-ensemble.de/en/production/de-profundis",
   "opens": "2027-01-09",
   "aliases": []
  },
@@ -318,85 +310,8 @@
   "kind": "expo",
   "venue": "Hamburger Bahnhof",
   "title": "Sophie Calle",
-  "url": "",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/sophie-calle/",
   "opens": "2026-11-13",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Rome with Kirill Petrenko and Ottorino Respighi",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57063/",
-  "opens": "2026-11-26",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "HAU Hebbel am Ufer",
-  "title": "Piece of Changes",
-  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/isabelle-schad-piece-of-changes/",
-  "opens": "2026-11-28",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Chamäleon Berlin",
-  "title": "Kintsugi",
-  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-11-28",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Der Liebling (Darling)",
-  "url": "https://www.deutschestheater.de/en/program/productions/der-liebling",
-  "opens": "2026-11-28",
-  "aliases": [
-   "Der Liebling",
-   "Darling"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Sophiensæle",
-  "title": "Simone Dede Ayivi & Kompliz*innen: Schwarze Leute – Reclaiming Memories",
-  "url": "https://sophiensaele.com/en/stueck/schwarze-leute-reclaiming-memories",
-  "opens": "2026-11-28",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Sophiensæle",
-  "title": "markus&markustheaterkollektiv: Die Brieffreundschaft II",
-  "url": "https://sophiensaele.com/en/stueck/die-brieffreundschaft-ii",
-  "opens": "2026-11-28",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "The Magic Flute",
-  "url": "https://deutscheoperberlin.de/en_EN/production/the-magic-flute.1385471",
-  "opens": "2026-11-28",
-  "aliases": [
-   "Die Zauberflöte"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "CAVA (Record Release Day 2) & Catch As Catch Can",
-  "url": "https://www.schokoladen-mitte.de/#e20261128",
-  "opens": "2026-11-28",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Urban Spree",
-  "title": "Banda Entopica",
-  "url": "https://www.urbanspree.com/program/concerts/banda-entopica-urban-spree-berlin.html",
-  "opens": "2026-11-28",
   "aliases": []
  },
  {
@@ -409,17 +324,33 @@
  },
  {
   "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Rosa L.",
-  "url": "https://www.deutschestheater.de/en/program/productions/rosa-l",
+  "venue": "HAU Hebbel am Ufer",
+  "title": "Piece of Changes",
+  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/isabelle-schad-piece-of-changes/",
   "opens": "2026-11-29",
   "aliases": []
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Die Zauberflöte",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/die-zauberfloete.15/",
+  "venue": "Chamäleon Berlin",
+  "title": "Kintsugi",
+  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
+  "opens": "2026-11-29",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Simone Dede Ayivi & Kompliz*innen: Schwarze Leute – Reclaiming Memories",
+  "url": "https://sophiensaele.com/en/stueck/schwarze-leute-reclaiming-memories",
+  "opens": "2026-11-29",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "markus&markustheaterkollektiv: Die Brieffreundschaft II",
+  "url": "https://sophiensaele.com/en/stueck/die-brieffreundschaft-ii",
   "opens": "2026-11-29",
   "aliases": []
  },
@@ -502,6 +433,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Die Zauberflöte",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/die-zauberfloete.15/",
+  "opens": "2026-12-03",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "The Abduction from the Seraglio",
   "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
@@ -535,14 +474,6 @@
   "title": "Novulent - Live in Europe 2026",
   "url": "https://www.urbanspree.com/program/concerts/novulent-live-in-europe-2026.html",
   "opens": "2026-12-03",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "SAVE A HORSE RIDE A COWGIRL",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/save-a-horse-ride-a-cowgirl/20261204-2000/",
-  "opens": "2026-12-04",
   "aliases": []
  },
  {
@@ -721,7 +652,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Berlin Release Show von Angela Aux w/ \"Das Nichts macht Kopien von sich selbst\" + TBA",
-  "url": "https://www.schokoladen-mitte.de/?page=2#e20261209",
+  "url": "https://www.schokoladen-mitte.de/#e20261209",
   "opens": "2026-12-09",
   "aliases": []
  },
@@ -866,9 +797,9 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Nabucco",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
+  "venue": "Deutsches Theater",
+  "title": "Rosa L.",
+  "url": "https://www.deutschestheater.de/en/program/productions/rosa-l",
   "opens": "2026-12-17",
   "aliases": []
  },
@@ -930,14 +861,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "Fräulein Else",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/fraeulein-else/20261219-1930/",
-  "opens": "2026-12-19",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Deutsches Theater",
   "title": "The Cold Reminder (AT)",
   "url": "https://www.deutschestheater.de/en/program/productions/the-cold-reminder-at",
@@ -977,7 +900,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Jaguwar (shoegaze/noise-pop) & Crush Tones (indie-rock)",
-  "url": "https://www.schokoladen-mitte.de/?page=3#e20261221",
+  "url": "https://www.schokoladen-mitte.de/?page=2#e20261221",
   "opens": "2026-12-21",
   "aliases": [
    "Jaguwar",
@@ -991,6 +914,16 @@
   "url": "https://www.deutschestheater.de/en/program/productions/bookpink-new-arrivals",
   "opens": "2026-12-22",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "The Magic Flute",
+  "url": "https://deutscheoperberlin.de/en_EN/production/the-magic-flute.1385471",
+  "opens": "2026-12-22",
+  "aliases": [
+   "Die Zauberflöte"
+  ]
  },
  {
   "kind": "theatre",
@@ -1058,12 +991,20 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Die Dreigroschenoper (The Threepenny Opera)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/inszenierung/die-dreigroschenoper",
+  "url": "https://www.berliner-ensemble.de/en/inszenierung/die-dreigroschenoper",
   "opens": "2026-12-27",
   "aliases": [
    "Die Dreigroschenoper",
    "The Threepenny Opera"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "Fräulein Else",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/fraeulein-else/20261227-1800/",
+  "opens": "2026-12-27",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1088,7 +1029,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "The Arsonists (Biedermann und die Brandstifter)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/arsonists-biedermann-und-die-brandstifter",
+  "url": "https://www.berliner-ensemble.de/en/production/arsonists-biedermann-und-die-brandstifter",
   "opens": "2026-12-31",
   "aliases": [
    "The Arsonists",
@@ -1380,7 +1321,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "knitting (indie-rock, can)",
-  "url": "https://www.schokoladen-mitte.de/?page=5#e20270125",
+  "url": "https://www.schokoladen-mitte.de/?page=4#e20270125",
   "opens": "2027-01-25",
   "aliases": [
    "knitting",
@@ -1750,7 +1691,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "P.O. BOX (FR) | „The 25th-Something Anniversary Tour“ + guest",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270223",
+  "url": "https://www.schokoladen-mitte.de/?page=6#e20270223",
   "opens": "2027-02-23",
   "aliases": []
  },
@@ -2052,7 +1993,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Materazi Future Club (electro-punk, it)",
-  "url": "https://www.schokoladen-mitte.de/?page=8#e20270402",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270402",
   "opens": "2027-04-02",
   "aliases": [
    "Materazi Future Club",
