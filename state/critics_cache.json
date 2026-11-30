@@ -2,7 +2,7 @@
  "listings": {
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble": {
    "0": {
-    "at": 1795959866.3316138,
+    "at": 1796054440.0467577,
     "items": [
      {
       "date": "6. November 2026.",
@@ -784,7 +784,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele": {
    "0": {
-    "at": 1795959909.9325843,
+    "at": 1796054486.2859244,
     "items": [
      {
       "date": "13. November 2026.",
@@ -998,7 +998,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/chamaeleon-berlin": {
    "0": {
-    "at": 1795959904.781083,
+    "at": 1796054481.0717447,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -1022,7 +1022,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin": {
    "0": {
-    "at": 1795959879.997697,
+    "at": 1796054453.873849,
     "items": [
      {
       "date": "28. November 2026.",
@@ -1824,7 +1824,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/english-theatre-berlin": {
    "0": {
-    "at": 1795959901.8389466,
+    "at": 1796054477.5962594,
     "items": [
      {
       "date": "Berlin, 31. Mai 2018.",
@@ -1858,7 +1858,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin": {
    "0": {
-    "at": 1795959892.5831318,
+    "at": 1796054467.1308727,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -2560,7 +2560,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin": {
    "0": {
-    "at": 1795959886.1325138,
+    "at": 1796054460.532386,
     "items": [
      {
       "date": "5. September 2026.",
@@ -3362,7 +3362,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin": {
    "0": {
-    "at": 1795959859.666301,
+    "at": 1796054433.1481965,
     "items": [
      {
       "date": "25. Oktober 2026.",
@@ -4164,7 +4164,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin": {
    "0": {
-    "at": 1795959898.8300157,
+    "at": 1796054474.5608566,
     "items": [
      {
       "date": "26. November 2026.",
@@ -4449,7 +4449,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin": {
    "0": {
-    "at": 1795959873.1398244,
+    "at": 1796054447.2484677,
     "items": [
      {
       "date": "26. November 2026.",
@@ -5452,17 +5452,20 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk": {
-   "at": 1795959914.377612,
+   "at": 1796054491.1489525,
    "published": 1795857104.0,
    "scores": [
     0.0,
     -0.6,
-    0.0
+    0.0,
+    0.0,
+    0.0,
+    -0.6
    ],
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/rosa-l-deutsches-theater-berlin-anica-tomic-bringt-ein-luxemburg-biopic-auf-die-buehne": {
-   "at": 1795959914.3181314,
+   "at": 1796054491.0762045,
    "published": 1794074995.0,
    "scores": [
     0.0,
@@ -5571,7 +5574,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/alles-glueck-der-welt-volksbuehne-berlin-lena-brasch-inszeniert-ein-generationenkonflikt-musical-frei-nach-einem-bisher-unveroeffentlichten-drehbuch-von-thomas-brasch": {
-   "at": 1795959914.296949,
+   "at": 1796054491.0658095,
    "published": 1795680279.0,
    "scores": [
     -0.6,
@@ -5581,7 +5584,8 @@
     0.5091,
     0.0,
     0.25,
-    0.0
+    0.0,
+    -0.8974
    ],
    "theater_ok": true
   },
@@ -6927,8 +6931,48 @@
    "results": []
   },
   "BODEN": {
-   "at": 1794744787.8031561,
+   "at": 1796054713.508568,
    "results": [
+    [
+     "Der Auftrag – Staatstheater Cottbus – Javor Gardev inszeniert Heiner Müllers Revolutionsstück mit Samuel Finzi als Mann im Fahrstuhl",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/der-auftrag-staatstheater-cottbus",
+     "2026-11-29T09:23:50+01:00"
+    ],
+    [
+     "It takes a village – Theater Bremen – Lisa Pottstock inszeniert einen Abend über Elternschaft und unbezahlte Carearbeit",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/bremen/schauspiel-bremen/it-takes-a-village-theater-bremen",
+     "2026-11-29T08:19:39+01:00"
+    ],
+    [
+     "Kabale und Liebe – Deutsches Theater Berlin – Anne Lenk wendet Schillers Trauerspiel über tödliche Klassengegensätze ins Zeitlose",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk",
+     "2026-11-28T09:40:25+01:00"
+    ],
+    [
+     "Halli Galli – Staatstheater Augsburg – David Ortmann inszeniert Felix Krakaus Stück über Hans Rosenthal und Unterhaltung über dem Abgrund",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/augsburg/staatstheater-augsburg/halli-galli-david-ortmann-inszeniert-felix-krakaus-auftragstext-ueber-hans-rosenthal",
+     "2026-11-28T08:19:46+01:00"
+    ],
+    [
+     "Schwarze Leute. Reclaiming Memories – Sophiensæle Berlin – Ein Dokumentarabend von Simone Dede Ayivi untersucht institutionellen Rassismus in der Bundesrepublik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin/schwarze-leute-reclaiming-memories-sophiensaele-berlin-ein-dokumentarabend-von-simone-dede-ayivi-untersucht-institutionellen-rassismus-in-der-bundesrepublik",
+     "2026-11-26T07:59:09+01:00"
+    ],
+    [
+     "I miss you Beaver Creek – Theater Magdeburg – Bastian Reiber inszeniert einen Abend über das Theater als waghalsige Bergbesteigung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen-anhalt/magdeburg/theater-magdeburg/i-miss-you-beaver-creek-theater-magdeburg",
+     "2026-11-22T10:04:47+01:00"
+    ],
+    [
+     "Bambi – Münchner Residenztheater – Schorsch Kamerun bringt Felix Saltens Roman als bunte Gegenwarts-Revue auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/bambi-muenchner-residenztheater-schorsch-kamerun-bringt-felix-saltens-roman-auf-die-buehne",
+     "2026-11-22T09:10:03+01:00"
+    ],
+    [
+     "Meister und Margarita –  Staatsschauspiel Dresden – Lilja Rupprecht versucht eine zeitlose Adaption von Michail Bulgakows Roman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/meister-und-margarita-staatsschauspiel-dresden-lilja-rupprecht-versucht-eine-zeitlose-adaption-von-michail-bulgakows-roman",
+     "2026-11-15T08:27:07+01:00"
+    ],
     [
      "MAMI – Berliner Festspiele – Mario Banushi sucht in seinem wortlosen Theater nach archetypischen Motiven des Weiblichen",
      "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele/mami-berliner-festspiele",
@@ -7318,46 +7362,6 @@
      "Raststätte Jammertal – Staatstheater Kassel – Alexander Eisenach entwirft auf den Spuren Heinrich Heines ein schrilles Wintermärchen",
      "https://nachtkritik.de/nachtkritiken/deutschland/hessen/kassel/staatstheater-kassel/raststaette-jammertal-staatstheater-kassel-alexander-eisenach-entwirft-auf-den-spuren-heinrich-heines-ein-deutsches-wintermaerchen",
      "2026-03-28T09:36:35+01:00"
-    ],
-    [
-     "Wokey Wokey – Münchner Kammerspiele – In Nora Abdel-Maksouds neuester Satire reitet ein Filmteam auf der Backlash-Welle",
-     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/wokey-wokey-muenchner-kammerspiele-in-nora-abdel-maksouds-neuster-satire-reitet-ein-filmteam-auf-der-backlash-welle",
-     "2026-03-28T08:55:28+01:00"
-    ],
-    [
-     "Das Rheingold – Staatstheater Meiningen – Malerfürst Markus Lüpertz bringt den ersten Teil von Richard Wagners Ring-Tetralogie auf die Bühne",
-     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/meiningen/staatstheater-meiningen/das-rheingold-staatstheater-meiningen-malerfuerst-markus-luepertz-bringt-den-ersten-teil-von-richard-wagners-ring-tetralogie-auf-die-buehne",
-     "2026-03-28T08:20:05+01:00"
-    ],
-    [
-     "Automatenbüfett – Deutsches Theater Berlin – Jan Bosse zeigt Anna Gmeyners Drama als harmlose Karussellfahrt",
-     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/automatenbuefett-deutsches-theater-berlin-jan-bosse-zeigt-anna-gmeyners-drama-als-harmlose-karusselfahrt",
-     "2026-03-27T08:01:04+01:00"
-    ],
-    [
-     "Marat/Sade – Residenztheater München – Claudia Bossard inszeniert Peter Weiss als Wimmelbild einer gelähmten Gesellschaft",
-     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/marat-sade-residenztheater-muenchen-claudia-bossard-inszeniert-peter-weiss",
-     "2026-03-22T08:20:53+01:00"
-    ],
-    [
-     "Süßer Vogel Jugend – Schauspiel Frankfurt – Max Lindemann inszeniert Tennessee Williams' Stück als kühle Versuchsanordnung",
-     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/suesser-vogel-jugend-schauspiel-frankfurt-max-lindemann-inszeniert-tennessee-williams-stueck-als-kuehle-versuchsanordnung",
-     "2026-03-21T09:36:15+01:00"
-    ],
-    [
-     "Don Karlos (A New Morning) – Theater Bonn – Felix Krakau überschreibt Schiller als politdramatische Familien-Soap",
-     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bonn/schauspiel-bonn/don-karlos-a-new-morning-theater-bonn",
-     "2026-03-21T08:36:15+01:00"
-    ],
-    [
-     "Zemlinsky – Theater in der Josefstadt Wien – Felix Mitterer dramatisiert das Leben des jüdischen Komponisten Alexander von Zemlinsky",
-     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-in-der-josefstadt-wien/zemlinsky-theater-in-der-josefstadt-wien-felix-mitterer-dramatisiert-das-leben-des-juedischen-komponisten-alexander-von-zemlinsky",
-     "2026-03-20T08:47:44+01:00"
-    ],
-    [
-     "Die große Stille – Staatsoper Hamburg – Christopher Rüping inszeniert frühe Kompositionen von Wolfgang Amadeus Mozart",
-     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/staatsoper-hamburg/die-grosse-stille-staatsoper-hamburg-christopher-rueping-inszeniert-fruehe-kompositionen-von-wolfgang-amadeus-mozart",
-     "2026-03-16T08:54:00+01:00"
     ]
    ]
   },
@@ -7366,11 +7370,11 @@
    "results": []
   },
   "Barnett Cohen": {
-   "at": 1795702604.4058588,
+   "at": 1796054599.9936445,
    "results": []
   },
   "Barnett Cohen Sophiensaele": {
-   "at": 1795788967.9062705,
+   "at": 1796054602.2755914,
    "results": []
   },
   "Berlin Release Show": {
@@ -7378,11 +7382,15 @@
    "results": []
   },
   "Berlin Review x Volksbühne": {
-   "at": 1795788778.2426252,
+   "at": 1796054514.5308895,
    "results": []
   },
   "Berlin Review x Volksbühne Volksbühne": {
    "at": 1795959933.9386137,
+   "results": []
+  },
+  "Berliner Philharmoniker EnsemblesBerliner Barock Solisten and Daishin Kashimoto with Vivaldi’s “The Four Seasons”": {
+   "at": 1796054708.3736024,
    "results": []
   },
   "Black Pope + Furie + Yetzt": {
@@ -7407,6 +7415,10 @@
   },
   "CURSED Volksbühne": {
    "at": 1794147056.519181,
+   "results": []
+  },
+  "Cloks Tik": {
+   "at": 1796054708.1598024,
    "results": []
   },
   "Coilguns": {
@@ -7549,7 +7561,7 @@
    ]
   },
   "Di/STRAUSS technique": {
-   "at": 1795788848.6210685,
+   "at": 1796054559.87939,
    "results": []
   },
   "Dido & Aeneas": {
@@ -8620,7 +8632,7 @@
    "results": []
   },
   "Fiddler! One Night Only HAU": {
-   "at": 1795788818.0405588,
+   "at": 1796054530.5190725,
    "results": []
   },
   "FÏX8:SËD8 + NEROGRIS + SCHNEIDER": {
@@ -8650,11 +8662,11 @@
    "results": []
   },
   "Hanako Hayakawa": {
-   "at": 1795788784.5548518,
+   "at": 1796054515.357378,
    "results": []
   },
   "Hanako Hayakawa Sophiensaele": {
-   "at": 1795788792.2342649,
+   "at": 1796054517.1425495,
    "results": []
   },
   "Hedda": {
@@ -9013,11 +9025,11 @@
    ]
   },
   "It’s Gonna Rain": {
-   "at": 1795788750.7556806,
+   "at": 1796054493.9761727,
    "results": []
   },
   "It’s Gonna Rain English Theatre": {
-   "at": 1795788763.9577303,
+   "at": 1796054497.5461466,
    "results": []
   },
   "Jazz at Berlin Philharmonic“Conversations”": {
@@ -9400,7 +9412,7 @@
    ]
   },
   "KIDS HAU": {
-   "at": 1795788799.00235,
+   "at": 1796054520.5735242,
    "results": [
     [
      "Der kleine Prinz / Kleine Prinzen – Schauspielhaus Zürich & Theater Basel – Antú Romero Nunes erkundet den berühmten Stoff von Antoine de Saint-Exupéry",
@@ -10079,6 +10091,10 @@
   },
   "Maxim Emelyanychev conducts Mendelssohn, Mozart and Haydn": {
    "at": 1795008239.7641718,
+   "results": []
+  },
+  "Maxime Pascal makes his debut with Berlioz’s “L’Enfance du Christ”": {
+   "at": 1796054723.0071864,
    "results": []
   },
   "May Fall": {
@@ -10892,7 +10908,7 @@
    ]
   },
   "Novulent": {
-   "at": 1795702589.7625175,
+   "at": 1796054598.151499,
    "results": []
   },
   "Obi Blanche X Kristina Tica": {
@@ -10900,7 +10916,7 @@
    "results": []
   },
   "Olympia Bukkakis": {
-   "at": 1795788762.498742,
+   "at": 1796054493.3513432,
    "results": [
     [
      "Cast Away + Liars – Sophiensaele Berlin – Neue Abende von Markus&Markus und Henrike Iglesias",
@@ -10920,7 +10936,7 @@
    ]
   },
   "Olympia Bukkakis Sophiensaele": {
-   "at": 1795788770.8993003,
+   "at": 1796054495.2956781,
    "results": [
     [
      "Cast Away + Liars – Sophiensaele Berlin – Neue Abende von Markus&Markus und Henrike Iglesias",
@@ -11171,7 +11187,7 @@
    "results": []
   },
   "SPK + ALVAR": {
-   "at": 1795702520.767037,
+   "at": 1796054563.8112447,
    "results": []
   },
   "Saba Lou (bln, r'n'b / soul / songwriter) Rec Release!": {
@@ -11204,7 +11220,7 @@
    ]
   },
   "Scratch Theater": {
-   "at": 1795788789.4801836,
+   "at": 1796054513.466668,
    "results": [
     [
      "Der Diener zweier Herren – Volkstheater Wien – Antonio Latella dringt mit sensationellem Ensemble zum brutalen Kern von Carlo Goldoni berühmter Komödie vor",
@@ -11259,7 +11275,7 @@
    ]
   },
   "Sick and Tired": {
-   "at": 1795788837.502506,
+   "at": 1796054551.5794866,
    "results": []
   },
   "Sick and Tired English Theatre": {
@@ -11306,16 +11322,24 @@
     ]
    ]
   },
+  "TWIN NOIR + HINFORT": {
+   "at": 1796054698.9647307,
+   "results": []
+  },
   "Thaylo x URBAN SPREE": {
    "at": 1795872748.3768258,
    "results": []
   },
   "The Abduction from the Seraglio": {
-   "at": 1795702580.5600328,
+   "at": 1796054584.4573054,
    "results": []
   },
   "The Flying Dutchman": {
    "at": 1794744640.1689713,
+   "results": []
+  },
+  "The Hearing Trumpet": {
+   "at": 1796054605.8145773,
    "results": []
   },
   "The Last Sky: My Search for Palestine": {
@@ -11794,7 +11818,7 @@
    "results": []
   },
   "post-rock, uk) & Sweetspot (noise-dream-pop, bln": {
-   "at": 1795702508.8787866,
+   "at": 1796054561.8364515,
    "results": []
   },
   "punkrock, NL) + GOOD VIEWS, BAD NEWS (punkrock, BLN": {
