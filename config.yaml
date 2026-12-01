@@ -84,7 +84,7 @@ venue_timeout_s: 90        # programme d'UN lieu
 theaters:
   - name: Schaubühne
     parser: schaubuehne
-    url: https://www.schaubuehne.de/en/schedule/programme.html
+    url: https://www.schaubuehne.de/en/spielplan/programm.html
 
   - name: Berliner Ensemble
     parser: berliner_ensemble

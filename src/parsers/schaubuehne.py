@@ -1,7 +1,7 @@
 """Source Schaubühne.
 
 Le programme n'est pas dans le HTML de la page : il est chargé en AJAX (POST)
-page par page via  programme.html?ajax=1&offset=N&letzterTermin=0  jusqu'à ce que
+page par page via  spielplan/programm.html?ajax=1&offset=N&letzterTermin=0  jusqu'à ce que
 la réponse soit "ende erreicht.". ATTENTION : les offsets commencent à 0, et
 c'est offset=0 qui porte le MOIS EN COURS — partir de 1 rend le bot aveugle
 aux dates les plus proches. Chaque représentation est un <div> portant une
@@ -46,11 +46,10 @@ def collect(url: str) -> List[Show]:
 def _parse_page(html: str, base: str) -> List[Show]:
     soup = BeautifulSoup(html, "html.parser")
     out: List[Show] = []
-    for div in soup.find_all("div"):
-        date_classes = [c for c in (div.get("class") or []) if c.startswith("date-")]
-        if len(date_classes) != 1:
-            continue                       # les en-têtes ont plusieurs classes date-
-        m = _DATE_RE.match(date_classes[0])
+    # depuis fin nov. 2026 : un <div id="ID_Vorstellung_N" data-date="DDMMYY"> par
+    # représentation (avec beaucoup d'autres classes) ; les en-têtes n'ont pas data-date.
+    for div in soup.find_all("div", attrs={"data-date": True}):
+        m = _DATE_RE.match("date-" + div["data-date"].strip())
         if not m:
             continue
         prod = div.select_one('a[href*="produktionen"]')
