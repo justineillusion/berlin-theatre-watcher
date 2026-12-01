@@ -2,7 +2,7 @@
  "listings": {
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble": {
    "0": {
-    "at": 1796054440.0467577,
+    "at": 1796166108.89523,
     "items": [
      {
       "date": "6. November 2026.",
@@ -784,7 +784,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele": {
    "0": {
-    "at": 1796054486.2859244,
+    "at": 1796166154.461241,
     "items": [
      {
       "date": "13. November 2026.",
@@ -998,7 +998,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/chamaeleon-berlin": {
    "0": {
-    "at": 1796054481.0717447,
+    "at": 1796166149.7381935,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -1022,7 +1022,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin": {
    "0": {
-    "at": 1796054453.873849,
+    "at": 1796166122.7668989,
     "items": [
      {
       "date": "28. November 2026.",
@@ -1824,7 +1824,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/english-theatre-berlin": {
    "0": {
-    "at": 1796054477.5962594,
+    "at": 1796166146.62191,
     "items": [
      {
       "date": "Berlin, 31. Mai 2018.",
@@ -1858,7 +1858,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin": {
    "0": {
-    "at": 1796054467.1308727,
+    "at": 1796166136.0561953,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -2560,7 +2560,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin": {
    "0": {
-    "at": 1796054460.532386,
+    "at": 1796166129.731896,
     "items": [
      {
       "date": "5. September 2026.",
@@ -3362,7 +3362,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin": {
    "0": {
-    "at": 1796054433.1481965,
+    "at": 1796166101.6603756,
     "items": [
      {
       "date": "25. Oktober 2026.",
@@ -4164,7 +4164,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin": {
    "0": {
-    "at": 1796054474.5608566,
+    "at": 1796166143.343333,
     "items": [
      {
       "date": "26. November 2026.",
@@ -4449,7 +4449,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin": {
    "0": {
-    "at": 1796054447.2484677,
+    "at": 1796166115.9735086,
     "items": [
      {
       "date": "26. November 2026.",
@@ -5385,6 +5385,17 @@
    ],
    "theater_ok": true
   },
+  "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-gehaltserhoehung-deutsches-theater-berlin-anita-vulesica-taucht-mit-george-perecs-absurde-komoedie-in-die-psychologie-des-angestellten": {
+   "at": 1796166162.0102346,
+   "published": 1716717450.0,
+   "scores": [
+    0.6,
+    0.5,
+    -0.5,
+    0.8
+   ],
+   "theater_ok": true
+  },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-hollaenderinnen-deutsches-theater-berlin-jan-friedrich-dorothee-elmiger": {
    "at": 1795138032.1726403,
    "published": 1792225644.0,
@@ -5425,6 +5436,18 @@
    ],
    "theater_ok": true
   },
+  "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/eine-minute-der-menschheit-deutsches-theater-berlin-anita-vulesica-verwandelt-stanislaw-lems-fiktive-buchrezension-in-eine-musikalische-humoreske": {
+   "at": 1796166162.61181,
+   "published": 1764577380.0,
+   "scores": [
+    -0.25,
+    0.0,
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "theater_ok": true
+  },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/heimsuchung-deutsches-theater-berlin-alexander-eisenach-inszeniert-jenny-erpenbecks-jahrhundert-panorama-als-fluechtigen-bilderbogen": {
    "at": 1795138034.9335473,
    "published": 1769246304.0,
@@ -5452,7 +5475,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk": {
-   "at": 1796054491.1489525,
+   "at": 1796166159.148416,
    "published": 1795857104.0,
    "scores": [
     0.0,
@@ -5464,8 +5487,21 @@
    ],
    "theater_ok": true
   },
+  "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/let-them-eat-chaos-deutsches-theater-berlin-sebastian-nuebling-inszeniert-kae-tempests-langgedicht-als-dystopische-grossstadtcollage": {
+   "at": 1796166159.0737355,
+   "published": 1764443439.0,
+   "scores": [
+    0.5833,
+    0.6667,
+    0.0,
+    0.6,
+    0.0,
+    -0.5833
+   ],
+   "theater_ok": true
+  },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/rosa-l-deutsches-theater-berlin-anica-tomic-bringt-ein-luxemburg-biopic-auf-die-buehne": {
-   "at": 1796054491.0762045,
+   "at": 1796166159.1097565,
    "published": 1794074995.0,
    "scores": [
     0.0,
@@ -5534,6 +5570,20 @@
    ],
    "theater_ok": true
   },
+  "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/spinne-schaubuehne-berlin-caroline-peters-im-monolog-von-maja-zade": {
+   "at": 1796166162.651755,
+   "published": 1718953555.0,
+   "scores": [
+    0.0,
+    -0.4872,
+    -0.2,
+    0.1379,
+    -0.1304,
+    0.0,
+    0.5833
+   ],
+   "theater_ok": true
+  },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/stereophonic-schaubuehne-berlin-thomas-ostermeier-inszeniert-den-broadway-hit-von-david-adjmi-mit-musik-von-arcade-fire-frontmann-will-butler": {
    "at": 1794229751.4638908,
    "published": 1791442354.0,
@@ -5574,7 +5624,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/alles-glueck-der-welt-volksbuehne-berlin-lena-brasch-inszeniert-ein-generationenkonflikt-musical-frei-nach-einem-bisher-unveroeffentlichten-drehbuch-von-thomas-brasch": {
-   "at": 1796054491.0658095,
+   "at": 1796166159.227384,
    "published": 1795680279.0,
    "scores": [
     -0.6,
@@ -6557,6 +6607,671 @@
     ]
    ]
   },
+  "60 Minuten": {
+   "at": 1796166211.498735,
+   "results": [
+    [
+     "Mietmarkt – TEATA im Nestroyhof Hamakon Wien – Das Institut für Medien, Politik und Theater durchleuchtet die lokale Wohnsituation",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-nestroyhof-hamakom/mietmarkt-teata-wien",
+     "2026-11-08T08:17:36+01:00"
+    ],
+    [
+     "Als wir Schwäne waren – Prinz Regent Theater, Bochum – Antigone Akgün bringt Behzad Karim Khanis autobiographischen Bochum-Roman zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bochum/prinz-regent-theater/als-wir-schwaene-waren-prinz-regent-theater-bochum-antigone-akguen-bringt-behzad-karim-khanis-autobiographischen-bochum-roman-zur-urauffuehrung",
+     "2026-10-24T08:21:12+02:00"
+    ],
+    [
+     "Jugend ohne Gott – Münchner Kammerspiele – Felicitas Brucker inszeniert Ödön von Horváths brisanten Stoff über ideologische Formung der Jugend",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/jugend-ohne-gott-muenchner-kammerspiele-felicitas-brucker-inszeniert-oedoen-von-horvaths-brisanten-stoff-ueber-ideologische-formung-der-jugend",
+     "2026-10-18T08:21:41+02:00"
+    ],
+    [
+     "Der Frieden – Staatstheater Cottbus – Christina Friedrich inszeniert Peter Hacks' Aristophanes-Nachdichtung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/der-frieden-staatstheater-cottbus-christina-friedrich-inszeniert-peter-hacks-aristophanes-nachdichtung",
+     "2026-10-18T08:00:36+02:00"
+    ],
+    [
+     "Die Möwe – Düsseldorfer Schauspielhaus – Barbara Frey inszeniert Anton Tschechow",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/duesseldorf/duesseldorfer-schauspielhaus/die-moewe-duesseldorfer-schauspielhaus-barbara-frey-anton-tschechow",
+     "2026-10-17T09:38:49+02:00"
+    ],
+    [
+     "König Ubu – Burgtheater Wien – Stefan Bachmann inszeniert Alfred Jarrys Satire über die Gier nach Macht",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/koenig-ubu-burgtheater-wien-stefan-bachmann-inszeniert-alfred-jarrys-satire-ueber-die-gier-nach-macht",
+     "2026-10-17T09:12:01+02:00"
+    ],
+    [
+     "Die Holländerinnen – Deutsches Theater Berlin – Jan Friedrich bringt Dorothee Elmigers Roman auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-hollaenderinnen-deutsches-theater-berlin-jan-friedrich-dorothee-elmiger",
+     "2026-10-17T08:20:35+02:00"
+    ],
+    [
+     "Das Prinzip Hoffnung – Badisches Staatstheater Karlsruhe – Regisseur Stephan Kimmig und Komponist PC Nackt zeigen philosophisches Musiktheater nach Ernst Bloch",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/karlsruhe/badisches-staatstheater/das-prinzip-hoffnung-badisches-staatstheater-karlsruhe-regisseur-stephan-kimmig-und-komponist-pc-nackt-zeigen-philosophisches-musiktheater-nach-ernst-bloch",
+     "2026-10-04T08:45:09+02:00"
+    ],
+    [
+     "In bester Lage / Moneyland – Schauspiel Köln – Kay Voges eröffnet nach 14 Jahren Sanierungszeit das Schauspiel Köln im Herzen der Stadt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/in-bester-lage-moneyland-schauspiel-koeln-kay-voges-eroeffnet-nach-14-jahren-sanierungszeit-das-schauspiel-koeln-im-herzen-der-stadt",
+     "2026-09-27T09:54:36+02:00"
+    ],
+    [
+     "Deutsches Haus – Thalia Theater Hamburg – Jorinde Dröse inszeniert die Uraufführung des Romans von Annette Hess",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/thalia-theater-hamburg/deutsches-haus-thalia-theater-hamburg-jorinde-droese-inszeniert-die-urauffuehrung-des-romans-von-annette-hess",
+     "2026-09-12T07:51:50+02:00"
+    ],
+    [
+     "Macbeth – Volkstheater Wien – Rieke Süßkow zeigt Shakespeares blutgetränkten Klassiker als Videospiel mit Rahmenhandlung",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/volkstheater-wien/macbeth-volkstheater-wien-rieke-suesskow-zeigt-shakespeares-blutgetraenkten-klassiker-als-videospiel-mit-rahmenhandlung",
+     "2026-09-11T08:32:45+02:00"
+    ],
+    [
+     "96 % – Kunstfest Weimar – Prodromos Tsinikoris erinnert an die deportierten Juden von Thessaloniki",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/kunstfest-weimar/96-kunstfest-weimar-prodromos-tsinikoris-erinnert-an-die-deportierten-juden-von-thessaloniki",
+     "2026-08-30T08:45:29+02:00"
+    ],
+    [
+     "Lysistrata oder Die Fantasie vom Frieden – Bad Hersfelder Festspiele – Amanda Lasker-Berlins Aristophanes-Überschreibung von Marlene Anna Schäfer uraufgeführt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/bad-hersfeld/bad-hersfelder-festspiele/lysistrata-oder-die-fantasie-vom-frieden-bad-hersfelder-festspiele-amanda-lasker-berlin",
+     "2026-07-04T10:07:58+02:00"
+    ],
+    [
+     "Krieg und Frieden – Festspiele Reichenau – Philipp Hauß inszeniert Tolstois Kriegsklassiker mit Spannung und den Nöten der Figuren",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/niederoesterreich/reichenau/festspiele-reichenau/krieg-und-frieden-festspiele-reichenau-philipp-hauss-inszeniert-tolstois-kriegsklassiker-mit-spannung",
+     "2026-07-04T09:42:48+02:00"
+    ],
+    [
+     "Der Menschenfeind – Deutsches Nationaltheater Weimar – Jörg Pohl verlegt Molière fürs Open Air im E-Werk aufs Weinfest",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/der-menschenfeind-nationaltheater-weimar-joerg-pohl-verlegt-moliere-aufs-weinfest",
+     "2026-06-06T09:55:22+02:00"
+    ],
+    [
+     "She Stands in the Middle of the Battlefield / Toil – Impulse Festival – Der Festivalaufktakt von Impulse 2026 zeigt den weiblichen Körper im Ausnahmezustand",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/impulse-festival/she-stands-in-the-middle-of-the-battlefield-toil-impulse-festival-der-festivalaufktakt-von-impulse-2026-zeigt-den-weiblichen-koerper-im-ausnahmezustand",
+     "2026-06-04T06:18:29+02:00"
+    ],
+    [
+     "Polaris – Ruhrfestspiele Recklinghausen/Deutsches Theater Berlin – Jan-Christoph Gockels Antarktis-Abend über Isolation und menschliche Hybris",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrfestspiele-recklinghausen/polaris-ruhrfestspiele-recklinghausen-deutsches-theater-berlin-jan-christoph-gockels-antarktis-befragung",
+     "2026-05-17T09:39:11+02:00"
+    ],
+    [
+     "Faust et Hélène & Faust :: Mein Brustkorb: Mein Helm – Deutsches Nationaltheater Weimar – Valentin Schwarz setzt auf Effekte und unterschätzt dabei Werner Schwabs Text",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/faust-et-helene-faust-mein-brustkorb-mein-helm-valentin-schwarz-setzt-auf-effekte-und-unterschaetzt-schwabs-text",
+     "2026-05-16T08:53:10+02:00"
+    ],
+    [
+     "3000 Einzelteile – Burgtheater Wien – Ádám Császis Rom:nja-Projekt verheddert sich in selbstreferenziellen Metaebenen",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/3000-einzelteile-akademietheater-wien",
+     "2026-05-09T10:00:42+02:00"
+    ],
+    [
+     "Gesellschaft mit besonderer Hingabe (GmbH) – Theater Basel – Die Teams von Christoph Marthaler und vom Theater Hora vereinigen sich zu einem wunderbar schrägen Bühnen-Unternehmen",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/gesellschaft-mit-besonderer-hingabe-gmbh-theater-basel",
+     "2026-05-08T09:34:29+02:00"
+    ],
+    [
+     "Auflösung – brut Wien – DARUM laden in eine neue VR-Welt ein",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/brut-wien/aufloesung-brut-wien-darum-laden-in-eine-neue-vr-welt-ein",
+     "2026-05-06T06:31:45+02:00"
+    ],
+    [
+     "Leben und Schicksal – Schauspielhaus Bochum – Johan Simons bringt Wassili Grossmans Tausendseiter auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bochum/schauspielhaus-bochum/leben-und-schicksal",
+     "2026-04-26T08:59:04+02:00"
+    ],
+    [
+     "Burn, Baby, Burn! – Schauspiel Hannover – Yael Ronen vermisst Vergangenheit und Gegenwart einer brennenden Welt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/hannover/schauspiel-hannover/burn-baby-burn",
+     "2026-04-18T09:49:04+02:00"
+    ],
+    [
+     "Max Hopp liest und spielt: Der Hauptmann von Köpenick – Berliner Ensemble – In einem meisterlichen Solo spielt sich Max Hopp durch Zuckmeyers berühmten Berlin-Stoff",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/max-hopp-liest-und-spielt-der-hauptmann-von-koepenick-berliner-ensemble-in-einem-meisterlichen-solo-spielt-sich-max-hopp-durch-zuckmeyers-beruehmten-berlin-stoff",
+     "2026-03-28T09:31:52+01:00"
+    ],
+    [
+     "Blutschwester – Saarländisches Staatstheater Saarbrücken – Franziska Stuhr inszeniert die Uraufführung von Maria Milisavljevićs neuem Theatertext mit feinem rhythmischen Gespür",
+     "https://nachtkritik.de/nachtkritiken/deutschland/saarland/saarbruecken/saarlaendisches-staatstheater-saarbruecken/blutschwester-franziska-stuhr-inszeniert-die-urauffuehrung-von-maria-milisavljevics-theatertext",
+     "2026-03-28T09:08:15+01:00"
+    ],
+    [
+     "Die Zeitmaschine – Staatstheater Cottbus – Helgard Haug versucht eine Zukunftsreise frei nach dem Roman von H.G. Wells",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/die-zeitmaschine-staatstheater-cottbus-helgard-haug-versucht-eine-zukunftsreise-frei-nach-dem-roman-von-h-g-wells",
+     "2026-03-22T09:00:00+01:00"
+    ],
+    [
+     "Sophia oder Das Ende der Humanisten – Renaissance-Theater Berlin – Guntbert Warns zeigt Moritz Rinkes KI-Komödie mit Starensemble",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/renaissance-theater-berlin/sophia-oder-das-ende-der-humanisten-renaissance-theater-berlin-guntbert-warns-zeigt-moritz-rinkes-ki-komoedie-mit-starensemble",
+     "2026-03-16T07:39:27+01:00"
+    ],
+    [
+     "Vom Ende der Einsamkeit – Schauspielhaus Bochum – Guy Clemens' Bühnenadaption von Benedict Wells' Bestseller-Roman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bochum/schauspielhaus-bochum/vom-ende-der-einsamkeit-schauspielhaus-bochum-guy-clemens-buehnenadaption-von-benedict-wells-bestseller-roman",
+     "2026-03-08T10:02:24+01:00"
+    ],
+    [
+     "Der talentierte Mr. Ripley – Staatsschauspiel Dresden – Daniela Löffner führt mit Patricia Highsmiths Roman in die Abgründe des Begehrens unter italienischer Sonne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/der-talentierte-mr-ripley-staatsschauspiel-dresden",
+     "2026-03-08T09:24:54+01:00"
+    ],
+    [
+     "Die Dreigroschenoper – Staatstheater Augsburg – Sapir Heller eröffnet das Brechtfestival mit Brecht/Weills berühmter Bettleroper",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/augsburg/staatstheater-augsburg/die-dreigroschenoper-staatstheater-augsburg-sapir-heller-brechtfestival",
+     "2026-02-28T07:49:40+01:00"
+    ],
+    [
+     "Mythos – Theater Casino Zug – Martina Clavadetscher richtet esoterisches Musiktheater an",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zentralschweiz/zug/casinotheater-zug/mythos-casinotheater-zug-martina-clavadetscher-richtet-esoterisches-musiktheater-an",
+     "2026-02-26T08:05:22+01:00"
+    ],
+    [
+     "Krieg und Frieden – Düsseldorfer Schauspielhaus – Tilmann Köhler wuchtet Tolstois Großwerk groß auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/duesseldorf/duesseldorfer-schauspielhaus/krieg-und-frieden-duesseldorfer-schauspielhaus-tilmann-koehler-wuchtet-tolstois-grosswerk-gross-auf-die-buehne",
+     "2026-02-22T09:48:27+01:00"
+    ],
+    [
+     "Vor dem Ruhestand – Schauspiel Stuttgart – Martin Kušej versetzt Thomas Bernhards Alt-Nazis in eine erschreckende nahe Zukunft",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/vor-dem-ruhestand-schauspiel-stuttgart-martin-kusej-versetzt-thomas-bernhards-alt-nazis-in-eine-erschreckende-nahe-zukunft",
+     "2026-02-22T09:02:15+01:00"
+    ],
+    [
+     "Salome – Schaubühne Berlin – Michael Thalheimer inszeniert Einar Schleef als freudianisches Exerzitium",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/salome-schaubuehne-berlin-michael-thalheimer-einar-schleef",
+     "2026-02-07T08:26:44+01:00"
+    ],
+    [
+     "Publikumsbeschimpfung – Schauspiel Frankfurt – Claudia Bauer musikalisiert Peter Handkes legendären Text über das Theater",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/publikumsbeschimpfung-schauspiel-frankfurt-claudia-bauer-musikalisiert-peter-handkes-legendaeren-text-ueber-das-theater",
+     "2026-01-25T08:20:11+01:00"
+    ],
+    [
+     "East Side Story. A German Jewsical – Maxim Gorki Theater Berlin – Lena Brasch inszeniert Juri Sternburgs und Paul Eisenachs musikalisch grundiertes Familienstück",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/east-side-story-a-german-jewsical-maxim-gorki-theater",
+     "2025-12-19T08:45:29+01:00"
+    ],
+    [
+     "Der zweite Kirschgarten – Neuköllner Oper – Kolonialschuld geistert durch Wolfgang Böhmers und Martin G. Bergers Musical frei nach Tschechow",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/neukoellner-oper/der-zweite-kirschgarten-neukoellner-oper-kolonialschuld-geistert-durch-wolfgang-boehmers-und-martin-g-bergers-musical-frei-nach-tschechow",
+     "2025-12-19T07:35:52+01:00"
+    ],
+    [
+     "Dinner for (no) one – Theater Neumarkt Zürich – Der Silvester-Klassiker in schrillen Varianten von Guillaume Poix und Rebekka Kricheldorf",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/theater-neumarkt-zuerich/dinner-for-no-one-theater-neumarkt-zuerich-der-silvester-klassiker-in-schrillen-varianten-von-guillaume-poix-und-rebekka-kricheldorf",
+     "2025-12-09T13:46:31+01:00"
+    ],
+    [
+     "Geschichten aus dem Wiener Wald – Badisches Staatstheater Karlsruhe – Regisseur Tom Kühnel und Komponist Johannes Hofmann verwandeln Ödön von Horváths Volksstück in eine Pop-Oper",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/karlsruhe/badisches-staatstheater/badisches-staatstheater-karlsruhe-geschichten-aus-dem-wiener-wald-horvaths-volksstueck-als-pop-oper",
+     "2025-12-07T08:55:08+01:00"
+    ],
+    [
+     "Das Lehrerzimmer – Nationaltheater Mannheim – Adrian Figueroa bringt İlker Çataks preigekrönten Film auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/mannheim/nationaltheater-mannheim/das-lehrerzimmer-nationaltheater-mannheim-adrian-figueroa",
+     "2025-12-06T08:39:04+01:00"
+    ],
+    [
+     "Science & Theatre-Festival – Theater Heilbronn – Beim Heilbronner Festival dreht sich fast alles um KI",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/heilbronn/theater-heilbronn/science-theatre-festival-theater-heilbronn",
+     "2025-11-21T06:40:40+01:00"
+    ],
+    [
+     "Bunbury – Staatstheater Nürnberg – Julia Prechsl inszeniert Oscar Wilde in einer eigenen Neuübersetzung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/nuernberg/staatstheater-nuernberg/bunbury-staatstheater-nuernberg-julia-prechsl-inszeniert-oscar-wilde",
+     "2025-11-17T08:45:53+01:00"
+    ],
+    [
+     "Traumnovelle – Volkstheater Wien – Johanna Wehner inszeniert Arthur Schnitzler geometrisch",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/volkstheater-wien/traumnovelle-volkstheater-wien-johanna-wehner-inszeniert-arthur-schnitzler",
+     "2025-11-01T09:50:11+01:00"
+    ],
+    [
+     "Rabatz! – Schauspiel Köln – Herbert Fritsch antwortet auf die krisenhafte Gegenwart mit einem krisenfesten Theater-Tumult",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/rabatz-schauspiel-koeln-herbert-fritsch-antwortet-auf-die-krisenhafte-gegenwart-mit-einem-krisenfesten-theater-tumult",
+     "2025-11-01T09:31:50+01:00"
+    ],
+    [
+     "Appropriate – Münchner Volkstheater – Christian Stückl inszeniert ein Familiendrama von Branden Jacobs-Jenkins",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/appropriate-muenchner-volkstheater-christian-stueckl",
+     "2025-11-01T09:02:24+01:00"
+    ],
+    [
+     "Goodbye Berlin – Volksbühne Berlin – Constanza Macras verabschiedet sich mit einem Abend über die alten und die neuen Zwanziger Jahre von ihrer Hauptstadtbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/goodbye-berlin-volksbuehne-berlin",
+     "2025-10-31T08:48:09+01:00"
+    ],
+    [
+     "Call me Paris – Schaubühne Berlin – Yana Eva Thönnes zeigt den Missbrauch einer Paris-Hilton-Doppelgängerin als Theater-Exerzitium",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/call-me-paris-schaubuehne-berlin-yana-eva-thoennes-zeigt-den-missbrauch-einer-paris-hilton-doppelgaengerin-als-theater-exerzitium",
+     "2025-10-30T08:02:59+01:00"
+    ],
+    [
+     "Der zerbrochne Krug – Theater Freiburg – Yana Eva Thönnes dekonstruiert Kleists Klassiker auf einer Pyjamaparty",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/freiburg/theater-freiburg/der-zerbrochene-krug-theater-freiburg-yana-eva-thoennes-dekonstruiert-kleists-klassiker-auf-einer-pyjamaparty",
+     "2025-10-26T10:44:44+01:00"
+    ],
+    [
+     "Der Menschenfeind – Düsseldorfer Schauspielhaus – Sebastian Baumgarten lässt ein fantastisches Ensemble mit Molière moralische Untiefen erkunden",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/duesseldorf/duesseldorfer-schauspielhaus/der-menschenfeind-duesseldorfer-schauspielhaus",
+     "2025-10-26T09:14:29+01:00"
+    ],
+    [
+     "Todesfuge – Maxim Gorki Theater Berlin – Nazanin Noori läuft mit Gedichten von Paul Celan auf Grund",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/todesfuge-maxim-gorki-theater-berlin-nazanin-noori-laeuft-mit-gedichten-von-paul-celan-auf-grund",
+     "2025-10-26T08:47:21+01:00"
+    ],
+    [
+     "Wachse oder weiche – Münchner Kammerspiele – Kabarettist Maximilian Schafroth kippt in seiner ersten Theaterarbeit einen Acker auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/wachse-oder-weiche-muenchner-kammerspiele-maximilian-schafroth",
+     "2025-10-25T09:34:14+02:00"
+    ],
+    [
+     "Madame Bovary – Theater Ingolstadt – Mirja Biel mischt Gustave Flaubert mit Texten von Tine Rahel Völcker auf",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/ingolstadt/theater-ingolstadt/madame-bovary-theater-ingolstadt-mirja-biel-gustave-flaubert",
+     "2025-10-25T07:29:55+02:00"
+    ],
+    [
+     "Der Theatermacher – Theater in der Josefstadt Wien – Matthias Hartmann inszeniert Thomas Bernhard mit Herbert Föttinger in der Hauptrolle",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-in-der-josefstadt-wien/der-theatermacher-theater-in-der-josefstadt-wien-matthias-hartmann-inszeniert-thomas-bernhard-mit-herbert-foettinger-in-der-hauptrolle",
+     "2025-10-24T08:03:31+02:00"
+    ],
+    [
+     "Die Vollversammlung – Theater St.Gallen – Gemeinsam mit dem inklusiven Komiktheater initiiert Michel Schröder ein wildes, schönes Fest der direkten Demokratie",
+     "https://nachtkritik.de/nachtkritiken/schweiz/ostschweiz/st-gallen/theater-st-gallen/die-vollversammlung-theater-st-gallen-gemeinsam-mit-dem-inklusiven-komiktheater-initiiert-michael-schroeder-ein-wildes-schoenes-fest-der-direkten-demokratie",
+     "2025-10-23T08:18:25+02:00"
+    ],
+    [
+     "Androgynous. Portrait of a naked Dancer – Maxim Gorki Theater Berlin – Lola Arias neuer Abend über die performative Kraft der Sexualität",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/androgynous-portrait-of-a-naked-dancer-maxim-gorki-theater-berlin-lola-arias-neuer-abend",
+     "2025-10-19T08:00:40+02:00"
+    ],
+    [
+     "Sankt Falstaff – Schauspiel Bonn – Tilmann Köhler inszeniert die Shakespeare-Überschreibung von Ewald Palmetshofer",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bonn/schauspiel-bonn/sankt-falstaff-schauspiel-bonn-tilmann-koehler-inszeniert-die-shakespeare-ueberschreibung-von-ewald-palmetshofer",
+     "2025-10-18T09:42:11+02:00"
+    ],
+    [
+     "Die Räuber – Staatstheater Nürnberg – Jana Vetten reizt anhand von Schillers Gesetzlosen die Grenzen der Hosenrolle aus",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/nuernberg/staatstheater-nuernberg/die-raeuber-staatstheater-nuernberg-jana-vetten",
+     "2025-10-18T09:03:12+02:00"
+    ],
+    [
+     "Die Verwandlung – Thalia Theater Hamburg – Burhan Qurbani überschreibt Kafka als beunruhigende Zeitdiagnostik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/thalia-theater-hamburg/die-verwandlung-thalia-theater-hamburg-burhan-qrbani",
+     "2025-10-18T08:17:51+02:00"
+    ],
+    [
+     "Auslöschung. Ein Zerfall – Burgtheater Wien – Therese Willstedt schickt den achtfachen Thomas Bernhard auf große Hass-Tour",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/ausloeschung-ein-zerfall-burgtheater-wien",
+     "2025-10-17T09:20:38+02:00"
+    ],
+    [
+     "Vampire's Mountain – Deutsches Schauspielhaus Hamburg – Philippe Quesne poetisiert mit Blutsaugern aller Art das Ende der Welt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/vampires-mountain-deutsches-schauspielhaus-hamburg-philippe-quesne-poetisiert-mit-blutsaugern-aller-art-das-ende-der-welt",
+     "2025-10-17T08:28:27+02:00"
+    ],
+    [
+     "Der Zauberer von Öz. Eine Fußballtragödie – Theater Bremen – Akın Emanuel Şipals Stück über Mezut Özil von Aram Tafreshian uraufgeführt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/bremen/schauspiel-bremen/der-zauberer-von-oez-eine-fussballtragoedie-theater-bremen",
+     "2025-10-17T07:53:30+02:00"
+    ],
+    [
+     "Biedermann und die Brandstifter – Theater Basel – Stefan Pucher inszeniert Max Frischs Stück vom Mitläufertum",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/biedermann-und-die-brandstifter-theater-basel-stefan-pucher-inszeniert-max-frischs-stueck-vom-mitlaeufertum",
+     "2025-10-16T08:23:29+02:00"
+    ],
+    [
+     "Arendt. Denken in finsteren Zeiten – Thalia Theater Hamburg – Tom Kühnel fächert mit Rhea Lemans Stück den Kosmos der Philsophin Hannah Arendt auf",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/thalia-theater-hamburg/arendt-thalia-theater-hamburg",
+     "2025-10-12T11:11:56+02:00"
+    ],
+    [
+     "Maß für Maß – Landestheater Linz – Sebastian Schug frischt Shakespeares Klassiker über Machtmissbrauch auf",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/oberoesterreich/linz/landestheater-linz/landestheater-linz-mass-fuer-mass-sebastian-schug-frischt-shakespeares-klassiker-ueber-machtmissbrauch-spritzig-auf",
+     "2025-10-12T10:41:20+02:00"
+    ],
+    [
+     "The Last Conference – Heimathafen Neukölln – Krzysztof Minkowski lädt zu einer fiktiven Klimakonferenz",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/heimathafen-neukoelln-berlin/in-sonntagsreden-ist-jeder-gruen",
+     "2025-10-12T08:24:40+02:00"
+    ],
+    [
+     "Die Tragödie von Romeo & Julia – Schauspielhaus Graz – Emre Akal inszeniert Shakespeare auf den Plot zugespitzt",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/steiermark/graz/schauspielhaus-graz/die-tragoedie-von-romeo-julia-schauspielhaus-graz-emre-akal-inszeniert-shakespeare-auf-den-plot-zugespitzt",
+     "2025-10-12T08:22:03+02:00"
+    ],
+    [
+     "Onkel Wanja – Schauspiel Köln – Itay Tiran versetzt Tschechows Personal in eine Laborsituation",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/onkel-wanja",
+     "2025-10-12T07:50:53+02:00"
+    ],
+    [
+     "Heimsuchung – Schauspiel Hannover – Adrian Figueroa inszeniert Jenny Erpenbecks wuchtigen Heimatroman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/hannover/schauspiel-hannover/heimsuchung-schauspiel-hannover-adrian-figueroa-inszeniert-jenny-erpenbecks-wuchtigen-heimatroman",
+     "2025-10-11T08:10:51+02:00"
+    ],
+    [
+     "Spiel des Schwebens – Schauspiel Frankfurt – Christina Tscharyiski inszeniert Anja Hillings neues Familienstück",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/spiel-des-schwebens-schauspiel-frankfurt-christina-tscharyiski-inszeniert-anja-hillings-neues-familienstueck",
+     "2025-10-11T08:08:10+02:00"
+    ],
+    [
+     "Der Untertan – Residenztheater München – Alexander Eisenach zeigt Heinrich Manns Romanklassiker als opulent bebilderte Satire",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/der-untertan-residenztheater-muenchen-alexander-eisenach-zeigt-heinrich-manns-romanklassiker-als-opulent-bebilderte-satire",
+     "2025-10-10T08:57:27+02:00"
+    ],
+    [
+     "Mein Schwanensee – Deutsches Schauspielhaus Hamburg – Christoph Marthaler geht mit Elfriede Jelinek in die Muckibude",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/mein-schwanensee",
+     "2025-10-10T07:21:55+02:00"
+    ],
+    [
+     "Blinded by Delight – Friedrichstadt-Palast Berlin – Die neue Grand Show im Herzen Berlins trägt Hoffnung in schwermütige Zeiten",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/friedrichstadt-palast-berlin/blinded-by-delight-friedrichstadt-palast-berlin-die-neue-grand-show-im-herzen-berlins-bringt-hoffnung-in-schwermuetigen-tagen",
+     "2025-10-09T08:41:08+02:00"
+    ],
+    [
+     "Stützliwösch supertrans uno – Schauspielhaus Zürich – Der erste Teil von Kay Matters Vater-Sohn-Road-Movie",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/schauspielhaus-zuerich/stuetzliwoesch-supertrans-uno-schauspielhaus-zuerich",
+     "2025-10-04T09:00:35+02:00"
+    ],
+    [
+     "Die Tore von Gaza – Salzburger Landestheater – Nuran David Calis inszeniert zum Auftakt seiner Salzburger Schauspieldirektion Amir Tibons Bericht",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/salzburg-region/salzburg/salzburger-landestheater/die-tore-von-gaza-salzburger-landestheater-nuran-david-calis-inszeniert-zum-auftakt-seiner-salzburger-schauspieldirektion-amir-tibons-bericht",
+     "2025-10-04T08:14:54+02:00"
+    ],
+    [
+     "Das Rote Haus – Maxim Gorki Theater Berlin – Zur Eröffnung des Herbstsalons erzählen Ersan Mondtag und Till Briegleb mit Emine Sevgi Özdamar von einem Wohnheim für Arbeiterinnen aus der Türkei",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/das-rote-haus-maxim-gorki-theater-zur-eroeffnung-des-herbstsalons-erzaehlen-ersan-mondtag-und-till-briegleb-mit-emine-sevgi-oezdamar-von-einem-wohnheim-fuer-arbeiterinnen-aus-der-tuerkei",
+     "2025-10-03T07:56:21+02:00"
+    ],
+    [
+     "Die Ermittlung – Schauspiel Stuttgart – Burkhard C. Kosminski inszeniert Peter Weiss' Stück über den ersten Frankfurter Auschwitz-Prozess im Stuttgarter Landtag",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/die-ermittlung-schauspiel-stuttgart-burkhard-c-kosminski-inszeniert-peter-weiss-stueck-ueber-den-ersten-frankfurter-auschwitz-prozess-im-stuttgarter-landtag",
+     "2025-10-01T08:24:51+02:00"
+    ],
+    [
+     "Glaube Liebe Hoffnung oder Leistung muss sich leider lohnen – Theater Konstanz – Nina Mattenklotz inszeniert die Uraufführung von Gerhild Steinbuchs Horváth-Überschreibung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/konstanz/theater-konstanz/glaube-liebe-hoffnung-oder-leistung-muss-sich-leider-lohnen-theater-konstanz-nina-mattenklotz-inszeniert-die-urauffuehrung-von-gerhild-steinbuchs-horvath-ueberschreibung",
+     "2025-09-28T09:17:31+02:00"
+    ],
+    [
+     "The Beat Goes On – Theater Bremen – Schorsch Kamerun betreibt zum Jubiläum des Theaters Heimatkunde in der Hansestadt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/bremen/schauspiel-bremen/the-beat-goes-on-theater-bremen-schorsch-kamerun-betreibt-zum-jubilaeum-des-theaters-heimatkunde-in-der-hansestadt",
+     "2025-08-25T08:10:26+02:00"
+    ],
+    [
+     "Horrible Habsburger!  – Theater im Bunker Mödling – Bruno Max und das Ensemble des Theaters zum Fürchten laden in die Geisterbahn der Geschichte",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/niederoesterreich/moedling/theater-im-bunker-in-moedling/horrible-habsburger-theater-im-bunker-moedling-bruno-max-und-das-ensemble-des-theaters-zum-fuerchten-laden-in-eine-geisterbahn-der-geschichte",
+     "2025-08-11T06:59:33+02:00"
+    ],
+    [
+     "Nôt – Kampnagel Hamburg – Marlene Monteiro Freitas eröffnet das Internationale Sommerfest",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/kampnagel-hamburg/not-kampnagel-hamburg-marlene-monteiro-freitas-eroeffnet-das-internationale-sommerfest",
+     "2025-08-07T07:45:05+02:00"
+    ],
+    [
+     "Die Lauchhammer Files – TD Berlin – Lunatiks steigen mit Historiker Lothar Berndorff in die DDR-Geschichte",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/der-theaterdiscounter-berlin/die-lauchhammer-files-td-berlin-lunatiks-steigen-mit-historiker-lothar-berndorff-in-die-ddr-geschichte",
+     "2025-07-12T09:08:05+02:00"
+    ],
+    [
+     "Lange Nacht der Neuen Dramatik – Münchner Kammerspiele – In einem szenischen Marathon präsentiert das Haus die Ergebnisse seiner Schreibresidenzen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/lange-nacht-der-neuen-dramatik-muenchner-kammerspiele",
+     "2025-07-06T07:19:39+02:00"
+    ],
+    [
+     "You came, you saw – Staatsschauspiel Dresden – Ayşe Güvendiren inszeniert mit den Opfern rassistischer Terroranschläge einen No Escape Room",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/you-came-you-saw-staatsschauspiel-dresden-ayse-guevendiren",
+     "2025-06-15T08:16:23+02:00"
+    ],
+    [
+     "Balkan Mosaik – Theater Osnabrück – Die 10. Ausgabe des Festivals Spieltriebe geht auf Zeitreise durchs ehemalige Jugoslawien",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/osnabrueck/theater-osnabrueck/balkan-mosaik-theater-osnabrueck-spieltriebe",
+     "2025-05-31T09:40:38+02:00"
+    ],
+    [
+     "Bewohner – Schauspiel Erlangen – Moritz Sostmann eröffnet das 24. internationale figuren.theater.festival mit einem Abend über Demenz",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/erlangen/theater-erlangen/bewohner",
+     "2025-05-24T07:13:25+02:00"
+    ],
+    [
+     "Superwomen – Theater Ramba Zamba Berlin – Gemeinsam mit vier Ensemblespielerinnen gestalten Jorinde Dröse und Claude De Demo den Feminismus inklusiver",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/theater-rambazamba/superwomen-rambazamba-theater-gemeinsam-mit-vier-ensemblespielerinnen-gestalten-jorinde-droese-und-claude-de-demo-den-feminismus-inklusiver",
+     "2025-05-05T08:08:42+02:00"
+    ],
+    [
+     "Cabaret – Theater Bremen – Andreas Kriegenburg inszeniert das Musical aus dem Berlin zu Beginn der 1930er Jahre",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/bremen/schauspiel-bremen/cabaret-theater-bremen-andreas-kriegenburg-inszeniert-das-musical-aus-dem-berlin-zu-beginn-der-1930er-jahre",
+     "2025-05-04T10:15:55+02:00"
+    ],
+    [
+     "Die Erfindung – Schauspiel Stuttgart – Mit dem Wahrwerden von Fiktion als Horrorfantasie spielt Clemens J. Setz in seinem Auftragswerk",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/die-erfindung-schauspiel-stuttgart-fiktion-als-horrorfantasie-im-auftragswerk-von-clemens-j-setz",
+     "2025-05-04T10:03:17+02:00"
+    ],
+    [
+     "Peer Gynt (she/her) – Landestheater Tübingen – Friederike Drews inszeniert Maria Milisavljevićs Ibsen-Überschreibung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/tuebingen/landestheater-tuebingen/peer-gynt-she-her-landestheater-tuebingen-friederike-drews-inszeniert-maria-milisavljevics-ibsen-ueberschreibung",
+     "2025-04-12T08:10:04+02:00"
+    ],
+    [
+     "Separatfrieden – Theater Hamakom Wien – Österreichische Erstaufführung eines Frühwerks von Tom Stoppard",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-nestroyhof-hamakom/separatfrieden-theater-hamakom-wien-oesterreichische-erstauffuehrung-eines-fruehwerks-von-tom-stoppard",
+     "2025-04-09T07:41:25+02:00"
+    ],
+    [
+     "May Landschaften – Theater Münster – Miriam Ibrahim inszeniert die Lyrik von May Ayim nach einem Text von Penda Diouf",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muenster/theater-muenster/may-landschaften-theater-muenster-miriam-ibrahim-inszeniert-die-lyrik-von-may-ayim-nach-einem-text-von-penda-diouf",
+     "2025-04-05T07:33:41+02:00"
+    ],
+    [
+     "Hospital der Geister – Deutsches Theater Berlin – Jan-Christoph Gockel inszeniert eine neue Version von Lars von Triers Krankenhausserie",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/hospital-der-geister-deutsches-theater-berlin-jan-christoph-gockel-inszeniert-eine-neue-version-von-lars-von-triers-krankenhausserie",
+     "2025-03-30T10:07:35+02:00"
+    ],
+    [
+     "Warten auf Godot – Residenztheater München – Claudia Bauer macht mit Beckett den Balanceakt zwischen Abstrusität und Komik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/warten-auf-godot-residenztheater-muenchen-claudia-bauer-macht-mit-beckett-den-balanceakt-zwischen-abstrusitaet-und-komik",
+     "2025-03-29T08:11:37+01:00"
+    ]
+   ]
+  },
+  "60 Minuten Volksbühne": {
+   "at": 1796166215.5989215,
+   "results": [
+    [
+     "Gesellschaft mit besonderer Hingabe (GmbH) – Theater Basel – Die Teams von Christoph Marthaler und vom Theater Hora vereinigen sich zu einem wunderbar schrägen Bühnen-Unternehmen",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/gesellschaft-mit-besonderer-hingabe-gmbh-theater-basel",
+     "2026-05-08T09:34:29+02:00"
+    ],
+    [
+     "Goodbye Berlin – Volksbühne Berlin – Constanza Macras verabschiedet sich mit einem Abend über die alten und die neuen Zwanziger Jahre von ihrer Hauptstadtbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/goodbye-berlin-volksbuehne-berlin",
+     "2025-10-31T08:48:09+01:00"
+    ],
+    [
+     "Das Rote Haus – Maxim Gorki Theater Berlin – Zur Eröffnung des Herbstsalons erzählen Ersan Mondtag und Till Briegleb mit Emine Sevgi Özdamar von einem Wohnheim für Arbeiterinnen aus der Türkei",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/das-rote-haus-maxim-gorki-theater-zur-eroeffnung-des-herbstsalons-erzaehlen-ersan-mondtag-und-till-briegleb-mit-emine-sevgi-oezdamar-von-einem-wohnheim-fuer-arbeiterinnen-aus-der-tuerkei",
+     "2025-10-03T07:56:21+02:00"
+    ],
+    [
+     "Nôt – Kampnagel Hamburg – Marlene Monteiro Freitas eröffnet das Internationale Sommerfest",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/kampnagel-hamburg/not-kampnagel-hamburg-marlene-monteiro-freitas-eroeffnet-das-internationale-sommerfest",
+     "2025-08-07T07:45:05+02:00"
+    ],
+    [
+     "Mord im Regionalexpress – Theater RambaZamba Berlin – Milan Peschel lässt ein grandioses Ensemble ermitteln",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/theater-rambazamba/mord-im-regionalexpress-theater-rambazamba-berlin",
+     "2025-02-23T08:17:49+01:00"
+    ],
+    [
+     "Changes – Schaubühne Berlin – Thomas Ostermeier schickt das Tatort-Duo Anna Schudt und Jörg Hartmann ins Beziehungsdrama von Maja Zade.",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/changes-schaubuehne-berlin-thomas-ostermeier-schickt-das-tatort-duo-anna-schudt-und-joerg-hartmann-ins-beziehungsdrama-von-maja-zade",
+     "2024-12-01T10:09:33+01:00"
+    ],
+    [
+     "777 / Die sieben Todsünden – Volksbühne Berlin – Christian Filips holt Adalbert von Goldschmidts allegorisches Musikdrama mit gesamtkünstlerischer Sogwirkung zurück auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/777-die-sieben-todsuenden-volksbuehne-berlin-christian-filips-holt-adalbert-von-goldschmidts-musikdrama-zurueck-auf-die-buehne",
+     "2024-11-30T08:59:39+01:00"
+    ],
+    [
+     "Ein von Schatten begrenzter Raum – Schauspiel Köln – Nuran David Calis bringt den gewaltigen autobiografischen Roman von Emine Sevgi Özdamar auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/ein-von-schatten-begrenzter-raum-schauspiel-koeln",
+     "2024-05-09T09:00:13+02:00"
+    ],
+    [
+     "Pygmalion – Deutsches Theater Berlin – Bastian Kraft erzählt die Eliza-Doolittle-Geschichte frei nach Bernard Shaw",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/pygmalion-deutsches-theater-berlin-bastian-kraft-erzaehlt-die-eliza-doolittle-geschichte-frei-nach-bernard-shaw",
+     "2024-04-28T09:18:00+02:00"
+    ],
+    [
+     "ja nichts ist ok – Volksbühne Berlin – René Pollesch und Fabian Hinrichs erzählen im Gehäuse einer Boulevardkomödie vom Leiden am Menschen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/ja-nichts-ist-ok-volksbuehne-berlin",
+     "2024-02-12T09:08:34+01:00"
+    ],
+    [
+     "Fasia – Volksbühne Berlin – Eine BIPoC-Künstler*innengruppe um die Szenografin Elisabeth Gers erforscht das Leben der afrodeutschen Aktivistin Fasia Jansen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/fasia-volksbuehne-berlin-eine-bipoc-kuenstler-innengruppe-um-die-szenografin-elisabeth-gers-erforscht-das-leben-der-afrodeutschen-aktivistin-fasia-jansen",
+     "2023-09-21T07:14:39+02:00"
+    ],
+    [
+     "Mein Gott, Herr Pfarrer! – Volksbühne Berlin – René Pollesch und Volksbühnen-Heimkehrerin Sophie Rois untersuchen den Katholizismus",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/mein-gott-herr-pfarrer-volksbuehne-berlin-rene-pollesch-und-volksbuehnen-heimkehrerin-sophie-rois-untersuchen-den-katholizismus",
+     "2023-06-04T10:44:19+02:00"
+    ],
+    [
+     "Und jetzt? – Volksbühne Berlin – René Pollesch erforscht das legendäre Arbeitertheatertheater des PCK Schwedt und die Gründungsjahre der Benno-Besson-Volksbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/und-jetzt-volksbuehne-berlin-rene-pollesch-erforscht-das-legendaere-arbeitertheatertheater-des-pck-schwedt-und-die-gruendungsjahre-der-benno-besson-volksbuehne",
+     "2022-12-03T10:34:45+01:00"
+    ],
+    [
+     "Hyäne Fischer. Das totale Musical – Volksbühne am Rosa-Luxemburg-Platz – Gen Matriarchat unterwegs sind Marlene Engel und Lydia Haider mit ihrer Hommage an die Nazi-Ikonen parodierende Kunstfigur Hyäne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/hyaene-fischer-das-totale-musical-volksbuehne-am-rosa-luxemburg-platz-gen-matriarchat-fuehren-marlene-engel-und-lydia-haider-mit-ihrer-hommage-an-die-nazi-ikonen-parodierende-kunstfigur-hyaene",
+     "2022-11-11T11:03:12+01:00"
+    ],
+    [
+     "Intolleranza 1960 – Komische Oper Berlin – Marco Štorman schickt Luigi Nonos antifaschistische Oper in die Eiswüste",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/komische-oper-berlin/intolleranza-1960-komische-oper-berlin-marco-storman-schickt-luigi-nonos-antifaschistische-oper-in-die-eiswueste",
+     "2022-09-24T08:12:10+02:00"
+    ],
+    [
+     "Liebe, einfach außerirdisch – Deutsches Theater Berlin – René Pollesch bereitet beim Auswärtsspiel mit Aliens den Schauspieler:innen ein Fest",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/liebe-einfach-ausserirdisch-deutsches-theater-berlin-rene-pollesch-bereitet-beim-auswaertsspiel-mit-aliens-den-schauspieler-innen-ein-fest",
+     "2022-07-02T09:56:45+02:00"
+    ],
+    [
+     "Zertretung 1. Kreuz brechen oder Also alle Arschlöcher abschlachten – Volkstheater Wien – Kay Voges inszeniert Lydia Haiders ersten Teil einer Reihe der Verbalvernichtung",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/volkstheater-wien/zertretung-1-kreuz-brechen-oder-also-alle-arschloecher-abschlachten-volkstheater-wien-kai-voges-inszeniert-lydia-haiders-ersten-teil-einer-reihe-der-verbalvernichtung",
+     "2021-10-15T08:39:40+02:00"
+    ],
+    [
+     "Anthropos, Tyrann (Ödipus) – Volksbühne Berlin – Alexander Eisenach und das Theater des Anthropozän bringen die Klimakatastrophe brutal nahe",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/anthropos-tyrann-oedipus-volksbuehne-berlin-alexander-eisenach-und-das-theater-des-anthropozaen-bringen-die-klimakatastrophe-brutal-nahe",
+     "2021-02-20T09:37:09+01:00"
+    ],
+    [
+     "Neue Horizonte: Eternity für alle! – HAU Berlin – andcompany&Co. bitten Mitglieder des legendären Arbeitertheaters am PCK Schwedt zur Zeitreise",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin/eternity-fuer-alle-neue-horizonte-hau-berlin",
+     "2020-10-16T22:02:37+02:00"
+    ],
+    [
+     "Passing - It's so easy, was schwer zu machen ist – Münchner Kammerspiele – René Pollesch mit einem launigen neuen Metadiskurs über Theater und Trash",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/passing-it-s-so-easy-was-schwer-zu-machen-ist-muenchner-kammerspiele-rene-pollesch-mit-einem-launigen-neuen-metadiskurs-ueber-theater-und-trash",
+     "2020-02-29T09:58:10+01:00"
+    ],
+    [
+     "(Life on earth can be sweet) Donna – Deutsches Theater Berlin – Pollesch treibt in seinem neuen Abend kleine Späße mit klimaneutraler Verwandlung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/life-on-earth-can-be-sweet-donna-deutsches-theater-berlin-pollesch-treibt-in-seinem-neuen-abend-kleine-spaesse-mit-klimaneutraler-verwandlung",
+     "2019-12-15T22:41:29+01:00"
+    ],
+    [
+     "Rosé à Marxeille – Das Kollektiv 'Leien des Alltags' um Nele Stuhler und Jan Koslowski eröffnet die 'Utopie'-Reihe am Volkstheater Rostock",
+     "https://nachtkritik.de/nachtkritiken/deutschland/mecklenburg-vorpommern/rostock/volkstheater-rostock/rose-a-marxeille-das-kollektiv-leien-des-alltags-um-nele-stuhler-und-jan-koslowski-eroeffnet-die-utopie-reihe-am-volkstheater-rostock",
+     "2018-10-27T23:22:29+02:00"
+    ],
+    [
+     "Locus Solus – An der Berliner Volksbühne inszeniert Krzysztof Garbaczewski einen Roman von Raymond Roussel",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/locus-solus",
+     "2016-04-06T18:03:09+02:00"
+    ],
+    [
+     "der die mann – Vollkörperregisseur Herbert Fritsch goes Dada mit Texten von Konrad Bayer an der Berliner Volksbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/der-die-mann",
+     "2015-02-18T07:49:17+01:00"
+    ],
+    [
+     "Der Entertainer – Am Hamburger Schauspielhaus lässt Christoph Marthaler das Genre des Music-Hall-Entertainments erneut untergehen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/2015-02-15-08-15-13",
+     "2015-02-14T08:56:36+01:00"
+    ],
+    [
+     "Männerhort – Jonas Hien inszeniert Kristof Magnussons Erfolgskomödie am Theater Vorpommern",
+     "https://nachtkritik.de/nachtkritiken/deutschland/mecklenburg-vorpommern/greifswald/theater-vorpommern/maennerhort-njonas-hien",
+     "2014-04-04T00:19:38+02:00"
+    ],
+    [
+     "Das Schottenstück – David Marton vertont und bebildert Shakespeare irrlichternd an der Berliner Volksbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/das-schottenstueck-david-marton-vertont-shakespeare-an-der-berliner-volksbuehne",
+     "2013-10-09T07:57:52+02:00"
+    ],
+    [
+     "Das Rheingold – Teil eins von Frank Castorfs Ring des Nibelungen in Bayreuth",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bayreuth/bayreuther-festspiele/rheingold-nfrank-castorf-ring-bayreuth",
+     "2013-07-26T08:35:24+02:00"
+    ],
+    [
+     "5 Tage im Juni – Armin Petras' Abschiedsspektakel am Berliner Gorki-Theater beginnt mit Marton, Nunes, Baumgarten und Petras",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/5-tage-im-juni-armin-petras-abschiedsspektakel-am-berliner-gorki-theater-beginnt-mit-marton-nunes-baumgarten-und-petras",
+     "2013-06-12T07:57:22+02:00"
+    ],
+    [
+     "Neues vom Dauerzustand – René Pollesch denkt am Schauspielhaus Hamburg weiter über die Liebe nach",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/neues-vom-dauerzustand-rene-pollesch-denkt-am-schauspielhaus-hamburg-weiter-ueber-die-liebe-nach-",
+     "2012-09-06T07:55:53+02:00"
+    ],
+    [
+     "Unendlicher Spaß – Die 24-stündige HAU-Reise mit dem Roman von David Foster Wallace durch den utopischen Westen Berlins",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin/unendlicher-spass-die-24-stuendige-hau-reise-mit-dem-roman-von-david-foster-wallace-durch-den-utopischen-westen-berlins",
+     "2012-06-03T17:43:52+02:00"
+    ],
+    [
+     "Der Meister und Margarita – Kay Voges inszeniert Bulgakows Roman in Dortmund mit Livemusik von Paul Wallfisch und Botanica",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/der-meister-und-margarita-kay-voges-inszeniert-bulgakows-roman-in-dortmund-mit-livemusik-von-paul-wallfisch-und-botanica",
+     "2012-03-16T07:41:55+01:00"
+    ],
+    [
+     "Schiller Thriller – Massimo Furlan widmet dem Historiker Schiller bei den Schillertagen in Mannheim ein globalisierungskritisches Pop-Spektakel",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/mannheim/internationale-schillertage-mannheim/schiller-thriller-massimo-furlan-widmet-dem-historiker-schiller-bei-den-schillertagen-in-mannheim-ein-globalisierungskritisches-pop-spektakel-",
+     "2011-06-08T07:48:04+02:00"
+    ],
+    [
+     "Revolution Now! – Gob Squad beschwört umstürzlerische Energie im Großen Haus der Volksbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/revolution-now-gob-squad-beschwoert-umstuerzlerische-energie-im-grossen-haus",
+     "2010-02-04T10:09:40+01:00"
+    ],
+    [
+     "Die Pest – Mit Martin Kloepfers Camus-Inszenierung kommt die Intendanz Reese in der Normalität an",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/die-pest-mit-martin-kloepfers-camus-inszenierung-kommt-die-intendanz-reese-in-der-normalitaet-an",
+     "2010-01-30T19:00:25+01:00"
+    ],
+    [
+     "Antonius und Cleopatra – Roll, Wägelchen, roll! Stefan Pucher inszeniert Shakespeare",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/antonius-und-cleopatra-roll-waegelchen-roll-stefan-pucher-inszeniert-shakespeare",
+     "2009-12-20T21:49:41+01:00"
+    ],
+    [
+     "M.S. Adenauer – Schorsch Kamerun zeigt sich seltsam zahnlos",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/ms-adenauer-schorsch-kamerun-zeigt-sich-seltsam-zahnlos",
+     "2009-03-06T01:00:09+01:00"
+    ],
+    [
+     "Die Maßnahme/ Mauser – Castorf inszeniert Brecht/ Eisler/ Müller, Meg Stuart choreographiert dazu",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/die-massnahme-mauser-castorf-inszeniert-brecht-eisler-mueller-meg-stuart-choreographiert-dazu",
+     "2008-03-19T08:10:03+01:00"
+    ]
+   ]
+  },
   "ANTILLECTUAL": {
    "at": 1795872782.773587,
    "results": []
@@ -7393,8 +8108,22 @@
    "at": 1796054708.3736024,
    "results": []
   },
+  "Black Pearl": {
+   "at": 1796166255.4771743,
+   "results": [
+    [
+     "Hillbrowification – Maxim Gorki Theater / Ruhrtriennale – Constanza Macras und das Hillbrow Theatre Project versetzen dem Tanztheater einen Energiestoß",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/hillbrowification-am-berliner-maxim-gorki-theater-versetzen-constanza-macras-und-das-hillbrow-theatre-project-dem-tanztheater-einen-energiestoss",
+     "2018-06-01T08:58:30+02:00"
+    ]
+   ]
+  },
+  "Black Pearl Sophiensaele": {
+   "at": 1796166258.1808739,
+   "results": []
+  },
   "Black Pope + Furie + Yetzt": {
-   "at": 1795872727.2507312,
+   "at": 1796166350.1077673,
    "results": []
   },
   "Bragolin + Carrellee": {
@@ -7422,8 +8151,18 @@
    "results": []
   },
   "Coilguns": {
-   "at": 1795872753.8797815,
+   "at": 1796166368.122901,
    "results": []
+  },
+  "Crave": {
+   "at": 1796166248.699791,
+   "results": [
+    [
+     "Gier:Crave – Schauspiel Frankfurt – Robert Borgmann findet schwindelerregende Bilder für Sarah Kanes Existenzschmerz",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/gier-crave-schauspiel-frankfurt-robert-borgmann-findet-schwindelerregend-dunkle-bilder-fuers-sarah-kanes-existenzschmerz",
+     "2020-09-13T23:00:00+02:00"
+    ]
+   ]
   },
   "Das Bildnis des Dorian Gray": {
    "at": 1794744576.8118665,
@@ -7461,7 +8200,7 @@
    ]
   },
   "Deutscher Herbst": {
-   "at": 1795872777.9680784,
+   "at": 1796166390.6984942,
    "results": [
     [
      "House of Hopes – Volksbühne am Rosa-Luxemburg-Platz Berlin – Rimini Protokoll eröffnen die Volksbühnen-Intendanz von Matthias Lilienthal mit einer globalen Demokratiebesinnung",
@@ -7909,7 +8648,7 @@
    "results": []
   },
   "Die Wildente": {
-   "at": 1795618212.6162937,
+   "at": 1796166187.1575515,
    "results": [
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
@@ -8635,6 +9374,20 @@
    "at": 1796054530.5190725,
    "results": []
   },
+  "Frida Zack": {
+   "at": 1796166217.195901,
+   "results": [
+    [
+     "Die Eroberung von Mexico – Die Salzburger Festspiele zeigen als erste szenische Produktion Wolfgang Rihms Musik-Theater in einer Inszenierung von Peter Konwitschny",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/salzburg-region/salzburg/salzburger-festspiele/die-eroberung-von-mexico-die-salzburger-festspiele-bringen-als-erste-szenische-produktion-dieses-sommers-wolfgang-rihms-musik-theater-in-einer-inszenierung-von-peter-konwitschny-in-der-felsenreitschule",
+     "2015-07-26T07:49:29+02:00"
+    ]
+   ]
+  },
+  "Frida Zack Sophiensaele": {
+   "at": 1796166218.9741561,
+   "results": []
+  },
   "FÏX8:SËD8 + NEROGRIS + SCHNEIDER": {
    "at": 1795533213.4243853,
    "results": []
@@ -8642,6 +9395,641 @@
   "German Autumn": {
    "at": 1795872784.0989897,
    "results": []
+  },
+  "Gier": {
+   "at": 1796166246.3462572,
+   "results": [
+    [
+     "Der Auftrag – Staatstheater Cottbus – Javor Gardev inszeniert Heiner Müllers Revolutionsstück mit Samuel Finzi als Mann im Fahrstuhl",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/der-auftrag-staatstheater-cottbus",
+     "2026-11-29T09:23:50+01:00"
+    ],
+    [
+     "Kabale und Liebe – Deutsches Theater Berlin – Anne Lenk wendet Schillers Trauerspiel über tödliche Klassengegensätze ins Zeitlose",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk",
+     "2026-11-28T09:40:25+01:00"
+    ],
+    [
+     "Hundesohn – Theater Münster – Nurkan Erpulat adaptiert Ozan Zakariya Keskinkılıçs Debütroman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muenster/theater-muenster/hundesohn-theater-muenster-nurkan-erpulat-adaptiert-ozan-zakariya-keskinkilics-debuetroman",
+     "2026-11-28T09:30:35+01:00"
+    ],
+    [
+     "Meister und Margarita – Nationaltheater Mannheim – Maxim Didenko dringt mit Bilderrauschen ins Herz von Michail Bulgakows Roman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/mannheim/nationaltheater-mannheim/meister-und-margarita-nationaltheater-mannheim-maxim-didenko-dringt-mit-bilderrauschen-ins-herz-von-michail-bulgakows-roman",
+     "2026-11-28T08:17:52+01:00"
+    ],
+    [
+     "Catarina oder Von der Schönheit, Faschisten zu töten – Volkstheater München – Christian Stückl inszeniert Tiago Rodrigues' Skandalstück",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/catarina-oder-von-der-schoenheit-faschisten-zu-toeten-volkstheater-muenchen-christian-stueckl-inszeniert-tiago-rodrigues-skandalstueck",
+     "2026-11-27T08:00:53+01:00"
+    ],
+    [
+     "Dracula (baby teeth) – Schlosstheater Moers – lynn t musiols Satire auf den Vampirismus der Konsumgesellschaft",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/moers/schlosstheater-moers/dracula-baby-teeth-schlosstheater-moers-lynn-t-musiols-satire-auf-den-vampirismus-der-konsumgesellschaft",
+     "2026-11-27T07:18:06+01:00"
+    ],
+    [
+     "Schwarze Leute. Reclaiming Memories – Sophiensæle Berlin – Ein Dokumentarabend von Simone Dede Ayivi untersucht institutionellen Rassismus in der Bundesrepublik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin/schwarze-leute-reclaiming-memories-sophiensaele-berlin-ein-dokumentarabend-von-simone-dede-ayivi-untersucht-institutionellen-rassismus-in-der-bundesrepublik",
+     "2026-11-26T07:59:09+01:00"
+    ],
+    [
+     "Bambi – Münchner Residenztheater – Schorsch Kamerun bringt Felix Saltens Roman als bunte Gegenwarts-Revue auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/bambi-muenchner-residenztheater-schorsch-kamerun-bringt-felix-saltens-roman-auf-die-buehne",
+     "2026-11-22T09:10:03+01:00"
+    ],
+    [
+     "Lolita / Young and Beautiful – Hessisches Staatstheater Darmstadt – Isabella Roumiantsev kombiniert Nabokovs Missbrauchs-Roman mit ihren Recherchen zur Epstein-Komplizin Ghislaine Maxwell",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/darmstadt/hessisches-staatstheater-darmstadt/lolita-young-and-beautiful-isabella-roumiantsev-kombiniert-nabokovs-missbrauchs-roman-mit-ihren-recherchen-zur-epstein-komplizin-ghislaine-maxwell",
+     "2026-11-21T09:14:19+01:00"
+    ],
+    [
+     "Der kleine Prinz / Kleine Prinzen – Schauspielhaus Zürich & Theater Basel – Antú Romero Nunes erkundet den berühmten Stoff von Antoine de Saint-Exupéry",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/der-kleine-prinz-kleine-prinzen-schauspielhaus-zuerich-theater-basel-antu-romero-nunes-saint-exupery",
+     "2026-11-15T09:43:44+01:00"
+    ],
+    [
+     "Meister und Margarita –  Staatsschauspiel Dresden – Lilja Rupprecht versucht eine zeitlose Adaption von Michail Bulgakows Roman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/meister-und-margarita-staatsschauspiel-dresden-lilja-rupprecht-versucht-eine-zeitlose-adaption-von-michail-bulgakows-roman",
+     "2026-11-15T08:27:07+01:00"
+    ],
+    [
+     "Ein Übertritt (alles auf Ende) – Schauspielhaus Graz – Das Digitaltheater-Duo DARUM zeigt Elfriede Jelinek auf Science-Fiction-Reise",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/steiermark/graz/schauspielhaus-graz/ein-uebertritt-alles-auf-ende-schauspielhaus-graz-das-digitaltheater-duo-darum-zeigt-elfriede-jelinek-auf-science-fiction-reise",
+     "2026-11-15T07:47:17+01:00"
+    ],
+    [
+     "Ich möchte lieber nicht – Staatsschauspiel Dresden – Katrin Plötner schickt Hermann Melvilles großen Verweigerer Bartleby durch die Bürohölle",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/ich-moechte-lieber-nicht-staatsschauspiel-dresden-katrin-ploetner-schickt-hermann-melvilles-grossen-verweigerer-bartleby-durch-die-buerohoelle",
+     "2026-11-14T09:48:06+01:00"
+    ],
+    [
+     "Gym – Stadttheater Ingolstadt – Jessica Weisskirchens grandiose Adaption des Erfolgsromans von Verena Keßler",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/ingolstadt/theater-ingolstadt/gym-stadttheater-ingolstadt-verena-kessler-jessica-weisskirchen",
+     "2026-11-14T09:25:48+01:00"
+    ],
+    [
+     "Der blinde Passagier – Schauspielhaus Salzburg – Fanny Brunner inszeniert Maria Lazars Stück als Schule der Empathie",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/salzburg-region/salzburg/schauspielhaus-salzburg-2/der-blinde-passagier-schauspielhaus-salzburg",
+     "2026-11-13T09:13:53+01:00"
+    ],
+    [
+     "Weil der Frieden Zucker ist! – Deutsches Schauspielhaus Hamburg – Anita Vulesica bringt eine Antikriegserzählung von Georges Perec auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/weil-der-frieden-zucker-ist-deutsches-schauspielhaus-hamburg-anita-vulesica-bringt-eine-antikriegserzaehlung-von-georges-perec-auf-die-buehne",
+     "2026-11-08T09:19:31+01:00"
+    ],
+    [
+     "Mietmarkt – TEATA im Nestroyhof Hamakon Wien – Das Institut für Medien, Politik und Theater durchleuchtet die lokale Wohnsituation",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-nestroyhof-hamakom/mietmarkt-teata-wien",
+     "2026-11-08T08:17:36+01:00"
+    ],
+    [
+     "Motor – Staatstheater Kassel – Frankfurter Hauptschule schicken Brecht und Müller auf Irrfahrt durch die Postmoderne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/kassel/staatstheater-kassel/motor-staatstheater-kassel-frankfurter-hauptschule-schicken-brecht-und-mueller-auf-irrfahrt-durch-die-postmoderne",
+     "2026-11-07T08:26:22+01:00"
+    ],
+    [
+     "Kleiner Mann – was nun? – Schauspiel Frankfurt – Mit opulenter Bildsprache nähert sich Luise Voigt dem Arbeitslosen-Roman von Hans Fallada",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/kleiner-mann-was-nun-mit-opulenter-bildsprache-naehert-sich-luise-voigt-dem-arbeitslosen-roman-von-hans-fallada",
+     "2026-10-31T09:25:16+01:00"
+    ],
+    [
+     "Ein Volksfeind – Münchner Volkstheater – Sapir Heller hetzt durch Henrik Ibsens Drama und verliert unterwegs den Autor",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/ein-volksfeind",
+     "2026-10-31T07:21:42+01:00"
+    ],
+    [
+     "Mata Leão – Volksbühne am Rosa-Luxemburg-Platz Berlin – Davi Pontes und Wallace Ferreira zelebrieren Tanz als Selbstverteidigung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/mata-leao-volksbuehne-am-rosa-luxemburg-platz-berlin-davi-pontes-und-wallace-ferreira-zelebrieren-tanz-als-selbstverteidigung",
+     "2026-10-30T07:38:11+01:00"
+    ],
+    [
+     "Amadeus – Staatsschauspiel Dresden – Daniela Löffner erkundet mit Peter Shaffers Mozart-Stück die Triebkräfte künstlerischen Schaffens",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/amadeus-staatsschauspiel-dresden-daniela-loeffner-stellt-mit-peter-shaffers-mozart-stueck-die-frage-nach-den-antrieben-fuer-kunst",
+     "2026-10-27T08:36:58+01:00"
+    ],
+    [
+     "Antigone. Der Abschied – Schaubühne Berlin – Alexander Zeldins Familiendrama um Abschied, Trauer und Verdrängung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/antigone-der-abschied-alexander-zeldins-familiendrama-um-abschied-trauer-und-verdraengung",
+     "2026-10-25T09:52:21+01:00"
+    ],
+    [
+     "Paris danach – Deutsches Theater Göttingen – Schirin Khodadadian bringt Laurent Gaudés Text über die Terroranschläge 2015 zur deutschen Erstaufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/paris-danach-schirin-khodadadian-bringt-laurent-gaudes-text-ueber-die-terroranschlaege-2015-zur-deutschen-erstauffuehrung",
+     "2026-10-25T09:33:05+01:00"
+    ],
+    [
+     "Der öffentliche Raum – Hessisches Landestheater Marburg – Anne Decker inszeniert Ulrike Syhas Stück",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/marburg/hessisches-landestheater-marburg/der-oeffentliche-raum-hessisches-landestheater-marburg-anne-decker-inszeniert-ulrike-syhas-stueck",
+     "2026-10-25T07:26:02+01:00"
+    ],
+    [
+     "Der fliegende Holländer – Deutsche Oper Berlin – Milo Rau geht mit Wagner den Nahostkonflikt an",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsche-oper-berlin/der-fliegende-hollaender-deutsche-oper-berlin-milo-rau-geht-mit-wagner-den-nahostkonflikt-an",
+     "2026-10-25T05:19:39+01:00"
+    ],
+    [
+     "Der Nebel von Dybern – Theater Konstanz – Philipp Preuss zeigt Maria Lazars Thriller über Technologie und Wirtschaft am Beginn des NS-Terrors",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/konstanz/theater-konstanz/der-nebel-von-dybern-theater-konstanz-philipp-preuss-zeigt-maria-lazars-thriller-ueber-technologie-und-wirtschaft-am-beginn-des-ns-terrors",
+     "2026-10-24T09:13:18+02:00"
+    ],
+    [
+     "Die Jane-Austen-Methode – Theater Freiburg – Isabelle Redfern und Golda Barton befragen mit Jane Austen heutige Geschlechterverhältnisse",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/freiburg/theater-freiburg/die-jane-austen-methode-theater-freiburg-isabelle-redfern-golda-barton",
+     "2026-10-24T08:19:38+02:00"
+    ],
+    [
+     "Jugend ohne Gott – Münchner Kammerspiele – Felicitas Brucker inszeniert Ödön von Horváths brisanten Stoff über ideologische Formung der Jugend",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/jugend-ohne-gott-muenchner-kammerspiele-felicitas-brucker-inszeniert-oedoen-von-horvaths-brisanten-stoff-ueber-ideologische-formung-der-jugend",
+     "2026-10-18T08:21:41+02:00"
+    ],
+    [
+     "(Münchner) Verkehr – Münchner Kammerspiele – Marie Schleef inszeniert eine Straßenverkehrs-Choreografie inspiriert von Valeska Gert",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/muenchner-verkehr-muenchner-kammerspiele-marie-schleef-valeska-gert",
+     "2026-10-17T09:51:21+02:00"
+    ],
+    [
+     "Die Möwe – Düsseldorfer Schauspielhaus – Barbara Frey inszeniert Anton Tschechow",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/duesseldorf/duesseldorfer-schauspielhaus/die-moewe-duesseldorfer-schauspielhaus-barbara-frey-anton-tschechow",
+     "2026-10-17T09:38:49+02:00"
+    ],
+    [
+     "König Ubu – Burgtheater Wien – Stefan Bachmann inszeniert Alfred Jarrys Satire über die Gier nach Macht",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/koenig-ubu-burgtheater-wien-stefan-bachmann-inszeniert-alfred-jarrys-satire-ueber-die-gier-nach-macht",
+     "2026-10-17T09:12:01+02:00"
+    ],
+    [
+     "Die Holländerinnen – Deutsches Theater Berlin – Jan Friedrich bringt Dorothee Elmigers Roman auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-hollaenderinnen-deutsches-theater-berlin-jan-friedrich-dorothee-elmiger",
+     "2026-10-17T08:20:35+02:00"
+    ],
+    [
+     "König Richard der Dritte – Schauspiel Stuttgart – Andreas Kriegenburg inszeniert Shakespeares Tyrannen-Drama mit vielen Lachnummern",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/richard-iii-schauspiel-stuttgart-andreas-kriegenburg-inszeniert-shakespeares-tyrannen-drama",
+     "2026-10-17T08:02:26+02:00"
+    ],
+    [
+     "Die Möwe – Theater Basel – Jaz Woodcock-Stewart erzählt Tschechows Künstlerdrama in einer aufgerauten Neufassung von Martin Crimp",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/die-moewe-theater-basel-jaz-woodcock-stewart-erzaehlt-tschechows-kuenstlerdrama-in-einer-aufgerauten-neufassung-von-martin-crimp",
+     "2026-10-15T07:57:21+02:00"
+    ],
+    [
+     "König Lear – Residenztheater München – Elsa-Sophie Jach inszeniert Shakespeares Verrats- und Machtdrama mit Manfred Zapatka als Lear",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/koenig-lear-residenztheater-muenchen-elsa-sophie-jach-inszeniert-shakespeares-verrats-und-machtdrama-mit-manfred-zapatka-als-lear",
+     "2026-10-11T09:30:00+02:00"
+    ],
+    [
+     "hamlet, sun off – Theater Münster – Thomas Köck überschreibt Shakespeares Drama mit vielen Schlagworten und viel Videokunst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muenster/theater-muenster/hamlet-sun-off-theater-muenster-thomas-koeck-ueberschreibt-shakespeares-drama-mit-vielen-schlagworten-und-viel-videokunst",
+     "2026-10-11T09:28:40+02:00"
+    ],
+    [
+     "Haus zur Sonne – Schauspiel Hannover – Adrian Figueroa zeigt Thomas Melles dystopischen Roman über eine Selbstmord-Klinik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/hannover/schauspiel-hannover/haus-zur-sonne-schauspiel-hannover-adrian-figueroa-zeigt-thomas-melles-dystopisches-stueck-ueber-eine-selbstmord-klinik",
+     "2026-10-10T08:49:19+02:00"
+    ],
+    [
+     "Dschinns – Thalia Theater Hamburg – Hakan Savaş Mican inszeniert den deutsch-türkischen Familienroman von Fatma Aydemir",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/thalia-theater-hamburg/dschinns-thalia-theater-hamburg-hakan-savas-mican-inszeniert-den-deutsch-tuerkischen-familienroman-von-fatma-aydemir",
+     "2026-10-10T07:44:05+02:00"
+    ],
+    [
+     "Die verlorene Ehre der Katharina Blum – Staatstheater Augsburg – Tom Kühnel mit einer historischen Medienanalyse",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/augsburg/staatstheater-augsburg/die-verlorene-ehre-der-katharina-blum-staatstheater-augsburg-tom-kuehnel-mit-einer-historischen-medienanalyse",
+     "2026-10-10T06:30:29+02:00"
+    ],
+    [
+     "Das Vermächtnis – Schauspiel Leipzig – Enrico Lübbe inszeniert Matthew López' Marathonstück",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/leipzig1/schauspiel-leipzig/das-vermaechtnis-schauspiel-leipzig-enrico-luebbe-inszeniert-matthew-lopez-marathonstueck",
+     "2026-10-04T09:17:02+02:00"
+    ],
+    [
+     "Das Prinzip Hoffnung – Badisches Staatstheater Karlsruhe – Regisseur Stephan Kimmig und Komponist PC Nackt zeigen philosophisches Musiktheater nach Ernst Bloch",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/karlsruhe/badisches-staatstheater/das-prinzip-hoffnung-badisches-staatstheater-karlsruhe-regisseur-stephan-kimmig-und-komponist-pc-nackt-zeigen-philosophisches-musiktheater-nach-ernst-bloch",
+     "2026-10-04T08:45:09+02:00"
+    ],
+    [
+     "Faust. Der Tragödie zweiter Teil – Deutsches Nationaltheater Weimar – Stas Zhyrkov holt den alten Goethe in Weimar überwältigend in eine dystopische Gegenwart",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/faust-der-tragoedie-zweiter-teil-deutsche-nationaltheater-weimar-stas-zhyrkov-holt-den-alten-goethe-in-weimar-ueberwaeltigend-in-eine-dystopische-gegenwart",
+     "2026-10-04T07:47:58+02:00"
+    ],
+    [
+     "Mononoke – Volksbühne Berlin – Satoko Ichihara macht Manga-Theater mit Starbesetzung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/mononoke-volksbuehne-berlin-satoko-ichihara-macht-manga-theater-mit-starbesetzung",
+     "2026-10-04T02:47:41+02:00"
+    ],
+    [
+     "Viel Lärm um Nichts – Staatstheater Darmstadt – Leander Haußmann frönt mit Shakespeares Komödie der Lust am puren Spiel",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/darmstadt/hessisches-staatstheater-darmstadt/viel-laerm-um-nichts-staatstheater-darmstadt-leander-haussmann-froent-mit-shakespeares-komoedie-der-lust-am-puren-spiel",
+     "2026-10-03T09:09:23+02:00"
+    ],
+    [
+     "Romeo und Julia / Mama, bitte lern Deutsch – Theater und Orchester Heidelberg – Am Auftaktwochenende der neuen Intendantin Bernadette Sonnenbichler gibt es Werke von Shakespeare und Tahsim Durgun",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/heidelberg/theater-heidelberg/romeo-und-julia-mama-bitte-lern-deutsch-theater-und-orchester-heidelberg-am-auftaktwochenende-der-neuen-intendantin-bernadette-sonnenbichler-gibt-es-werke-von-shakespeare-und-tahsim-durgun",
+     "2026-10-03T08:55:01+02:00"
+    ],
+    [
+     "Perfection – Volksbühne am Rosa-Luxemburg-Platz Berlin – Anta Recke bringt im Prater Vincenzo Latronicos Roman über die Berlin-Boheme der Nuller und Zehner Jahre unter die Leute",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/perfection-anta-recke-bringt-im-prater-vincenzo-latronicos-roman-unter-die-leute",
+     "2026-10-03T08:46:31+02:00"
+    ],
+    [
+     "Catarina oder Von der Schönheit, Faschisten zu töten – Theater Bremen – Alize Zandwijk inszeniert Tiago Rodrigues' Stück über Widerstand und festgefahrene Traditionen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/bremen/schauspiel-bremen/catarina-oder-von-der-schoenheit-faschisten-zu-toeten-theater-bremen-alize-zandwijk-inszeniert-tiago-rodrigues-stueck-ueber-widerstand-und-festgefahrene-traditionen",
+     "2026-10-03T08:38:14+02:00"
+    ],
+    [
+     "Red Zone – Mecklenburgisches Staatstheater – Helene Hegemann, River Roux und Bibiana Mendes widmen sich einer besonderen Volksversammlung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/mecklenburg-vorpommern/schwerin/mecklenburgisches-staatstheater-schwerin/red-zone-mecklenburgisches-staatstheater-helene-hegemann-river-roux-und-bibiana-mendes-widmen-sich-einer-besonderen-volksversammlung",
+     "2026-10-03T07:49:34+02:00"
+    ],
+    [
+     "House of Hopes – Volksbühne am Rosa-Luxemburg-Platz Berlin – Rimini Protokoll eröffnen die Volksbühnen-Intendanz von Matthias Lilienthal mit einer globalen Demokratiebesinnung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/house-of-hopes-volksbuehne-am-rosa-luxemburg-platz-berlin-rimini-protokoll-eroeffnen-die-volksbuehnen-intendanz-von-matthias-lilienthal-mit-einer-globalen-demokratiebesinnung",
+     "2026-10-02T10:22:10+02:00"
+    ],
+    [
+     "Bye Bye Lolita – Residenztheater München – Nora Schlocker bringt Lea Ruckpauls Lolita-Kontergesang auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/bye-bye-lolita-residenztheater-muenchen-nora-schlocker-bringt-lea-ruckpauls-lolita-kontergesang-auf-die-buehne",
+     "2026-10-02T07:52:02+02:00"
+    ],
+    [
+     "Fremde Sonne II und III – Schauspielhaus Hamburg – Karin Beier und Roland Schimmelpfennig legen die nächsten Folgen ihrer Antiken-Serie vor",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/fremde-sonne-ii-und-iii-schauspielhaus-hamburg-karin-beier-und-roland-schimmelpfennig-legen-die-naechsten-folgen-ihrer-antiken-serie-vor",
+     "2026-09-28T09:39:32+02:00"
+    ],
+    [
+     "Die Dreigroschenoper – Residenztheater München – Philipp Stölzl zelebriert Kurt Weills Musik und grenzt sich von der Oper ab",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/die-dreigroschenoper-residenztheater-muenchen-philipp-stoelzl-macht-dem-oktoberfest-mit-brecht-weill-haupmann-konkurrenz",
+     "2026-09-28T07:48:44+02:00"
+    ],
+    [
+     "Tag und Nacht – Schauspiel Köln – Lily Sykes inszeniert die Uraufführung des neuen Stücks von Roland Schimmelpfennig",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/tag-und-nacht-schauspiel-koeln-lily-sykes-inszeniert-die-urauffuehrung-des-neuen-stuecks-von-roland-schimmelpfennig",
+     "2026-09-28T07:12:59+02:00"
+    ],
+    [
+     "Neuer Versuch – Staatsschauspiel Dresden – Clément und Guillaume Papachristou bringen die Unterschiede von behinderten und nichtbehinderten Menschen zum Tanzen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/neuer-versuch-staatsschauspiel-dresden-clement-und-guillaume-papachristou-bringen-die-unterschiede-von-behinderten-und-nichtbehinderten-menschen-zum-tanzen",
+     "2026-09-27T09:02:47+02:00"
+    ],
+    [
+     "Deutscher Herbst – Ruhrtriennale – Christopher Rüping assoziiert sich durch einen Gehörgang",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrtriennale/deutscher-herbst-ruhrtriennale-christopher-rueping-assoziiert-sich-durch-einen-gehoergang",
+     "2026-09-27T07:43:59+02:00"
+    ],
+    [
+     "Thyestes – Mecklenburgisches Staatstheater – Joanna Lewicka gibt ihren Einstand als Schweriner Schauspieldirektorin mit Senecas düsterem Bruderkampf",
+     "https://nachtkritik.de/nachtkritiken/deutschland/mecklenburg-vorpommern/schwerin/mecklenburgisches-staatstheater-schwerin/thyestes-mecklenburgisches-staatstheater-joanna-lewicka-gibt-ihren-einstand-als-schweriner-schauspieldirektorin-mit-senecas-duesterem-bruderkampf",
+     "2026-09-26T09:59:04+02:00"
+    ],
+    [
+     "Die Waffen nieder! – Schauspielhaus Graz – Sandra Strunz bringt Bertha von Suttners Pazifismus-Klassiker auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/steiermark/graz/schauspielhaus-graz/die-waffen-nieder-schauspielhaus-graz-sandra-strunz-bertha-von-suttner",
+     "2026-09-26T09:51:19+02:00"
+    ],
+    [
+     "Der aufhaltsame Aufstieg des Arturo Ui – Theater Münster – Ruth Mensah gewinnt Bertolt Brechts Hitler-Parabel eine ungewöhnliche Lesart ab",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muenster/theater-muenster/der-aufhaltsame-aufstieg-des-arturo-ui-theater-muenster",
+     "2026-09-26T07:59:02+02:00"
+    ],
+    [
+     "Meine Kirschen, mein Garten, mein Geld – Theater Bonn – Rebekka David zeigt Tschechows versetzt Tschechow ins Zeitalter neoliberaler Selbstausbeutung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bonn/schauspiel-bonn/meine-kirschen-mein-garten-mein-geld-theater-bonn-rebekka-david-zeigt-tschechows-versetzt-tschechow-ins-zeitalter-neoliberaler-selbstausbeutung",
+     "2026-09-20T08:38:47+02:00"
+    ],
+    [
+     "Die Holländerinnen – Theater Magdeburg – Clara Weyde wagt die Uraufführung von Dorothee Elmigers preisgekrönten Roman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen-anhalt/magdeburg/theater-magdeburg/die-hollaenderinnen-theater-magdeburg-clara-weyde-wagt-die-urauffuehrung-von-dorothee-elmigers-preisgekroenten-roman",
+     "2026-09-20T08:28:06+02:00"
+    ]
+   ]
+  },
+  "Gier Deutsches Theater": {
+   "at": 1796166299.064254,
+   "results": [
+    [
+     "Kabale und Liebe – Deutsches Theater Berlin – Anne Lenk wendet Schillers Trauerspiel über tödliche Klassengegensätze ins Zeitlose",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk",
+     "2026-11-28T09:40:25+01:00"
+    ],
+    [
+     "Weil der Frieden Zucker ist! – Deutsches Schauspielhaus Hamburg – Anita Vulesica bringt eine Antikriegserzählung von Georges Perec auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/weil-der-frieden-zucker-ist-deutsches-schauspielhaus-hamburg-anita-vulesica-bringt-eine-antikriegserzaehlung-von-georges-perec-auf-die-buehne",
+     "2026-11-08T09:19:31+01:00"
+    ],
+    [
+     "Paris danach – Deutsches Theater Göttingen – Schirin Khodadadian bringt Laurent Gaudés Text über die Terroranschläge 2015 zur deutschen Erstaufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/paris-danach-schirin-khodadadian-bringt-laurent-gaudes-text-ueber-die-terroranschlaege-2015-zur-deutschen-erstauffuehrung",
+     "2026-10-25T09:33:05+01:00"
+    ],
+    [
+     "Die Holländerinnen – Deutsches Theater Berlin – Jan Friedrich bringt Dorothee Elmigers Roman auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-hollaenderinnen-deutsches-theater-berlin-jan-friedrich-dorothee-elmiger",
+     "2026-10-17T08:20:35+02:00"
+    ],
+    [
+     "Faust. Der Tragödie zweiter Teil – Deutsches Nationaltheater Weimar – Stas Zhyrkov holt den alten Goethe in Weimar überwältigend in eine dystopische Gegenwart",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/faust-der-tragoedie-zweiter-teil-deutsche-nationaltheater-weimar-stas-zhyrkov-holt-den-alten-goethe-in-weimar-ueberwaeltigend-in-eine-dystopische-gegenwart",
+     "2026-10-04T07:47:58+02:00"
+    ],
+    [
+     "Deutscher Herbst – Ruhrtriennale – Christopher Rüping assoziiert sich durch einen Gehörgang",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrtriennale/deutscher-herbst-ruhrtriennale-christopher-rueping-assoziiert-sich-durch-einen-gehoergang",
+     "2026-09-27T07:43:59+02:00"
+    ],
+    [
+     "Welcome to Schöny – Deutsches Theater Göttingen – Erich Sidler bringt eine neue Rebekka-Kricheldorf-Komödie mit erfreulichen Nach- und Nebenwirkungen auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/welcome-to-schoeny-deutsches-theater-goettingen-erich-siedler-bringt-eine-neue-rebekka-kricheldorf-komoedie-mit-erfreulichen-nach-und-nebenwirkungen-auf-die-buehne",
+     "2026-09-06T08:02:38+02:00"
+    ],
+    [
+     "neunzehnhundertzweiundvierzig MemoRails Göttingen – Deutsches Theater Göttingen – Gernot Grünewald führt auf die Gleise zwischen NS-Vergangenheit und unserer Gegenwart",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/neunzehnhundertzweiundvierzig-memorails-goettingen-deutsches-theater-goettingen",
+     "2026-08-30T09:52:49+02:00"
+    ],
+    [
+     "Der Menschenfeind – Deutsches Nationaltheater Weimar – Jörg Pohl verlegt Molière fürs Open Air im E-Werk aufs Weinfest",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/der-menschenfeind-nationaltheater-weimar-joerg-pohl-verlegt-moliere-aufs-weinfest",
+     "2026-06-06T09:55:22+02:00"
+    ],
+    [
+     "Polaris – Ruhrfestspiele Recklinghausen/Deutsches Theater Berlin – Jan-Christoph Gockels Antarktis-Abend über Isolation und menschliche Hybris",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrfestspiele-recklinghausen/polaris-ruhrfestspiele-recklinghausen-deutsches-theater-berlin-jan-christoph-gockels-antarktis-befragung",
+     "2026-05-17T09:39:11+02:00"
+    ],
+    [
+     "Sturm auf Berlin – Berliner Ensemble – Ein Rechercheprojekt zum Reichsbürger-Prozess gegen die Gruppe Reuß von Marie Schwesinger",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/sturm-auf-berlin-ein-rechercheprojekt-zum-reichsbuerger-prozess-von-marie-schwesinger",
+     "2026-05-08T08:47:13+02:00"
+    ],
+    [
+     "Maß für Maß – Deutsches Nationaltheater Weimar – Timon Jansen lädt mit Shakespeare zu einer machiavellistischen Versuchsanordnung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/mass-fuer-mass-deutsches-nationaltheater-weimar-timon-jansen-laedt-mit-shakespeare-zu-einer-machiavellistischen-versuchsanordnung",
+     "2026-04-19T06:04:20+02:00"
+    ],
+    [
+     "Der Geizige – Schaubühne Berlin – Thomas Ostermeier verpflanzt Molière in ein deutsches Autohaus mit Lars-Eidinger-Star-Appeal",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/der-geizige-schaubuehne-berlin",
+     "2026-04-03T09:22:27+02:00"
+    ],
+    [
+     "Wait To Be Seated – Hebbel am Ufer Berlin – She She Pop und das indische Sandbox Collective über Begegnungskultur und Nacktheit auf der Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin/wait-to-be-seated-hebbel-am-ufer-berlin-she-she-pop-und-das-indische-sandbox-collective-ueber-begegnungskultur-und-nacktheit-auf-der-buehne",
+     "2026-03-07T09:30:30+01:00"
+    ],
+    [
+     "Der erste fiese Typ – Deutsches Theater Berlin – Maren Eggert triumphiert in einem Solo nach dem Debütroman von Miranda July",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/der-erste-fiese-typ-deutsches-theater-berlin-maren-eggert-triumphiert-in-einem-solo-nach-dem-debuetroman-von-miranda-july",
+     "2026-02-23T08:28:05+01:00"
+    ],
+    [
+     "Fake Jews – Deutsches Theater Berlin – Noam Brusilovskys semi-dokumentarischer Abend über den Klau jüdischer Identitäten",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/fake-jews-deutsches-theater-berlin-noam-brusilovskys-semi-dokumentarischer-abend-ueber-den-klau-juedischer-identitaeten",
+     "2026-01-30T06:48:24+01:00"
+    ],
+    [
+     "Die Räuber – Deutsches Theater Berlin – Claudia Bossard inszeniert eine eingedampfte Schiller-Revue",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-raeuber-deutsches-theater-berlin-claudia-bossard",
+     "2025-12-21T10:20:09+01:00"
+    ],
+    [
+     "Eine Minute der Menschheit – Deutsches Theater Berlin – Anita Vulesica verwandelt Stanisław Lems fiktive Buchrezension in eine musikalische Humoreske",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/eine-minute-der-menschheit-deutsches-theater-berlin-anita-vulesica-verwandelt-stanislaw-lems-fiktive-buchrezension-in-eine-musikalische-humoreske",
+     "2025-12-01T07:26:30+01:00"
+    ],
+    [
+     "Requiem für eine marode Brücke – Schauspiel Köln – Anna-Sophie Mahler verbindet Brahms-Musik und bröckelnde Bauten",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/requiem-fuer-eine-marode-bruecke-schauspiel-koeln-anna-sophie-mahler-verbindet-brahms-musik-und-broeckelnde-bauten",
+     "2025-11-30T09:40:10+01:00"
+    ],
+    [
+     "Gullivers Reisen – Deutsches Nationaltheater Weimar – Jazz Woodcock-Stewart inszeniert eine Swift-Bearbeitung von Lulu Raczka",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/gullivers-reisen-deutsches-nationaltheater-weimar-jazz-woodcock-stewart-inszeniert-eine-swift-bearbeitung-von-lulu-raczka",
+     "2025-11-30T08:15:30+01:00"
+    ],
+    [
+     "Taxi nach Drüben – Theater Ulm – Philipp Löhle schreibt eine dokumentarisch fundierte Spionagegeschichte und inszeniert sie als Agentenklamotte",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/ulm/theater-ulm/taxi-nach-drueben-theater-ulm-philipp-loehle-schreibt-eine-dokumentarisch-fundierte-spionagegeschichte-und-inszeniert-sie-als-agentenklamotte",
+     "2025-11-09T09:41:35+01:00"
+    ],
+    [
+     "Marquise von O. und – Deutsches Theater Berlin – Ildikó Gáspár verknüpft Kleists Novelle mit aktuellen Vergewaltigungsfällen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/marquise-von-o-und-deutsches-theater-berlin-ildiko-gaspar-verknuepft-kleists-novelle-mit-aktuellen-vergewaltigungsfaellen",
+     "2025-10-25T08:21:12+02:00"
+    ],
+    [
+     "Heimsuchung – Schauspiel Hannover – Adrian Figueroa inszeniert Jenny Erpenbecks wuchtigen Heimatroman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/hannover/schauspiel-hannover/heimsuchung-schauspiel-hannover-adrian-figueroa-inszeniert-jenny-erpenbecks-wuchtigen-heimatroman",
+     "2025-10-11T08:10:51+02:00"
+    ],
+    [
+     "Mein Schwanensee – Deutsches Schauspielhaus Hamburg – Christoph Marthaler geht mit Elfriede Jelinek in die Muckibude",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/mein-schwanensee",
+     "2025-10-10T07:21:55+02:00"
+    ],
+    [
+     "Hamlet – Deutsches Schauspielhaus Hamburg – Frank Castorf lädt mit William Shakespeare und Heiner Müller in den Grusel-Themenpark Europa",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/hamlet-deutsches-schauspielhaus-hamburg",
+     "2025-10-04T09:40:07+02:00"
+    ],
+    [
+     "Iphigenie – Deutsches Nationaltheater Weimar – Miriam Ibrahim inszeniert Julienne De Muiriers Goethe-Bearbeitung zum Start der Saison und der neuen Leitung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/iphigenie-deutsches-nationaltheater-weimar",
+     "2025-09-20T08:30:12+02:00"
+    ],
+    [
+     "Leichter Gesang – Deutsches Theater Berlin – Nele Stuhler, FX Mayr und RambaZamba betreiben Sprachspiele nach dadaistischem Vorbild",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/leichter-gesang-deutsches-theater-berlin-nele-stuhler-fx-mayr-und-rambazamba-betreiben-sprachspiele-nach-dadaistischem-vorbild",
+     "2025-09-19T06:22:34+02:00"
+    ],
+    [
+     "Die Wildente – Festival d'Avignon – Thomas Ostermeiers Ibsen-Inszenierung hat in Frankreich Premiere, bevor sie im Herbst nach Berlin an die Schaubühne kommt",
+     "https://nachtkritik.de/nachtkritiken/frankreich/avignon/festival-d-avignon/die-wildente-festival-davignon-thomas-ostermeiers-ibsen-inszenierung-hat-in-frankreich-premiere-bevor-sie-im-herbst-nach-berlin-an-die-schaubuehne-kommt",
+     "2025-07-06T11:07:18+02:00"
+    ],
+    [
+     "making THEATRE –Theatermuseum München – Eine Ausstellung zeigt, wie eine Inszenierung entsteht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/theatermuseum/making-theatre-theatermuseum-muenchen-eine-ausstellung-zeigt-wie-eine-inszenierung-entsteht",
+     "2025-06-28T16:30:25+02:00"
+    ],
+    [
+     "Wir sind das Volk – Deutsches Nationaltheater Weimar – Weimarer Lebensgeschichten gesammelt und für die Bühne arrangiert von Luise Voigt und Eva Bormann",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/wir-sind-das-volk-deutsches-nationaltheater-weimar-weimarer-lebensgeschichten-gesammelt-und-fuer-die-buehne-arrangiert-von-luise-voigt-und-eva-bormann",
+     "2025-05-18T07:19:25+02:00"
+    ],
+    [
+     "2x241 Titel doppelt so gut wie Martin Kippenberger – Theater Heidelberg – FX Mayr dreht die hysterische Ironie des Stückemarkt-Siegertextes 2024 des Kollektivs Frankfurter Hauptschule auf Anschlag",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/heidelberg/theater-heidelberg/2x241-titel-doppelt-so-gut-wie-martin-kippenberger-theater-heidelberg-bei-seiner-urauffuehrung-dreht-regisseur-fx-mayr-die-hysterische-ironie-im-preistraegertext-beim-letzten-heidelberger-stueckemarkt-auf-anschlag",
+     "2025-04-26T09:48:44+02:00"
+    ],
+    [
+     "Große Gewinne Schwere Verluste – Deutsches Theater Berlin – Schorsch Kamerun stellt Deutschland eine musikalische Diagnose aus",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/grosse-gewinne-schwere-verluste-deutsches-theater-berlin-schorsch-kamerun-stellt-deutschland-eine-musikalische-diagnose-aus",
+     "2025-04-05T08:43:07+02:00"
+    ],
+    [
+     "Hospital der Geister – Deutsches Theater Berlin – Jan-Christoph Gockel inszeniert eine neue Version von Lars von Triers Krankenhausserie",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/hospital-der-geister-deutsches-theater-berlin-jan-christoph-gockel-inszeniert-eine-neue-version-von-lars-von-triers-krankenhausserie",
+     "2025-03-30T10:07:35+02:00"
+    ],
+    [
+     "Ein Sommer in Niendorf – Deutsches Schauspielhaus Hamburg – Studio Braun lädt zum Abgesang auf ein lieblos-verlogenes Patriarchat",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/ein-sommer-in-niendorf-deutsches-schauspielhaus-hamburg-studio-braun-laedt-zum-abgesang-auf-ein-lieblos-verlogenes-patriarchat",
+     "2025-03-30T07:24:21+02:00"
+    ],
+    [
+     "Die Abweichlerin – Deutsches Schauspielhaus Hamburg – Karin Henkel bringt Tove Ditlevsen letzten Roman auf die Bühne. Mit Lina Beckmann",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-abweichlerin-deutsches-schauspielhaus-hamburg-karin-henkel-tove-ditlevsen",
+     "2025-03-13T09:12:02+01:00"
+    ],
+    [
+     "Die ersten hundert Tage – Deutsches Theater Göttingen – Ebru Tartıcı Borchers inszeniert Lars Werners Gedankenexperiment über die Machtübernahme einer rechtsextremen Partei",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/die-ersten-hundert-tage-deutsches-theater-goettingen",
+     "2025-03-08T10:21:32+01:00"
+    ],
+    [
+     "Was ihr wollt – Deutsches Nationaltheater Weimar – Swaantje Lena Kleff inszeniert William Shakespeares Komödie zwischen Pop-Show und Kammerspiel",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/was-ihr-wollt-deutsches-nationaltheater-weimar",
+     "2025-03-02T08:12:42+01:00"
+    ],
+    [
+     "Stern 111 – Hans Otto Theater Potsdam – Esther Hattenbach bringt Lutz Seilers preisgekrönten Wende-Roman auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/potsdam/hans-otto-theater-potsdam/stern-111-hans-otto-theater-potsdam-esther-hattenbach-lutz-seiler",
+     "2025-02-01T08:38:35+01:00"
+    ],
+    [
+     "Atlas – Deutsches Schauspielhaus Hamburg – Autor und Regisseur Calle Fuhr recherchiert mit der Klimaredaktion von Correctiv ein Netzwerk, das den Klimadiskurs unterminiert",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/atlas-deutsches-schauspielhaus-hamburg-calle-fuhr-und-correctiv-recherchieren-ein-netzwerk-das-den-klimadiskurs-unterminiert",
+     "2025-01-31T09:07:37+01:00"
+    ],
+    [
+     "Der Zähmung Widerspenstigkeit – Deutsches Theater Berlin – Pınar Karabulut inszeniert Katja Brunners Shakespeare-Gegenattacke",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/der-zaehmung-widerspenstigkeit-deutsches-theater-berlin-pinar-karabulut-inszeniert-katja-brunners-shakespeare-gegenattacke",
+     "2024-12-20T07:50:19+01:00"
+    ],
+    [
+     "Der eigene Tod – Deutsches Schauspielhaus Hamburg – András Dömötör inszeniert das Nahtod-Protokoll von Péter Nádas",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/der-eigene-tod-deutsches-schauspielhaus-hamburg-andras-doemoetoer-inszeniert-den-text-von-peter-nadas",
+     "2024-11-11T08:28:12+01:00"
+    ],
+    [
+     "Man muss sich Mephisto als einen glück­lichen Menschen vorstellen – Düsseldorfer Schauspielhaus – Die Uraufführung des auf Klaus Manns Roman basierenden Stücks von Jan Bonny und Jan Eichberg",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/duesseldorf/duesseldorfer-schauspielhaus/man-muss-sich-mephisto-als-einen-glueck-lichen-menschen-vorstellen-duesseldorfer-schauspielhaus-die-urauffuehrung-des-auf-klaus-manns-roman-basierenden-stuecks-von-jan-bonny-und-jan-eichberg",
+     "2024-10-19T09:53:30+02:00"
+    ],
+    [
+     "Die Maschine oder: Über allen Gipfeln ist Ruh – Deutsches Schauspielhaus Hamburg – Anita Vulesica arrangiert Georges Perecs sprachforscherisches Hörspiel von 1968 für die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-maschine-oder-ueber-alle-gipfeln-ist-ruh-deutsches-schauspielhaus-hamburg-anita-vulesica-georges-perec",
+     "2024-10-13T07:45:09+02:00"
+    ],
+    [
+     "Dumme Jahre – Nationaltheater Weimar – Tilmann Köhler inszeniert die Uraufführung von Thomas Freyers ostdeutscher Familienaufstellung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/dumme-jahre-nationaltheater-weimar-tilmann-koehler-inszeniert-die-urauffuehrung-von-thomas-freyers-ostdeutscher-familienaufstellung",
+     "2024-10-05T10:16:26+02:00"
+    ],
+    [
+     "Das Schiff der Träume (fährt einfach weiter) – DT Berlin – Anna Bergmann zeigt Künstler-Egomanen kurz vorm Untergang einer Epoche",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/das-schiff-der-traeume-faehrt-einfach-weiter-deutsches-theater-berlin-anna-bergmann-zeigt-kuenstler-egomanen-kurz-vorm-untergang-einer-epoche",
+     "2024-09-27T07:11:54+02:00"
+    ],
+    [
+     "Herr Puntila und sein Knecht Matti – Deutsches Schauspielhaus Hamburg – Karin Beier findet bei Bertolt Brecht die Archetypen des 20. Jahrhunderts",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/herr-puntila-und-sein-knecht-matti-deutsches-schauspielhaus-hamburg",
+     "2024-09-23T07:16:01+02:00"
+    ],
+    [
+     "Late Night Hamlet – Ruhrfestspiele – Charly Hübner bietet ein herziges und etwas kokettes Hamlet-Solo",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrfestspiele-recklinghausen/late-night-hamlet-ruhrfestspiele-charly-huebner-bietet-ein-herziges-und-etwas-kokettes-hamlet-solo",
+     "2024-05-25T07:28:25+02:00"
+    ],
+    [
+     "Adas Raum – Theater Dortmund – Sharon Dodua Otoos gefeierter Romanstoff bildmächtig von Miriam Ibrahim fürs Theater adaptiert",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/adas-raum-theater-dortmund-sharon-dodua-otoo",
+     "2024-04-28T09:25:45+02:00"
+    ],
+    [
+     "Pygmalion – Deutsches Theater Berlin – Bastian Kraft erzählt die Eliza-Doolittle-Geschichte frei nach Bernard Shaw",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/pygmalion-deutsches-theater-berlin-bastian-kraft-erzaehlt-die-eliza-doolittle-geschichte-frei-nach-bernard-shaw",
+     "2024-04-28T09:18:00+02:00"
+    ],
+    [
+     "Der Schimmelreiter / Hauke Haiens Tod – DT Berlin – Jan-Christoph Gockel verschneidet Theodor Storms Novelle mit einem Roman von Andrea Paluch und Robert Habeck",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/der-schimmelreiter-hauke-haiens-tod-deutsches-theater-berlin-andrea-paluch-robert-habeck-theodor-storm-jan-christoph-gockel",
+     "2024-04-27T10:12:08+02:00"
+    ],
+    [
+     "Der Zauberberg – Deutsches Nationaltheater Weimar – Christian Weise findet für die sieben Jahre in der Kurklinik eine faszinierende Form",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/der-zauberberg-deutsches-nationaltheater-weimar-christian-weise-findet-fuer-die-sieben-jahre-in-der-kurklinik-eine-faszinierende-form",
+     "2024-04-21T08:06:56+02:00"
+    ],
+    [
+     "Die Schattenpräsidentinnen – Deutsches Schauspielhaus Hamburg – Claudia Bauer inszeniert Selina Fillingers feministische Farce als irrwitzig bissige Komödie",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-schattenpraesidentinnen-deutsches-schauspielhaus-hamburg-claudia-bauer-inszeniert-selina-fillingers-feministische-farce-als-irrwitzig-bissige-komoedie",
+     "2024-04-12T08:01:05+02:00"
+    ],
+    [
+     "Tartuffe – Deutschen Theater Göttingen – Moritz Franz Beichl lässt Molières Komödie genderfluid spielen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/tartuffe-deutschen-theater-goettingen-moritz-franz-beichl-laesst-molieres-komoedie-genderfluid-spielen",
+     "2024-03-17T07:33:26+01:00"
+    ],
+    [
+     "Die gläserne Stadt – Deutsches Schauspielhaus Hamburg – Viktor Bodó verslapstickt Felicia Zellers \"Revisor\"-Überschreibung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-glaeserne-stadt-deutsches-schauspielhaus-hamburg",
+     "2024-02-24T10:12:40+01:00"
+    ],
+    [
+     "Penthesilea. Ein Requiem – Deutsches Theater Berlin – In Nino Haratischwili erzählt den antiken Mythos der rasend verliebten Amazone mit Anklängen an den russischen Imperialismus",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/penthesilea-deutsches-theater-berlin-in-nino-haratischwilis-erzaehlt-den-antiken-mythos-der-rasend-verliebten-amazone-mit-anklaengen-an-den-russischen-imperialismus",
+     "2024-02-24T10:01:45+01:00"
+    ],
+    [
+     "Nora oder Wie man das Herrenhaus kompostiert – DT Berlin – Anica Tomić inszeniert die Ibsen-Überschreibung von Sivan Ben Yishai",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/nora-oder-wie-man-das-herrenhaus-kompostiert-deutsches-theater-berlin-anica-tomic-inszeniert-die-ibsen-ueberschreibung-von-sivan-ben-yishai",
+     "2024-01-28T08:55:18+01:00"
+    ],
+    [
+     "GRM. Brainfuck – Deutsches Theater Göttingen – Niklas Ritter inszeniert Sibylle Bergs dystopischen Zukunftsroman",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/grm-brainfuck-deutsches-theater-goettingen-niklas-ritter-inszeniert-sibylle-bergs-dystopischen-zukunftsroman",
+     "2023-12-10T09:30:40+01:00"
+    ],
+    [
+     "Die Katze auf dem heißen Blechdach – Deutsches Theater Berlin – Anne Lenk inszeniert Tennessee Williams' Familiendrama über unterdrückte Homosexualität, Zwang zum Kinderkriegen und falsche Erwartungen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-katze-auf-dem-heissen-blechdach-deutsches-theater-berlin-anne-lenk-inszeniert-tennessee-williams-familiendrama-ueber-unterdrueckte-homosexualitaet-zwang-zum-kinderkriegen-und-falschen-erwartungen",
+     "2023-12-09T09:34:02+01:00"
+    ],
+    [
+     "Anthropolis V:  Antigone – Schauspielhaus Hamburg – Mit Lilith Stangenberg als atemberaubender Protagonistin beschließen Karin Beier und Roland Schimmelpfennig ihren Theben-Zyklus",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/anthropolis-v-antigone-schauspielhaus-hamburg-abschluss-des-theben-zyklus-mit-lilith-stangenberg",
+     "2023-11-11T08:59:15+01:00"
+    ],
+    [
+     "Johanna – Schauspielhaus Hamburg – Leonie Böhm befreit Schillers Johanna und lotet ihre Abgründe aus",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/johanna-deutsches-schauspielhaus-hamburg-leonie-boehm-befreit-schillers-johanna-und-lotet-ihre-abgruende-aus",
+     "2023-10-21T08:41:00+02:00"
+    ],
+    [
+     "Anthropolis III: Ödipus – Deutsches Schauspielhaus Hamburg – Karin Beiers und Roland Schimmelpfennigs dritter Teil der Theaterserie über das antike Theben",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/anthropolis-iii-oedipus-deutsches-schauspielhaus-hamburg",
+     "2023-10-14T08:12:24+02:00"
+    ],
+    [
+     "kurz&nackig – Staatstheater Mainz – Jan Neumann und Ensemble mit einer Eltern-Kind-Groteske in Koproduktion mit dem DNT Weimar",
+     "https://nachtkritik.de/nachtkritiken/deutschland/rheinland-pfalz/mainz/staatstheater-mainz/kurz-nackig-staatstheater-mainz-jan-neumann-und-ensemble-mit-einer-eltern-kind-groteske-in-koproduktion-mit-dem-dnt-weimar",
+     "2023-10-08T08:54:16+02:00"
+    ],
+    [
+     "Edward II. Die Liebe bin ich – Deutsches Theater Berlin – Jessica Weisskirchen inszeniert Ewald Palmetshofers Stück als Sado-Maso-Fantasie",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/edward-ii-die-liebe-bin-ich-deutsches-theater-berlin-jessica-weisskirchen-inszeniert-ewald-palmetshofers-stueck-als-sado-maso-fantasie",
+     "2023-10-06T07:52:54+02:00"
+    ],
+    [
+     "... damit es hundert sind – Deutsches Nationaltheater Weimar – Enrico Stolzenburg begibt sich auf die Spuren seiner kommunistischen Familiengeschichte",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/weimar/nationaltheater-weimar/damit-es-hundert-sind-deutsches-nationaltheater-weimar-enrico-stolzenburg",
+     "2023-10-04T08:33:26+02:00"
+    ]
+   ]
   },
   "Good Vibes Only": {
    "at": 1795959961.8657794,
@@ -9806,7 +11194,7 @@
    ]
   },
   "Kintsugi Chamäleon": {
-   "at": 1795872630.7502801,
+   "at": 1796166266.677705,
    "results": []
   },
   "Kolonialismus erinnern. Vom Konzept zum Ort": {
@@ -9837,6 +11225,706 @@
   "Kolonialismus erinnern. Vom Konzept zum Ort Volksbühne": {
    "at": 1794488679.0324292,
    "results": []
+  },
+  "LLL": {
+   "at": 1796166212.6416667,
+   "results": [
+    [
+     "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/essen/schauspiel-essen/die-wildente-schauspiel-essen-selen-kara-begibt-sich-mit-einem-glaenzenden-ensemble-auf-die-spur-der-lebensluegen-im-ibsen-klassiker",
+     "2026-09-20T09:38:45+02:00"
+    ],
+    [
+     "Debritz – Badisches Staatstheater Karlsruhe – Brit Bartkowiak bringt das neue Stück des Kleist-Förderpreis-Gewinners Kaleb Erdmann zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/karlsruhe/badisches-staatstheater/debritz-badisches-staatstheater-karlsruhe-brit-bartkowiak-bringt-das-zweite-stueck-des-kleist-foerderpreis-gewinners-kaleb-erdmann-zur-urauffuehrung",
+     "2026-06-25T08:59:31+02:00"
+    ],
+    [
+     "Vernissage – ETA Hoffmann Theater Bamberg – Jana Vetten bringt das erste Theaterstück von Robert Seethaler zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bamberg/e-t-a-hoffmann-theater-bamberg/vernissage-eta-hoffmann-theater-bamberg-jana-vetten-bringt-den-familien-roman-von-robert-seethaler-auf-die-buehne",
+     "2026-05-01T08:42:54+02:00"
+    ],
+    [
+     "Echtzeitalter – Münchner Volkstheater – Jan Friedrich bringt den Gamer-Roman von Tonio Schachinger auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/echtzeitalter-muenchner-volkstheater-jan-friedrich-bringt-den-gamer-roman-von-tonio-schachinger-auf-die-buehne",
+     "2026-04-20T08:12:37+02:00"
+    ],
+    [
+     "Über die Dörfer – Theater an der Ruhr Mülheim – Roberto Ciulli mischt eine Prise Beckett in Peter Handkes dramatisches Gedicht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muelheim/theater-an-der-ruhr-muelheim/ueber-die-doerfer-theater-an-der-ruhr-muelheim-roberto-ciulli-mischt-eine-prise-beckett-in-peter-handkes-dramatisches-gedicht",
+     "2026-03-15T09:35:38+01:00"
+    ],
+    [
+     "Vor dem Ruhestand – Schauspiel Stuttgart – Martin Kušej versetzt Thomas Bernhards Alt-Nazis in eine erschreckende nahe Zukunft",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/vor-dem-ruhestand-schauspiel-stuttgart-martin-kusej-versetzt-thomas-bernhards-alt-nazis-in-eine-erschreckende-nahe-zukunft",
+     "2026-02-22T09:02:15+01:00"
+    ],
+    [
+     "Der irrende Planet – Burgtheater Wien – Barbara Frey zeigt Robert Walsers Spaziergänger als nebulöse Geisterwesen",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/der-irrende-planet-burgtheater-wien-barbara-frey-zeigt-robert-walser-spaziergaenger-als-nebuloese-geisterwesen",
+     "2026-01-29T09:04:40+01:00"
+    ],
+    [
+     "Die Bakchen – Staatsschauspiel Dresden – Lilja Rupprecht lässt in ihrer Uraufführung von Thomas Melles Antiken-Überschreibung vieles liegen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/die-bakchen-staatsschauspiel-dresden",
+     "2025-10-31T07:26:52+01:00"
+    ],
+    [
+     "Die Vollversammlung – Theater St.Gallen – Gemeinsam mit dem inklusiven Komiktheater initiiert Michel Schröder ein wildes, schönes Fest der direkten Demokratie",
+     "https://nachtkritik.de/nachtkritiken/schweiz/ostschweiz/st-gallen/theater-st-gallen/die-vollversammlung-theater-st-gallen-gemeinsam-mit-dem-inklusiven-komiktheater-initiiert-michael-schroeder-ein-wildes-schoenes-fest-der-direkten-demokratie",
+     "2025-10-23T08:18:25+02:00"
+    ],
+    [
+     "Das Stillleben – Theater Lübeck – Lisa Froschauer inszeniert Caren Jeß' Stück über veränderungsunwillige Zeitgenossen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/schleswig-holstein/luebeck/theater-luebeck/das-stillleben-theater-luebeck",
+     "2025-06-21T08:55:41+02:00"
+    ],
+    [
+     "Tesla, die Spree und der Kirschgarten – Staatstheater Cottbus – Armin Petras verabschiedet sich mit einer Satire seines Alter Egos Fritz Kater vom Cottbusser Publikum",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/tesla-die-spree-und-der-kirschgarten-staatstheater-cottbus-armin-petras-verabschiedet-sich-mit-einer-satire-seines-alter-egos-fritz-kater-vom-cottbusser-publikum",
+     "2025-05-25T10:13:06+02:00"
+    ],
+    [
+     "Kindheiten – Ballhaus Ost – vorschlag:hammer machen ein Stück mit Kindern für Erwachsene",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/ballhaus-ost-berlin/kindheiten-ballhaus-ost-vorschlag-hammer-machen-ein-stueck-mit-kindern-fuer-erwachsene",
+     "2025-05-16T07:42:01+02:00"
+    ],
+    [
+     "Vor dem Ruhestand – Landestheater Tübingen – Thorsten Weckherlin inszeniert Thomas Bernhards Gesinnungsdrama",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/tuebingen/landestheater-tuebingen/vor-dem-ruhestand-landestheater-tuebingen-thorsten-weckherlin-inszeniert-thomas-bernhards-gesinnungsdrama",
+     "2025-04-13T09:20:20+02:00"
+    ],
+    [
+     "Molière - Der eingebildete Tote – Theater Rudolstadt – Alejandro Quintana inszeniert die Moliere-Komödie der chilenischen Autorin Nona Fernández",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/rudolstadt/theater-rudolstadt/moliere-der-eingebildete-tote-theater-rudolstadt-alejandro-quintana-inszeniert-die-moliere-komoedie-der-chilenischen-autorin-nona-fernandez",
+     "2025-03-30T08:33:50+02:00"
+    ],
+    [
+     "Turn the P_Age – Sophiensäle Berlin – Eva Meyer-Keller erforscht das Älterwerden des weiblichen Körpers",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin/turn-the-p-age-sophiensaele-berlin-eva-meyer-keller-erforscht-das-aelterwerden-des-weiblichen-koerpers",
+     "2025-02-14T07:59:42+01:00"
+    ],
+    [
+     "Pasolini. Io so – Theater an der Ruhr – Roberto Ciulli setzt dem italienischen Künstler, Kommunisten und Intellektuellen Pasolini ein theatrales Denkmal",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muelheim/theater-an-der-ruhr-muelheim/pasolini-io-so-theater-an-der-ruhr-roberto-ciulli-setzt-pasolini-ein-theatrales-denkmal",
+     "2025-02-08T09:39:14+01:00"
+    ],
+    [
+     "Die Krume Brot – Theater Basel – Lukas Bärfuss adaptiert seinen Roman für die Basler Compagnie um Regisseur Antú Romero Nunes",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/die-krume-brot-theater-basel-lukas-baerfuss-adaptiert-seinen-roman-fuer-die-basler-compagnie",
+     "2024-12-14T09:05:39+01:00"
+    ],
+    [
+     "Der König stirbt – Schauspiel Köln – Paula Pohlus gibt ihr Regiedebüt mit Eugène Ionesco",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/der-koenig-stirbt-schauspiel-koeln-eugene-ionesco-paula-pohlus",
+     "2024-11-09T08:30:14+01:00"
+    ],
+    [
+     "Empire: Rooting for the Anti-Hero – steirischer herbst Graz – Christian Winkler beleuchtet mit dem Grazer Sportklub Straßenbahn ein Kapitel österreichischer Geschichte",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/steiermark/graz/steirischer-herbst/empire-rooting-for-the-anti-hero-steirischer-herbst",
+     "2024-09-23T08:30:12+02:00"
+    ],
+    [
+     "Die Verwandlung – Schauspielhaus Zürich – Leonie Böhm gewinnt Kafkas Text auf der Bühne Zuversicht ab",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/schauspielhaus-zuerich/die-verwandlung-schauspielhaus-zuerich-leonie-boehm-gewinnt-kafkas-text-auf-der-buehne-zuversicht-ab",
+     "2024-09-14T08:34:42+02:00"
+    ],
+    [
+     "Der Idiot – Salzburger Festspiele – Krzysztof Warlikowski inszeniert Mieczysław Weinbergs Oper nach dem Roman von Dostojewski",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/salzburg-region/salzburg/salzburger-festspiele/der-idiot-salzburger-festspiele-krzysztof-warlikowski-inszeniert-mieczyslaw-weinbergs-oper-nach-dem-roman-von-dostojewski",
+     "2024-08-03T08:57:22+02:00"
+    ],
+    [
+     "Stadion der Träume – Fat Cat München – Albert Ostermaier feiert seine Fußballgötter und lässt Kids als Global Player aufspielen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/fat-cat-muenchen/stadion-der-traeume-fat-cat-muenchen-albert-ostermaier-feiert-seine-fussballgoetter-und-laesst-kids-als-global-player-aufspielen",
+     "2024-07-14T08:28:01+02:00"
+    ],
+    [
+     "Die letzten Männer des Westens – Schauspiel Köln – Aus einer Recherche zu neurechter Männlichkeit macht Rafael Sanchez einen vergnüglichen Abend über gefährliche Gedanken",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/die-letzten-maenner-des-westens-schauspiel-koeln-recherche-zu-neurechter-maennlichkeit",
+     "2024-03-23T08:52:39+01:00"
+    ],
+    [
+     "Berlin Alexanderplatz – WLB Esslingen – Alexander Müller-Elmau bringt Alfred Döblins Jahrhundertroman kompakt auf die Württembergische Landesbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/esslingen/wuertembergische-landesbuehne-esslingen/berlin-alexanderplatz-wlb-esslingen-alexander-mueller-elmau-bringt-alfred-doeblins-jahrhundertroman-kompakt-auf-die-wuerttembergische-landesbuehne",
+     "2024-01-13T07:53:26+01:00"
+    ],
+    [
+     "7 Todsünden – Volksschauspiele Telfs – Zum Einstand inszeniert Intendant Gregor Bloéb eine kleinteilige Revue",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/tirol/telfs/volksschauspiele-telfs/7-todsuenden-volksschauspiele-telfs-zum-einstand-inszeniert-intendant-gregor-bloeb-eine-kleinteilige-revue",
+     "2023-07-21T08:28:58+02:00"
+    ],
+    [
+     "Was ihr nicht sehen könnt / Zer-brech-lich – Theaterformen – Das Festival eröffnet mit Uraufführungen von Manuela Infante und Alessandro Schiattarella",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/festival-theaterformen/was-ihr-nicht-sehen-koennt-zer-brech-lich-theaterformen-das-festival-eroeffnet-mit-urauffuehrungen-von-manuela-infante-und-alessandro-schiattarella",
+     "2023-06-24T08:50:07+02:00"
+    ],
+    [
+     "Sardanapal – Volksbühne Berlin – Fabian Hinrichs reckt sich mit Lord Byron nach der Kunst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/sardanapal-volksbuehne-berlin-fabian-hinrichs-lord-byron",
+     "2023-04-22T09:30:24+02:00"
+    ],
+    [
+     "Die Rache ist mein – Schauspiel Stuttgart – Annalisa Engheben inszeniert den Roman von Marie Ndiaye",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/die-rache-ist-mein-schauspiel-stuttgart-annalisa-engheben-inszeniert-den-roman-von-marie-ndiaye",
+     "2023-03-12T09:30:16+01:00"
+    ],
+    [
+     "Unter Grund – Theater Dortmund – Sanja Mitrović erforscht den Bergbau im Ruhrgebiet und entwirft ein Zukunftsbild des Klimawandels",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/unter-grund-theater-dortmund-sanja-mitrovic-erforscht-den-bergbau-im-ruhrgebiet-und-entwirft-ein-zukunftsbild-des-klimawandels",
+     "2023-01-29T07:59:09+01:00"
+    ],
+    [
+     "Remmidemmi - Das Widerstandsfestival – Theater Heidelberg – Ein neues Uraufführungsfestival untersucht das Thema Widerstand",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/heidelberg/theater-heidelberg/remmidemmi-das-widerstandsfestival-theater-heidelberg",
+     "2022-10-08T12:19:45+02:00"
+    ],
+    [
+     "Heil. Eine energetische Reinigung – Rabenhof Theater Wien – Christina Tscharyiski inszeniert einen Text von Stefanie Sargnagel",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/rabenhof-theater-in-wien/heil-eine-energetische-reinigung-rabenhof-theater-wien-christina-tscharyiski-inszeniert-einen-text-von-stefanie-sargnagel",
+     "2022-10-07T07:00:00+02:00"
+    ],
+    [
+     "Baroque – Schauspielhaus Bochum – Die belgische Regisseurin Lies Pauwels verschränkt barocke Wunderkammer-Gefühlswelten mit Verteidigungslinien von heute",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bochum/schauspielhaus-bochum/baroque-schauspielhaus-bochum-die-belgische-regisseurin-lies-pauwels-verschraenkt-barocke-wunderkammer-gefuehlswelten-mit-verteidigungslinien-von-heute",
+     "2022-05-15T09:15:34+02:00"
+    ],
+    [
+     "Kängurus am Pool – E.T.A.-Hoffmann-Theater Bamberg – Theresia Walsers neue Komödie eröffnet die Bayerischen Theatertage 2022",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bamberg/e-t-a-hoffmann-theater-bamberg/kaengurus-am-pool-e-t-a-hoffmann-theater-bamberg-theresia-walsers-neue-komoedie-eroeffnet-die-bayerischen-theatertage-2022",
+     "2022-05-14T08:00:45+02:00"
+    ],
+    [
+     "Mein Name sei Gantenbein – Berliner Ensemble – Oliver Reese setzt Max Frischs Romanstoff mit Matthias Brandt in Szene",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/mein-name-sei-gantenbein-berliner-ensemble-an-der-oberflaeche-von-frischs-monolog-bleiben-der-schauspieler-matthias-brandt-und-sein-regisseur-oliver-reese",
+     "2022-01-15T11:10:12+01:00"
+    ],
+    [
+     "Villa Alfons – Staatstheater Mainz – David Gieselmann und Christian Brey inszenieren den Wirecard-Skandal als Schauspielspektakel mit einem Touch Musical",
+     "https://nachtkritik.de/nachtkritiken/deutschland/rheinland-pfalz/mainz/staatstheater-mainz/villa-alfons-staatstheater-mainz-autor-david-gieselmann-und-regisseur-christian-brey-bringen-den-wirecard-skandal-als-schauspielspektakel-mit-einem-touch-musical-auf-die-buehne",
+     "2022-01-15T09:55:42+01:00"
+    ],
+    [
+     "Der eingebildete Kranke – Schauspiel Hannover – Anne Lenk eröffnet die Spielzeit mit Molières Komödie über die Macht des Leidens",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/hannover/schauspiel-hannover/der-eingebildete-kranke-schauspiel-hannover-anne-lenk-eroeffnet-die-spielzeit-mit-molieres-komoedie-ueber-die-macht-des-leidens",
+     "2021-09-24T22:27:44+02:00"
+    ],
+    [
+     "Die Brüder Karamasow – Schauspielhaus Hamburg – Oliver Frljić macht aus Dostojewskis Roman ein düsteres Ölgemälde",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-brueder-karamasow-schauspielhaus-hamburg-oliver-frljic",
+     "2021-09-12T23:00:00+02:00"
+    ],
+    [
+     "Schwarzwasser – Berliner Ensemble – Christina Tscharyiski macht aus Elfriede Jelineks Text feministisch-aufklärerische Unterhaltung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/schwarzwasser-berliner-ensemble-christina-tscharyiski-macht-aus-elfriede-jelineks-text-feministisch-aufklaererische-unterhaltung",
+     "2021-08-19T08:03:24+02:00"
+    ],
+    [
+     "Der endlose Sommer – Schauspiel Köln – Lucia Bihler inszeniert ein barockes, visuelles Hörbuch nach dem Roman von Madame Nielsen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/der-endlose-sommer-schauspiel-koeln-lucia-bihler-inszeniert-ein-barockes-visuelles-hoerbuch-nach-dem-roman-von-madame-nielsen",
+     "2021-06-12T21:25:50+02:00"
+    ],
+    [
+     "The Last Ship – Theater Koblenz – Das Arbeiter-Musical aus der Feder des Police-Sängers Sting erstmals in Deutschland",
+     "https://nachtkritik.de/nachtkritiken/deutschland/rheinland-pfalz/koblenz/theater-koblenz/the-last-ship-theater-koblenz-das-hafenarbeiter-musical-aus-der-feder-des-police-saengers-sting-erstmals-in-deutschland",
+     "2021-06-02T22:16:03+02:00"
+    ],
+    [
+     "Teile (Hartes Brot) – Residenztheater München –  Julia Hölscher erhellt Anja Hillings Claudel-Überschreibung als Kapitalismus-Story in der Glühbirnenfabrik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/teile-hartes-brot-residenztheater-muenchen-julia-hoesch-anja-hilling",
+     "2021-05-15T23:20:00+02:00"
+    ],
+    [
+     "Der Gehülfe – Theater Basel – Anita Vulesica inszeniert Robert Walsers Roman als knalliges Pop-Theater mit großem Schwan-Wagen",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/der-gehuelfe-theater-basel-anita-vulesica-inszeniert-robert-walsers-roman-als-knalliges-pop-theater-mit-grossem-schwan-wagen",
+     "2019-12-13T22:23:34+01:00"
+    ],
+    [
+     "Sieben Nächte – ETA Hoffmann Theater Bamberg – Alexander Ritter inszeniert Simon Strauß‘  auf der Suche nach der großen Sehnsucht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bamberg/e-t-a-hoffmann-theater-bamberg/sieben-naechte-eta-hoffmann-theater-bamberg-alexander-ritter-inszeniert-simon-strauss-auf-der-suche-nach-der-grossen-sehnsucht",
+     "2019-11-22T22:43:18+01:00"
+    ],
+    [
+     "Alles Weitere kennen Sie aus dem Kino – Münchner Volkstheater – Mirja Biel inszeniert Martin Crimps Euripides-Überschreibung als zeitlose Geschichte vom selbstverschuldeten Schicksal",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/alles-weitere-kennen-sie-aus-dem-kino-muenchner-volkstheater-mirja-biel-inszeniert-martin-crimps-euripides-ueberschreibung-als-zeitlose-geschichte-vom-selbstverschuldeten-schicksal",
+     "2019-06-30T08:24:42+02:00"
+    ],
+    [
+     "Missing People – Wiener Festwochen – Béla Tarrs neue Film-Raum-Menscherkundung mit 250 Darstellern",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/wiener-festwochen/missing-people-wiener-festwochen-bela-tarrs-neue-film-raum-menscherkundung-mit-250-darstellern",
+     "2019-06-13T23:53:32+02:00"
+    ],
+    [
+     "Glaube und Heimat – Stephanie Mohr inszeniert Karl Schönherr im Theater in der Josefstadt Wien",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-in-der-josefstadt-wien/glaube-und-heimat-stephanie-mohr-inszeniert-karl-schoenherr-im-theater-in-der-josefstadt-wien",
+     "2019-02-14T23:00:00+01:00"
+    ],
+    [
+     "Der Spieler – Am Münchner Residenztheater von Andreas Kriegenburg mit doppeltem Rouletterad inszeniert",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/der-spieler-andreas-kriegenburgs-dostojewski-adaption-am-residenztheater-muenchen",
+     "2018-12-14T21:30:00+01:00"
+    ],
+    [
+     "≈ [ungefähr gleich] – Magz Barrawasser nimmt Jonas Hassen Khemiris kapitalismus-kritisch-komisches Szenengeflecht in Essen überraschend ernst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/essen/schauspiel-essen/ungefaehr-gleich-magz-barrawasser-nimmt-jonas-hassen-khemiris-kapitalismus-kritisch-komisches-szenengeflecht-in-essen-ueberraschend-ernst",
+     "2018-11-30T21:45:28+01:00"
+    ],
+    [
+     "Cuckoo – Beim Internationalen Sommerfestival Hamburg analysiert Jaha Koo globale Wirtschaftsverwerfungen mittels Reiskochern",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/sommerfestival-kampnagel/cuckoo-beim-internationalen-sommerfestival-hamburg-analysiert-jaha-koo-globale-wirtschaftsverwerfungen-mittels-reiskochern",
+     "2018-08-15T18:04:56+02:00"
+    ],
+    [
+     "Stadium – Mohamed El Khatib bringt in seinem Dokumentartheaterprojekt bei den Wiener Festwochen Fußballfans auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/wiener-festwochen/stadium-mohamed-el-khatib-bringt-in-seinem-dokumentartheaterprojekt-bei-den-wiener-festwochen-fussballfans-auf-die-buehne",
+     "2018-05-30T08:04:36+02:00"
+    ],
+    [
+     "Macbeth –  Antú Romero Nunes verdichtet und verformt am Burgtheater William Shakespeares Tragödie",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/macbeth-antu-romero-nunes-verdichtet-und-verformt-am-burgtheater-william-shakespeares-tragoedie",
+     "2018-05-18T08:18:36+02:00"
+    ],
+    [
+     "Salome – Vera Nemirova setzt in ihrer Inszenierung der Schleef'schen Fassung am Theater Konstanz auf die weibliche Sicht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/konstanz/theater-konstanz/salome-vera-nemirova-setzt-in-ihrer-inszenierung-der-schleef-schen-fassung-am-theater-konstanz-auf-die-weibliche-sicht",
+     "2018-03-23T23:00:00+01:00"
+    ],
+    [
+     "Sieg Gottes – Eine deutsch-afghanische Migrationsgeschichte erzählen in Darmstadt Katharina Raffalt, Hassan Siami und Moritz Schönecker",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/darmstadt/hessisches-staatstheater-darmstadt/sieg-gottes-eine-deutsch-afghanische-migrationsgeschichte-erzaehlen-in-darmstadt-katharina-raffalt-hassan-siami-und-moritz-schoenecker",
+     "2018-03-16T22:24:20+01:00"
+    ],
+    [
+     "Die Hauptstadt – Tom Kühnel bringt Robert Menasses buchpreisgekrönten EU-Roman im Zürcher Theater Neumarkt zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/theater-neumarkt-zuerich/die-hauptstadt-tom-kuehnel-bringt-robert-menasses-buchpreisgekroenten-eu-roman-im-zuercher-theater-neumarkt-zur-urauffuehrung",
+     "2018-01-18T22:35:47+01:00"
+    ],
+    [
+     "Gewonnene Illusionen – Die Gruppe copy&waste versucht sich an einer Theatralisierung des Hypes um Leipzig",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/leipzig1/schauspiel-leipzig/gewonnene-illusionen-die-gruppe-copy-waste-versucht-sich-an-einer-theatralisierung-des-hypes-um-leipzig",
+     "2017-10-01T07:47:04+02:00"
+    ],
+    [
+     "1984 – Im Ernst Deutsch Theater Hamburg inszeniert Elias Perrig George Orwells Wieder-Beststeller",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/ernst-deutsch-theater-hamburg/1984",
+     "2017-08-31T23:00:00+02:00"
+    ],
+    [
+     "Hochzeit – Bei den Ruhrfestspielen präsentieren Andreas Kriegenburg und das Deutsche Theater Berlin ein Stück von Elias Canetti als Brüll- und Kreischorgie",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrfestspiele-recklinghausen/hochzeit-bei-den-ruhrfestspielen-praesentieren-andreas-kriegenburg-und-das-deutsche-theater-berlin-ein-stueck-von-elias-canetti-als-bruell-und-kreischorgie",
+     "2017-06-09T22:33:05+02:00"
+    ],
+    [
+     "Nach Manila – In Dortmund bereitet Moritz Riesewieck seine Recherchen bei digitalen Müllarbeitern auf",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/nach-manila-in-dortmund-zeigt-moritz-riesewieck-seine-recherchen-von-digitalen-muellarbeitern",
+     "2017-06-03T22:30:00+02:00"
+    ],
+    [
+     "Ishvara – Bei den Wiener Festwochen zeigt Chinas Shootingstar der Bildenden Kunst Tianzhuo Chen ein grelles Event zwischen Party und Fashion-Show",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/wiener-festwochen/ishvara-bei-den-wiener-festwochen-zeigt-chinas-shootingstar-der-bildenden-kunst-tianzhuo-chen-ein-grelles-event-zwischen-party-und-fashion-show",
+     "2017-05-13T23:59:00+02:00"
+    ],
+    [
+     "Iwanow – In Lübeck stellt Lilja Rupprecht Tschechows passionierte Lebensschwere genüsslich auf den Präsentierteller",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/schleswig-holstein/luebeck/theater-luebeck/iwanow-in-luebeck-stellt-lilja-rupprecht-tschechows-passionierte-lebensschwere-genuesslich-auf-den-praesentierteller",
+     "2017-04-07T23:00:00+02:00"
+    ],
+    [
+     "Raw Salon: Ein Rohspiel – Ragnar Kjartansson loopt an der Berliner Volksbühne einen 10-Minuten-Text von Anne Carson auf Castorf'sche Länge",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/raw-salon-ein-rohspiel-ragnar-kjartansson-loopt-an-der-berliner-volksbuehne-einen-10-minuten-text-von-anne-carson-auf-castorf-sche-laenge",
+     "2017-04-06T23:51:24+02:00"
+    ],
+    [
+     "Emilia Galotti – Am Staatstheater Cottbus von Jan Jochymski ins Heutige geholt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/emilia-galotti-am-staatstheater-cottbus-von-jan-jochymski-ins-heutige-geholt",
+     "2017-04-01T22:58:00+02:00"
+    ],
+    [
+     "Drei Tage auf dem Lande – In Frankfurt versetzt Andreas Kriegenburg Patrick Marbers Variation über Turgenew in den Wiegeschritt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/drei-tage-auf-dem-lande-in-frankfurt-versetzt-andreas-kriegenburg-patrick-marbers-variation-ueber-turgenew-in-den-wiegeschritt",
+     "2017-03-04T23:45:46+01:00"
+    ],
+    [
+     "Sieben gegen Theben / Antigone – In Frankfurt bebildert Ulrich Rasche den Horror der Antike",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/sieben-gegen-theben-antigone-in-frankfurt-bebildert-ulrich-rasche-den-horror-der-antike",
+     "2017-02-03T23:00:00+01:00"
+    ],
+    [
+     "Die Glasmenagerie – Am Deutschen Theater Berlin schaut Stephan Kimmig mit Tennessee Willliams in Großvaters Jugendzeit",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-glasmenagerie-am-deutschen-theater-berlin-schaut-stephan-kimmig-mit-tennessee-willliams-in-die-50er-jahre",
+     "2016-12-16T22:50:00+01:00"
+    ],
+    [
+     "Orpheus in der Unterwelt – Armin Petras inszeniert die Offenbach-Operette an der Stuttgarter Staatsoper",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/staatsoper-stuttgart/orpheus-in-der-unterwelt-armin-petras-inszeniert-die-offenbach-operette-an-der-stuttgarter-staatsoper",
+     "2016-12-04T23:00:00+01:00"
+    ],
+    [
+     "Prinz Friedrich von Homburg – Im Schauspiel Frankfurt feiert Michael Thalheimer mit Kleist einen Theatergottesdienst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/prinz-friedrich-von-homburg-im-schauspiel-frankfurt-feiert-thalheimer-mit-kleist-einen-theatergottesdienst",
+     "2016-11-04T22:16:06+01:00"
+    ],
+    [
+     "Berlin Alexanderplatz – Sebastian Hartmann erzählt Alfred Döblins Roman am Deutschen Theater Berlin als totentänzerische Passionsgeschichte",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/berlin-alexanderplatz-sebastian-hartmann-inzeniert-alfred-doeblins-roman-am-deutschen-theater-als-totentanz-und-passionsgeschichte",
+     "2016-05-12T23:23:00+02:00"
+    ],
+    [
+     "Die Borderline Prozession – Im Megastore in Dortmund kreiert Kay Voges eine fazsinierende und überfordernde Gesamtkunstwerkwelt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/die-borderline-prozession-im-megastore-in-dortmund-kreiert-kay-voges-eine-netzhaut-wie-videokamera-ueberfordernde-gesamtkunstwerkwelt",
+     "2016-04-15T22:14:56+02:00"
+    ]
+   ]
+  },
+  "LLL HAU": {
+   "at": 1796166237.83172,
+   "results": [
+    [
+     "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/essen/schauspiel-essen/die-wildente-schauspiel-essen-selen-kara-begibt-sich-mit-einem-glaenzenden-ensemble-auf-die-spur-der-lebensluegen-im-ibsen-klassiker",
+     "2026-09-20T09:38:45+02:00"
+    ],
+    [
+     "Debritz – Badisches Staatstheater Karlsruhe – Brit Bartkowiak bringt das neue Stück des Kleist-Förderpreis-Gewinners Kaleb Erdmann zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/karlsruhe/badisches-staatstheater/debritz-badisches-staatstheater-karlsruhe-brit-bartkowiak-bringt-das-zweite-stueck-des-kleist-foerderpreis-gewinners-kaleb-erdmann-zur-urauffuehrung",
+     "2026-06-25T08:59:31+02:00"
+    ],
+    [
+     "Vernissage – ETA Hoffmann Theater Bamberg – Jana Vetten bringt das erste Theaterstück von Robert Seethaler zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bamberg/e-t-a-hoffmann-theater-bamberg/vernissage-eta-hoffmann-theater-bamberg-jana-vetten-bringt-den-familien-roman-von-robert-seethaler-auf-die-buehne",
+     "2026-05-01T08:42:54+02:00"
+    ],
+    [
+     "Echtzeitalter – Münchner Volkstheater – Jan Friedrich bringt den Gamer-Roman von Tonio Schachinger auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/echtzeitalter-muenchner-volkstheater-jan-friedrich-bringt-den-gamer-roman-von-tonio-schachinger-auf-die-buehne",
+     "2026-04-20T08:12:37+02:00"
+    ],
+    [
+     "Über die Dörfer – Theater an der Ruhr Mülheim – Roberto Ciulli mischt eine Prise Beckett in Peter Handkes dramatisches Gedicht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muelheim/theater-an-der-ruhr-muelheim/ueber-die-doerfer-theater-an-der-ruhr-muelheim-roberto-ciulli-mischt-eine-prise-beckett-in-peter-handkes-dramatisches-gedicht",
+     "2026-03-15T09:35:38+01:00"
+    ],
+    [
+     "Vor dem Ruhestand – Schauspiel Stuttgart – Martin Kušej versetzt Thomas Bernhards Alt-Nazis in eine erschreckende nahe Zukunft",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/vor-dem-ruhestand-schauspiel-stuttgart-martin-kusej-versetzt-thomas-bernhards-alt-nazis-in-eine-erschreckende-nahe-zukunft",
+     "2026-02-22T09:02:15+01:00"
+    ],
+    [
+     "Der irrende Planet – Burgtheater Wien – Barbara Frey zeigt Robert Walsers Spaziergänger als nebulöse Geisterwesen",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/der-irrende-planet-burgtheater-wien-barbara-frey-zeigt-robert-walser-spaziergaenger-als-nebuloese-geisterwesen",
+     "2026-01-29T09:04:40+01:00"
+    ],
+    [
+     "Die Bakchen – Staatsschauspiel Dresden – Lilja Rupprecht lässt in ihrer Uraufführung von Thomas Melles Antiken-Überschreibung vieles liegen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/die-bakchen-staatsschauspiel-dresden",
+     "2025-10-31T07:26:52+01:00"
+    ],
+    [
+     "Die Vollversammlung – Theater St.Gallen – Gemeinsam mit dem inklusiven Komiktheater initiiert Michel Schröder ein wildes, schönes Fest der direkten Demokratie",
+     "https://nachtkritik.de/nachtkritiken/schweiz/ostschweiz/st-gallen/theater-st-gallen/die-vollversammlung-theater-st-gallen-gemeinsam-mit-dem-inklusiven-komiktheater-initiiert-michael-schroeder-ein-wildes-schoenes-fest-der-direkten-demokratie",
+     "2025-10-23T08:18:25+02:00"
+    ],
+    [
+     "Das Stillleben – Theater Lübeck – Lisa Froschauer inszeniert Caren Jeß' Stück über veränderungsunwillige Zeitgenossen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/schleswig-holstein/luebeck/theater-luebeck/das-stillleben-theater-luebeck",
+     "2025-06-21T08:55:41+02:00"
+    ],
+    [
+     "Tesla, die Spree und der Kirschgarten – Staatstheater Cottbus – Armin Petras verabschiedet sich mit einer Satire seines Alter Egos Fritz Kater vom Cottbusser Publikum",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/tesla-die-spree-und-der-kirschgarten-staatstheater-cottbus-armin-petras-verabschiedet-sich-mit-einer-satire-seines-alter-egos-fritz-kater-vom-cottbusser-publikum",
+     "2025-05-25T10:13:06+02:00"
+    ],
+    [
+     "Kindheiten – Ballhaus Ost – vorschlag:hammer machen ein Stück mit Kindern für Erwachsene",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/ballhaus-ost-berlin/kindheiten-ballhaus-ost-vorschlag-hammer-machen-ein-stueck-mit-kindern-fuer-erwachsene",
+     "2025-05-16T07:42:01+02:00"
+    ],
+    [
+     "Vor dem Ruhestand – Landestheater Tübingen – Thorsten Weckherlin inszeniert Thomas Bernhards Gesinnungsdrama",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/tuebingen/landestheater-tuebingen/vor-dem-ruhestand-landestheater-tuebingen-thorsten-weckherlin-inszeniert-thomas-bernhards-gesinnungsdrama",
+     "2025-04-13T09:20:20+02:00"
+    ],
+    [
+     "Molière - Der eingebildete Tote – Theater Rudolstadt – Alejandro Quintana inszeniert die Moliere-Komödie der chilenischen Autorin Nona Fernández",
+     "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/rudolstadt/theater-rudolstadt/moliere-der-eingebildete-tote-theater-rudolstadt-alejandro-quintana-inszeniert-die-moliere-komoedie-der-chilenischen-autorin-nona-fernandez",
+     "2025-03-30T08:33:50+02:00"
+    ],
+    [
+     "Pasolini. Io so – Theater an der Ruhr – Roberto Ciulli setzt dem italienischen Künstler, Kommunisten und Intellektuellen Pasolini ein theatrales Denkmal",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muelheim/theater-an-der-ruhr-muelheim/pasolini-io-so-theater-an-der-ruhr-roberto-ciulli-setzt-pasolini-ein-theatrales-denkmal",
+     "2025-02-08T09:39:14+01:00"
+    ],
+    [
+     "Die Krume Brot – Theater Basel – Lukas Bärfuss adaptiert seinen Roman für die Basler Compagnie um Regisseur Antú Romero Nunes",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/die-krume-brot-theater-basel-lukas-baerfuss-adaptiert-seinen-roman-fuer-die-basler-compagnie",
+     "2024-12-14T09:05:39+01:00"
+    ],
+    [
+     "Der König stirbt – Schauspiel Köln – Paula Pohlus gibt ihr Regiedebüt mit Eugène Ionesco",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/der-koenig-stirbt-schauspiel-koeln-eugene-ionesco-paula-pohlus",
+     "2024-11-09T08:30:14+01:00"
+    ],
+    [
+     "Empire: Rooting for the Anti-Hero – steirischer herbst Graz – Christian Winkler beleuchtet mit dem Grazer Sportklub Straßenbahn ein Kapitel österreichischer Geschichte",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/steiermark/graz/steirischer-herbst/empire-rooting-for-the-anti-hero-steirischer-herbst",
+     "2024-09-23T08:30:12+02:00"
+    ],
+    [
+     "Die Verwandlung – Schauspielhaus Zürich – Leonie Böhm gewinnt Kafkas Text auf der Bühne Zuversicht ab",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/schauspielhaus-zuerich/die-verwandlung-schauspielhaus-zuerich-leonie-boehm-gewinnt-kafkas-text-auf-der-buehne-zuversicht-ab",
+     "2024-09-14T08:34:42+02:00"
+    ],
+    [
+     "Der Idiot – Salzburger Festspiele – Krzysztof Warlikowski inszeniert Mieczysław Weinbergs Oper nach dem Roman von Dostojewski",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/salzburg-region/salzburg/salzburger-festspiele/der-idiot-salzburger-festspiele-krzysztof-warlikowski-inszeniert-mieczyslaw-weinbergs-oper-nach-dem-roman-von-dostojewski",
+     "2024-08-03T08:57:22+02:00"
+    ],
+    [
+     "Stadion der Träume – Fat Cat München – Albert Ostermaier feiert seine Fußballgötter und lässt Kids als Global Player aufspielen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/fat-cat-muenchen/stadion-der-traeume-fat-cat-muenchen-albert-ostermaier-feiert-seine-fussballgoetter-und-laesst-kids-als-global-player-aufspielen",
+     "2024-07-14T08:28:01+02:00"
+    ],
+    [
+     "Die letzten Männer des Westens – Schauspiel Köln – Aus einer Recherche zu neurechter Männlichkeit macht Rafael Sanchez einen vergnüglichen Abend über gefährliche Gedanken",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/die-letzten-maenner-des-westens-schauspiel-koeln-recherche-zu-neurechter-maennlichkeit",
+     "2024-03-23T08:52:39+01:00"
+    ],
+    [
+     "Berlin Alexanderplatz – WLB Esslingen – Alexander Müller-Elmau bringt Alfred Döblins Jahrhundertroman kompakt auf die Württembergische Landesbühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/esslingen/wuertembergische-landesbuehne-esslingen/berlin-alexanderplatz-wlb-esslingen-alexander-mueller-elmau-bringt-alfred-doeblins-jahrhundertroman-kompakt-auf-die-wuerttembergische-landesbuehne",
+     "2024-01-13T07:53:26+01:00"
+    ],
+    [
+     "7 Todsünden – Volksschauspiele Telfs – Zum Einstand inszeniert Intendant Gregor Bloéb eine kleinteilige Revue",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/tirol/telfs/volksschauspiele-telfs/7-todsuenden-volksschauspiele-telfs-zum-einstand-inszeniert-intendant-gregor-bloeb-eine-kleinteilige-revue",
+     "2023-07-21T08:28:58+02:00"
+    ],
+    [
+     "Was ihr nicht sehen könnt / Zer-brech-lich – Theaterformen – Das Festival eröffnet mit Uraufführungen von Manuela Infante und Alessandro Schiattarella",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/festival-theaterformen/was-ihr-nicht-sehen-koennt-zer-brech-lich-theaterformen-das-festival-eroeffnet-mit-urauffuehrungen-von-manuela-infante-und-alessandro-schiattarella",
+     "2023-06-24T08:50:07+02:00"
+    ],
+    [
+     "Sardanapal – Volksbühne Berlin – Fabian Hinrichs reckt sich mit Lord Byron nach der Kunst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/sardanapal-volksbuehne-berlin-fabian-hinrichs-lord-byron",
+     "2023-04-22T09:30:24+02:00"
+    ],
+    [
+     "Die Rache ist mein – Schauspiel Stuttgart – Annalisa Engheben inszeniert den Roman von Marie Ndiaye",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/schauspiel-stuttgart/die-rache-ist-mein-schauspiel-stuttgart-annalisa-engheben-inszeniert-den-roman-von-marie-ndiaye",
+     "2023-03-12T09:30:16+01:00"
+    ],
+    [
+     "Unter Grund – Theater Dortmund – Sanja Mitrović erforscht den Bergbau im Ruhrgebiet und entwirft ein Zukunftsbild des Klimawandels",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/unter-grund-theater-dortmund-sanja-mitrovic-erforscht-den-bergbau-im-ruhrgebiet-und-entwirft-ein-zukunftsbild-des-klimawandels",
+     "2023-01-29T07:59:09+01:00"
+    ],
+    [
+     "Remmidemmi - Das Widerstandsfestival – Theater Heidelberg – Ein neues Uraufführungsfestival untersucht das Thema Widerstand",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/heidelberg/theater-heidelberg/remmidemmi-das-widerstandsfestival-theater-heidelberg",
+     "2022-10-08T12:19:45+02:00"
+    ],
+    [
+     "Heil. Eine energetische Reinigung – Rabenhof Theater Wien – Christina Tscharyiski inszeniert einen Text von Stefanie Sargnagel",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/rabenhof-theater-in-wien/heil-eine-energetische-reinigung-rabenhof-theater-wien-christina-tscharyiski-inszeniert-einen-text-von-stefanie-sargnagel",
+     "2022-10-07T07:00:00+02:00"
+    ],
+    [
+     "Baroque – Schauspielhaus Bochum – Die belgische Regisseurin Lies Pauwels verschränkt barocke Wunderkammer-Gefühlswelten mit Verteidigungslinien von heute",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bochum/schauspielhaus-bochum/baroque-schauspielhaus-bochum-die-belgische-regisseurin-lies-pauwels-verschraenkt-barocke-wunderkammer-gefuehlswelten-mit-verteidigungslinien-von-heute",
+     "2022-05-15T09:15:34+02:00"
+    ],
+    [
+     "Kängurus am Pool – E.T.A.-Hoffmann-Theater Bamberg – Theresia Walsers neue Komödie eröffnet die Bayerischen Theatertage 2022",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bamberg/e-t-a-hoffmann-theater-bamberg/kaengurus-am-pool-e-t-a-hoffmann-theater-bamberg-theresia-walsers-neue-komoedie-eroeffnet-die-bayerischen-theatertage-2022",
+     "2022-05-14T08:00:45+02:00"
+    ],
+    [
+     "Mein Name sei Gantenbein – Berliner Ensemble – Oliver Reese setzt Max Frischs Romanstoff mit Matthias Brandt in Szene",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/mein-name-sei-gantenbein-berliner-ensemble-an-der-oberflaeche-von-frischs-monolog-bleiben-der-schauspieler-matthias-brandt-und-sein-regisseur-oliver-reese",
+     "2022-01-15T11:10:12+01:00"
+    ],
+    [
+     "Villa Alfons – Staatstheater Mainz – David Gieselmann und Christian Brey inszenieren den Wirecard-Skandal als Schauspielspektakel mit einem Touch Musical",
+     "https://nachtkritik.de/nachtkritiken/deutschland/rheinland-pfalz/mainz/staatstheater-mainz/villa-alfons-staatstheater-mainz-autor-david-gieselmann-und-regisseur-christian-brey-bringen-den-wirecard-skandal-als-schauspielspektakel-mit-einem-touch-musical-auf-die-buehne",
+     "2022-01-15T09:55:42+01:00"
+    ],
+    [
+     "Der eingebildete Kranke – Schauspiel Hannover – Anne Lenk eröffnet die Spielzeit mit Molières Komödie über die Macht des Leidens",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/hannover/schauspiel-hannover/der-eingebildete-kranke-schauspiel-hannover-anne-lenk-eroeffnet-die-spielzeit-mit-molieres-komoedie-ueber-die-macht-des-leidens",
+     "2021-09-24T22:27:44+02:00"
+    ],
+    [
+     "Die Brüder Karamasow – Schauspielhaus Hamburg – Oliver Frljić macht aus Dostojewskis Roman ein düsteres Ölgemälde",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-brueder-karamasow-schauspielhaus-hamburg-oliver-frljic",
+     "2021-09-12T23:00:00+02:00"
+    ],
+    [
+     "Schwarzwasser – Berliner Ensemble – Christina Tscharyiski macht aus Elfriede Jelineks Text feministisch-aufklärerische Unterhaltung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/schwarzwasser-berliner-ensemble-christina-tscharyiski-macht-aus-elfriede-jelineks-text-feministisch-aufklaererische-unterhaltung",
+     "2021-08-19T08:03:24+02:00"
+    ],
+    [
+     "Der endlose Sommer – Schauspiel Köln – Lucia Bihler inszeniert ein barockes, visuelles Hörbuch nach dem Roman von Madame Nielsen",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/der-endlose-sommer-schauspiel-koeln-lucia-bihler-inszeniert-ein-barockes-visuelles-hoerbuch-nach-dem-roman-von-madame-nielsen",
+     "2021-06-12T21:25:50+02:00"
+    ],
+    [
+     "The Last Ship – Theater Koblenz – Das Arbeiter-Musical aus der Feder des Police-Sängers Sting erstmals in Deutschland",
+     "https://nachtkritik.de/nachtkritiken/deutschland/rheinland-pfalz/koblenz/theater-koblenz/the-last-ship-theater-koblenz-das-hafenarbeiter-musical-aus-der-feder-des-police-saengers-sting-erstmals-in-deutschland",
+     "2021-06-02T22:16:03+02:00"
+    ],
+    [
+     "Teile (Hartes Brot) – Residenztheater München –  Julia Hölscher erhellt Anja Hillings Claudel-Überschreibung als Kapitalismus-Story in der Glühbirnenfabrik",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/teile-hartes-brot-residenztheater-muenchen-julia-hoesch-anja-hilling",
+     "2021-05-15T23:20:00+02:00"
+    ],
+    [
+     "Der Gehülfe – Theater Basel – Anita Vulesica inszeniert Robert Walsers Roman als knalliges Pop-Theater mit großem Schwan-Wagen",
+     "https://nachtkritik.de/nachtkritiken/schweiz/nordwestschweiz/basel/theater-basel/der-gehuelfe-theater-basel-anita-vulesica-inszeniert-robert-walsers-roman-als-knalliges-pop-theater-mit-grossem-schwan-wagen",
+     "2019-12-13T22:23:34+01:00"
+    ],
+    [
+     "Sieben Nächte – ETA Hoffmann Theater Bamberg – Alexander Ritter inszeniert Simon Strauß‘  auf der Suche nach der großen Sehnsucht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/bamberg/e-t-a-hoffmann-theater-bamberg/sieben-naechte-eta-hoffmann-theater-bamberg-alexander-ritter-inszeniert-simon-strauss-auf-der-suche-nach-der-grossen-sehnsucht",
+     "2019-11-22T22:43:18+01:00"
+    ],
+    [
+     "Alles Weitere kennen Sie aus dem Kino – Münchner Volkstheater – Mirja Biel inszeniert Martin Crimps Euripides-Überschreibung als zeitlose Geschichte vom selbstverschuldeten Schicksal",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-volkstheater/alles-weitere-kennen-sie-aus-dem-kino-muenchner-volkstheater-mirja-biel-inszeniert-martin-crimps-euripides-ueberschreibung-als-zeitlose-geschichte-vom-selbstverschuldeten-schicksal",
+     "2019-06-30T08:24:42+02:00"
+    ],
+    [
+     "Missing People – Wiener Festwochen – Béla Tarrs neue Film-Raum-Menscherkundung mit 250 Darstellern",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/wiener-festwochen/missing-people-wiener-festwochen-bela-tarrs-neue-film-raum-menscherkundung-mit-250-darstellern",
+     "2019-06-13T23:53:32+02:00"
+    ],
+    [
+     "Glaube und Heimat – Stephanie Mohr inszeniert Karl Schönherr im Theater in der Josefstadt Wien",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-in-der-josefstadt-wien/glaube-und-heimat-stephanie-mohr-inszeniert-karl-schoenherr-im-theater-in-der-josefstadt-wien",
+     "2019-02-14T23:00:00+01:00"
+    ],
+    [
+     "Der Spieler – Am Münchner Residenztheater von Andreas Kriegenburg mit doppeltem Rouletterad inszeniert",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/der-spieler-andreas-kriegenburgs-dostojewski-adaption-am-residenztheater-muenchen",
+     "2018-12-14T21:30:00+01:00"
+    ],
+    [
+     "≈ [ungefähr gleich] – Magz Barrawasser nimmt Jonas Hassen Khemiris kapitalismus-kritisch-komisches Szenengeflecht in Essen überraschend ernst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/essen/schauspiel-essen/ungefaehr-gleich-magz-barrawasser-nimmt-jonas-hassen-khemiris-kapitalismus-kritisch-komisches-szenengeflecht-in-essen-ueberraschend-ernst",
+     "2018-11-30T21:45:28+01:00"
+    ],
+    [
+     "Cuckoo – Beim Internationalen Sommerfestival Hamburg analysiert Jaha Koo globale Wirtschaftsverwerfungen mittels Reiskochern",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/sommerfestival-kampnagel/cuckoo-beim-internationalen-sommerfestival-hamburg-analysiert-jaha-koo-globale-wirtschaftsverwerfungen-mittels-reiskochern",
+     "2018-08-15T18:04:56+02:00"
+    ],
+    [
+     "Stadium – Mohamed El Khatib bringt in seinem Dokumentartheaterprojekt bei den Wiener Festwochen Fußballfans auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/wiener-festwochen/stadium-mohamed-el-khatib-bringt-in-seinem-dokumentartheaterprojekt-bei-den-wiener-festwochen-fussballfans-auf-die-buehne",
+     "2018-05-30T08:04:36+02:00"
+    ],
+    [
+     "Macbeth –  Antú Romero Nunes verdichtet und verformt am Burgtheater William Shakespeares Tragödie",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/macbeth-antu-romero-nunes-verdichtet-und-verformt-am-burgtheater-william-shakespeares-tragoedie",
+     "2018-05-18T08:18:36+02:00"
+    ],
+    [
+     "Salome – Vera Nemirova setzt in ihrer Inszenierung der Schleef'schen Fassung am Theater Konstanz auf die weibliche Sicht",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/konstanz/theater-konstanz/salome-vera-nemirova-setzt-in-ihrer-inszenierung-der-schleef-schen-fassung-am-theater-konstanz-auf-die-weibliche-sicht",
+     "2018-03-23T23:00:00+01:00"
+    ],
+    [
+     "Sieg Gottes – Eine deutsch-afghanische Migrationsgeschichte erzählen in Darmstadt Katharina Raffalt, Hassan Siami und Moritz Schönecker",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/darmstadt/hessisches-staatstheater-darmstadt/sieg-gottes-eine-deutsch-afghanische-migrationsgeschichte-erzaehlen-in-darmstadt-katharina-raffalt-hassan-siami-und-moritz-schoenecker",
+     "2018-03-16T22:24:20+01:00"
+    ],
+    [
+     "Die Hauptstadt – Tom Kühnel bringt Robert Menasses buchpreisgekrönten EU-Roman im Zürcher Theater Neumarkt zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/theater-neumarkt-zuerich/die-hauptstadt-tom-kuehnel-bringt-robert-menasses-buchpreisgekroenten-eu-roman-im-zuercher-theater-neumarkt-zur-urauffuehrung",
+     "2018-01-18T22:35:47+01:00"
+    ],
+    [
+     "Gewonnene Illusionen – Die Gruppe copy&waste versucht sich an einer Theatralisierung des Hypes um Leipzig",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/leipzig1/schauspiel-leipzig/gewonnene-illusionen-die-gruppe-copy-waste-versucht-sich-an-einer-theatralisierung-des-hypes-um-leipzig",
+     "2017-10-01T07:47:04+02:00"
+    ],
+    [
+     "1984 – Im Ernst Deutsch Theater Hamburg inszeniert Elias Perrig George Orwells Wieder-Beststeller",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/ernst-deutsch-theater-hamburg/1984",
+     "2017-08-31T23:00:00+02:00"
+    ],
+    [
+     "Hochzeit – Bei den Ruhrfestspielen präsentieren Andreas Kriegenburg und das Deutsche Theater Berlin ein Stück von Elias Canetti als Brüll- und Kreischorgie",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrfestspiele-recklinghausen/hochzeit-bei-den-ruhrfestspielen-praesentieren-andreas-kriegenburg-und-das-deutsche-theater-berlin-ein-stueck-von-elias-canetti-als-bruell-und-kreischorgie",
+     "2017-06-09T22:33:05+02:00"
+    ],
+    [
+     "Nach Manila – In Dortmund bereitet Moritz Riesewieck seine Recherchen bei digitalen Müllarbeitern auf",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/nach-manila-in-dortmund-zeigt-moritz-riesewieck-seine-recherchen-von-digitalen-muellarbeitern",
+     "2017-06-03T22:30:00+02:00"
+    ],
+    [
+     "Ishvara – Bei den Wiener Festwochen zeigt Chinas Shootingstar der Bildenden Kunst Tianzhuo Chen ein grelles Event zwischen Party und Fashion-Show",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/wiener-festwochen/ishvara-bei-den-wiener-festwochen-zeigt-chinas-shootingstar-der-bildenden-kunst-tianzhuo-chen-ein-grelles-event-zwischen-party-und-fashion-show",
+     "2017-05-13T23:59:00+02:00"
+    ],
+    [
+     "Iwanow – In Lübeck stellt Lilja Rupprecht Tschechows passionierte Lebensschwere genüsslich auf den Präsentierteller",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/schleswig-holstein/luebeck/theater-luebeck/iwanow-in-luebeck-stellt-lilja-rupprecht-tschechows-passionierte-lebensschwere-genuesslich-auf-den-praesentierteller",
+     "2017-04-07T23:00:00+02:00"
+    ],
+    [
+     "Raw Salon: Ein Rohspiel – Ragnar Kjartansson loopt an der Berliner Volksbühne einen 10-Minuten-Text von Anne Carson auf Castorf'sche Länge",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/raw-salon-ein-rohspiel-ragnar-kjartansson-loopt-an-der-berliner-volksbuehne-einen-10-minuten-text-von-anne-carson-auf-castorf-sche-laenge",
+     "2017-04-06T23:51:24+02:00"
+    ],
+    [
+     "Emilia Galotti – Am Staatstheater Cottbus von Jan Jochymski ins Heutige geholt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/emilia-galotti-am-staatstheater-cottbus-von-jan-jochymski-ins-heutige-geholt",
+     "2017-04-01T22:58:00+02:00"
+    ],
+    [
+     "Drei Tage auf dem Lande – In Frankfurt versetzt Andreas Kriegenburg Patrick Marbers Variation über Turgenew in den Wiegeschritt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/drei-tage-auf-dem-lande-in-frankfurt-versetzt-andreas-kriegenburg-patrick-marbers-variation-ueber-turgenew-in-den-wiegeschritt",
+     "2017-03-04T23:45:46+01:00"
+    ],
+    [
+     "Sieben gegen Theben / Antigone – In Frankfurt bebildert Ulrich Rasche den Horror der Antike",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/sieben-gegen-theben-antigone-in-frankfurt-bebildert-ulrich-rasche-den-horror-der-antike",
+     "2017-02-03T23:00:00+01:00"
+    ],
+    [
+     "Die Glasmenagerie – Am Deutschen Theater Berlin schaut Stephan Kimmig mit Tennessee Willliams in Großvaters Jugendzeit",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/die-glasmenagerie-am-deutschen-theater-berlin-schaut-stephan-kimmig-mit-tennessee-willliams-in-die-50er-jahre",
+     "2016-12-16T22:50:00+01:00"
+    ],
+    [
+     "Orpheus in der Unterwelt – Armin Petras inszeniert die Offenbach-Operette an der Stuttgarter Staatsoper",
+     "https://nachtkritik.de/nachtkritiken/deutschland/baden-wuerttemberg/stuttgart/staatsoper-stuttgart/orpheus-in-der-unterwelt-armin-petras-inszeniert-die-offenbach-operette-an-der-stuttgarter-staatsoper",
+     "2016-12-04T23:00:00+01:00"
+    ],
+    [
+     "Prinz Friedrich von Homburg – Im Schauspiel Frankfurt feiert Michael Thalheimer mit Kleist einen Theatergottesdienst",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/prinz-friedrich-von-homburg-im-schauspiel-frankfurt-feiert-thalheimer-mit-kleist-einen-theatergottesdienst",
+     "2016-11-04T22:16:06+01:00"
+    ],
+    [
+     "Berlin Alexanderplatz – Sebastian Hartmann erzählt Alfred Döblins Roman am Deutschen Theater Berlin als totentänzerische Passionsgeschichte",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/berlin-alexanderplatz-sebastian-hartmann-inzeniert-alfred-doeblins-roman-am-deutschen-theater-als-totentanz-und-passionsgeschichte",
+     "2016-05-12T23:23:00+02:00"
+    ],
+    [
+     "Die Borderline Prozession – Im Megastore in Dortmund kreiert Kay Voges eine fazsinierende und überfordernde Gesamtkunstwerkwelt",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/die-borderline-prozession-im-megastore-in-dortmund-kreiert-kay-voges-eine-netzhaut-wie-videokamera-ueberfordernde-gesamtkunstwerkwelt",
+     "2016-04-15T22:14:56+02:00"
+    ],
+    [
+     "Die Schutzbefohlenen / Appendix / Coda / Epilog auf dem Boden – Hermann Schmidt-Rahmer entfacht mit Jelinek ein Bildergewitter",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bochum/schauspielhaus-bochum/die-schutzbefohlenen-appendix-coda-epilog-auf-dem-boden-hermann-schmidt-rahmer-entfacht-mit-jelinek-ein-bildergewitter",
+     "2016-04-10T22:24:39+02:00"
+    ]
+   ]
   },
   "La Calisto": {
    "at": 1795138153.2488785,
@@ -10071,7 +12159,7 @@
    "results": []
   },
   "Madama Butterfly": {
-   "at": 1795872717.5996313,
+   "at": 1796166293.94438,
    "results": [
     [
      "Antigone – Staatstheater Nürnberg – Andreas Kriegenburg ringt dem Sophokles-Klassiker ein Bekenntnis gegen die Vorherrschaft des Mannes ab",
@@ -10946,7 +13034,7 @@
    ]
   },
   "OriginalklangBaroque Christmas music with Les Accents": {
-   "at": 1795872778.6240451,
+   "at": 1796166393.520913,
    "results": []
   },
   "OriginalklangIl pomo d’oro & Jakub Józef Orliński": {
@@ -10966,11 +13054,11 @@
    "results": []
   },
   "Planta Industrial": {
-   "at": 1795872768.362908,
+   "at": 1796166379.4828942,
    "results": []
   },
   "Polaris": {
-   "at": 1795872759.126681,
+   "at": 1796166375.8528943,
    "results": [
     [
      "Zerstörungslust – Theater Paderborn – Katharina Kreuzhage bringt die Studie über rechtsextreme Einstellungen von Carolin Amlinger und Oliver Nachtwey auf die Bühne",
@@ -11182,13 +13270,56 @@
    "at": 1794398742.88951,
    "results": []
   },
+  "Reading List Berlin": {
+   "at": 1796166204.004727,
+   "results": [
+    [
+     "De Profundis – Berliner Ensemble – Jens Harzer debütiert am BE mit einem Liebesbrief von Oscar Wilde, inszeniert von BE-Intendant Oliver Reese",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/de-profundis-berliner-ensemble-jens-harzer-debuetiert-am-bemit-einem-liebesbrief-von-oscar-wilde-inszeniert-von-be-intendant-oliver-reese",
+     "2025-09-07T08:58:02+02:00"
+    ]
+   ]
+  },
+  "Reading List Berlin Volksbühne": {
+   "at": 1796166211.0504105,
+   "results": []
+  },
   "Rome with Kirill Petrenko and Ottorino Respighi": {
    "at": 1795618347.6473331,
+   "results": []
+  },
+  "SEASON FINALE": {
+   "at": 1796166189.1303878,
+   "results": [
+    [
+     "Bark of Millions – Berliner Festspiele – Taylor Mac und Matt Ray besingen und beschwören in 55 Songs den queeren Geist",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele/bark-of-millions-berliner-festspiele-taylor-mac-und-matt-ray-besingen-und-beschwoeren-in-55-songs-den-queeren-geist",
+     "2024-10-10T08:38:20+02:00"
+    ],
+    [
+     "Festival Internationale Neue Dramatik – Die Berliner Schaubühne eröffnet F.I.N.D. mit BLITZ, Romeo Castellucci und einem Frühwerk von Rodrigo García",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin/festival-internationale-neue-dramatik-die-berliner-schaubuehne-eroeffnet-find-mit-blitz-romeo-castellucci-und-einem-fruehwerk-von-rodrigo-garcia",
+     "2013-03-19T10:03:29+01:00"
+    ]
+   ]
+  },
+  "SEASON FINALE Sophiensaele": {
+   "at": 1796166192.175444,
    "results": []
   },
   "SPK + ALVAR": {
    "at": 1796054563.8112447,
    "results": []
+  },
+  "Saba Lou": {
+   "at": 1796166286.2999642,
+   "results": [
+    [
+     "Hamletas – Das OKT/Vilnius City Theatre mit Shakespeare in Leipzig",
+     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/leipzig1/euro-scene-leipzig/hamletas-das-oktvilnius-city-theatre-mit-shakespeare-in-leipzig-",
+     "2009-11-07T01:00:00+01:00"
+    ]
+   ]
   },
   "Saba Lou (bln, r'n'b / soul / songwriter) Rec Release!": {
    "at": 1795872719.4156747,
@@ -11279,7 +13410,15 @@
    "results": []
   },
   "Sick and Tired English Theatre": {
-   "at": 1795872622.7357738,
+   "at": 1796166197.1982114,
+   "results": []
+  },
+  "Siegmar Zacharias": {
+   "at": 1796166239.0000803,
+   "results": []
+  },
+  "Siegmar Zacharias Sophiensaele": {
+   "at": 1796166241.177228,
    "results": []
   },
   "Simone Dede Ayivi & Kompliz*innen": {
@@ -11327,7 +13466,7 @@
    "results": []
   },
   "Thaylo x URBAN SPREE": {
-   "at": 1795872748.3768258,
+   "at": 1796166364.9045935,
    "results": []
   },
   "The Abduction from the Seraglio": {
@@ -11347,7 +13486,7 @@
    "results": []
   },
   "The Magic Touch feat. The Floorettes": {
-   "at": 1795872740.363308,
+   "at": 1796166364.4441104,
    "results": []
   },
   "The Nutcracker": {
@@ -11613,7 +13752,7 @@
    "results": []
   },
   "Tosca": {
-   "at": 1795872633.633358,
+   "at": 1796166268.397669,
    "results": [
     [
      "Glücklich die Glücklichen – Berliner Ensemble – Oliver Reese adaptiert Yasmina Rezas Roman von 2013",
@@ -11789,12 +13928,20 @@
    "at": 1795096015.9551995,
    "results": []
   },
+  "Who killed my father": {
+   "at": 1796166354.343778,
+   "results": []
+  },
   "WorldKlezmer, Hora and love songs with She’Koyokh and Çiğdem Aslan": {
    "at": 1794398731.3476074,
    "results": []
   },
   "Zubin Mehta and Pinchas Zukerman with Bruch’s First Violin Concerto": {
    "at": 1794398745.72278,
+   "results": []
+  },
+  "bln, r'n'b / soul / songwriter) Rec Release! + Anna Pančenko (folk-pop, bln": {
+   "at": 1796166291.9124455,
    "results": []
   },
   "emo-/indie-rock, fr) & Llana (math-rock, bln": {
