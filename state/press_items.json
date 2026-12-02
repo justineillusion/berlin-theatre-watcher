@@ -12,18 +12,10 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "Berlin Review x Volksbühne: Fire From All Sides",
-  "url": "https://www.volksbuehne-berlin.de/en/series-and-projects/berlin-review-x-volksbuehne-fire-from-all-sides/berlin-review-x-volksbuehne-fire-from-all-sides-3/",
-  "opens": "2026-12-01",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "English Theatre Berlin",
   "title": "It’s Gonna Rain",
   "url": "https://www.etberlin.de/production/its-gonna-rain/",
-  "opens": "2026-12-01",
+  "opens": "2026-12-02",
   "aliases": []
  },
  {
@@ -456,14 +448,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "HAU Hebbel am Ufer",
-  "title": "Piece of Changes",
-  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/isabelle-schad-piece-of-changes/",
-  "opens": "2026-12-01",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Chamäleon Berlin",
   "title": "Kintsugi",
   "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
@@ -504,14 +488,6 @@
   "venue": "Urban Spree",
   "title": "SPK + ALVAR",
   "url": "https://www.urbanspree.com/program/concerts/spk-alvar-urban-spree,-berlin.html",
-  "opens": "2026-12-02",
-  "aliases": []
- },
- {
-  "kind": "expo",
-  "venue": "Berlinische Galerie",
-  "title": "NEOZOON — In the IBB Video Space",
-  "url": "https://berlinischegalerie.de/en/exhibitions/preview/neozoon/",
   "opens": "2026-12-02",
   "aliases": []
  },
@@ -786,7 +762,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Wood In Di Fire (rocksteady / reggae / jamaican jazz)",
-  "url": "https://www.schokoladen-mitte.de/?page=2#e20261211",
+  "url": "https://www.schokoladen-mitte.de/#e20261211",
   "opens": "2026-12-11",
   "aliases": [
    "Wood In Di Fire",
@@ -861,7 +837,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Berliner Philharmoniker EnsemblesBerliner Barock Solisten and Daishin Kashimoto with Vivaldi’s “The Four Seasons”",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57448/",
+  "url": "",
   "opens": "2026-12-16",
   "aliases": []
  },
@@ -1064,7 +1040,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Weihnachtstrinken mit: Klinge Komplex (rap, le) & Carmel Zoum (singer/dj/solar-punk) live",
-  "url": "https://www.schokoladen-mitte.de/?page=3#e20261225",
+  "url": "https://www.schokoladen-mitte.de/?page=2#e20261225",
   "opens": "2026-12-25",
   "aliases": []
  },
@@ -1264,7 +1240,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Death Party (garage-punk, us)",
-  "url": "https://www.schokoladen-mitte.de/?page=4#e20270107",
+  "url": "https://www.schokoladen-mitte.de/?page=3#e20270107",
   "opens": "2027-01-07",
   "aliases": [
    "Death Party",
@@ -1327,6 +1303,14 @@
    "Eine Minute der Menschheit",
    "One Human Minute"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Lisa Batiashvili, Robin Ticciati and the Chamber Orchestra of Europe",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57086/",
+  "opens": "2027-01-12",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1505,14 +1489,6 @@
   "aliases": []
  },
  {
-  "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "BiennaleHarlem Gospel Singers",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57099/",
-  "opens": "2027-01-24",
-  "aliases": []
- },
- {
   "kind": "expo",
   "venue": "Fotografiska Berlin",
   "title": "Paul McCartney — Photographs 1963–64: Eyes of the Storm",
@@ -1551,7 +1527,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Euroteuro (synth-pop, wien) & Uzimoto (dada-synth-lofi, bln)",
-  "url": "https://www.schokoladen-mitte.de/?page=5#e20270127",
+  "url": "https://www.schokoladen-mitte.de/?page=4#e20270127",
   "opens": "2027-01-27",
   "aliases": [
    "Euroteuro",
@@ -1738,7 +1714,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Johnny Dynamite (synth-pop, us)",
-  "url": "https://www.schokoladen-mitte.de/?page=6#e20270209",
+  "url": "https://www.schokoladen-mitte.de/?page=5#e20270209",
   "opens": "2027-02-09",
   "aliases": [
    "Johnny Dynamite",
@@ -1977,7 +1953,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "🎸 The Overjoyed (powerpop, punk - Athen) + tba",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270301",
+  "url": "https://www.schokoladen-mitte.de/?page=6#e20270301",
   "opens": "2027-03-01",
   "aliases": []
  },
@@ -2255,7 +2231,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "MUCK AND THE MIRES (Boston/ Garagerock) + special guest",
-  "url": "https://www.schokoladen-mitte.de/?page=8#e20270412",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270412",
   "opens": "2027-04-12",
   "aliases": []
  },
@@ -2479,14 +2455,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Piano recital with Yuja Wang",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57164/",
-  "opens": "2027-05-16",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Malmequer & Friends",
   "url": "https://www.schokoladen-mitte.de/?page=8#e20270516",
@@ -2497,7 +2465,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Berliner Philharmoniker Ensembles",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57167/",
+  "url": "",
   "opens": "2027-05-19",
   "aliases": []
  },
@@ -2513,7 +2481,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Klaus Mäkelä and Yunchan Lim",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57168/",
+  "url": "",
   "opens": "2027-05-20",
   "aliases": []
  },
@@ -2537,7 +2505,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Kirill Petrenko conducts “Hänsel und Gretel”",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57170/",
+  "url": "",
   "opens": "2027-05-27",
   "aliases": []
  },
@@ -2612,7 +2580,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Elim Chan and Seong-Jin Cho with Prokofiev’s Second Piano Concerto",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57178/",
+  "url": "",
   "opens": "2027-06-10",
   "aliases": []
  },
@@ -2662,7 +2630,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Alan Gilbert and Isabelle Faust",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57182/",
+  "url": "",
   "opens": "2027-06-17",
   "aliases": []
  },
@@ -2686,7 +2654,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Jazz at Berlin Philharmonic“Remember Esbjörn Svensson”",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57183/",
+  "url": "",
   "opens": "2027-06-19",
   "aliases": []
  },
@@ -2799,6 +2767,14 @@
   "venue": "KW Institute for Contemporary Art",
   "title": "Rafik Greiss — The City and the City",
   "url": "https://www.kw-berlin.de/en/exhibitions/rafik-greiss-the-city-and-the-city",
+  "opens": "",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
+  "venue": "Berlinische Galerie",
+  "title": "NEOZOON — In the IBB Video Space",
+  "url": "https://berlinischegalerie.de/en/exhibitions/preview/neozoon/",
   "opens": "",
   "aliases": []
  },
