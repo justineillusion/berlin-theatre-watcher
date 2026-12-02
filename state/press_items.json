@@ -114,6 +114,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "SEASON FINALE: OLD NEW BORROWED BLUE",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/season-finale-old-new-borrowed-blue",
+  "opens": "2027-01-08",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "De Profundis",
   "url": "https://www.berliner-ensemble.de/en/production/de-profundis",
@@ -162,17 +170,17 @@
  },
  {
   "kind": "theatre",
-  "venue": "Schaubühne",
-  "title": "Stereophonic",
-  "url": "https://www.schaubuehne.de/en/produktionen/stereophonic.html?ID_Vorstellung=7346&m=398",
+  "venue": "HAU Hebbel am Ufer",
+  "title": "LLL",
+  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/anan-fries-lll/",
   "opens": "2027-01-15",
   "aliases": []
  },
  {
   "kind": "theatre",
-  "venue": "HAU Hebbel am Ufer",
-  "title": "LLL",
-  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/anan-fries-lll/",
+  "venue": "Sophiensæle",
+  "title": "Frida Zack: WUCHT",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/wucht",
   "opens": "2027-01-15",
   "aliases": []
  },
@@ -186,6 +194,14 @@
    "Qui a tué mon père",
    "Who killed my father"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Siegmar Zacharias: How do we work through conflict?",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/siegmar-zacharias-how-do-we-work-through-conflict",
+  "opens": "2027-01-19",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -216,6 +232,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Black Pearl: OURO",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/ouro",
+  "opens": "2027-01-22",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "Good Vibes Only",
   "url": "https://deutscheoperberlin.de/en_EN/production/good-vibes-only.1386831",
@@ -236,6 +260,14 @@
   "title": "The International Abstraction",
   "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/the-international-abstraction/",
   "opens": "2027-06-06",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
+  "venue": "Neue Nationalgalerie",
+  "title": "Gerhard Richter: 100 Works for Berlin",
+  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/gerhard-richter-100-works-for-berlin/",
+  "opens": "2023-04-01",
   "aliases": []
  },
  {
@@ -432,17 +464,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "Die Dreigroschenoper (The Threepenny Opera)",
-  "url": "https://www.berliner-ensemble.de/en/inszenierung/die-dreigroschenoper",
-  "opens": "2026-12-02",
-  "aliases": [
-   "Die Dreigroschenoper",
-   "The Threepenny Opera"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Chamäleon Berlin",
   "title": "Kintsugi",
   "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
@@ -554,17 +575,6 @@
   "url": "https://www.urbanspree.com/program/concerts/novulent-live-in-europe-2026.html",
   "opens": "2026-12-03",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Die Physiker (The Physicists)",
-  "url": "https://www.deutschestheater.de/en/program/productions/die-physiker",
-  "opens": "2026-12-04",
-  "aliases": [
-   "Die Physiker",
-   "The Physicists"
-  ]
  },
  {
   "kind": "theatre",
@@ -851,7 +861,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Berliner Philharmoniker EnsemblesBerliner Barock Solisten and Daishin Kashimoto with Vivaldi’s “The Four Seasons”",
-  "url": "",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57448/",
   "opens": "2026-12-16",
   "aliases": []
  },
@@ -879,14 +889,6 @@
   "venue": "Deutsches Theater",
   "title": "Rosa L.",
   "url": "https://www.deutschestheater.de/en/program/productions/rosa-l",
-  "opens": "2026-12-17",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Nabucco",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
   "opens": "2026-12-17",
   "aliases": []
  },
@@ -1084,11 +1086,14 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "Fräulein Else",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/fraeulein-else/20261227-1800/",
+  "venue": "Berliner Ensemble",
+  "title": "Die Dreigroschenoper (The Threepenny Opera)",
+  "url": "https://www.berliner-ensemble.de/en/inszenierung/die-dreigroschenoper",
   "opens": "2026-12-27",
-  "aliases": []
+  "aliases": [
+   "Die Dreigroschenoper",
+   "The Threepenny Opera"
+  ]
  },
  {
   "kind": "theatre",
@@ -1127,6 +1132,14 @@
    "The Arsonists",
    "Biedermann und die Brandstifter"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "Fräulein Else",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/fraeulein-else/20261231-1900/",
+  "opens": "2026-12-31",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1225,6 +1238,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Francesca Ferrari: Dictée",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/dictee",
+  "opens": "2027-01-07",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Staatsoper Unter den Linden",
   "title": "La traviata",
   "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-traviata.12528/",
@@ -1309,14 +1330,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Lisa Batiashvili, Robin Ticciati and the Chamber Orchestra of Europe",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57086/",
-  "opens": "2027-01-12",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Ida the Young (psych / alt-rock / indie-folk, cz)",
   "url": "https://www.schokoladen-mitte.de/?page=4#e20270112",
@@ -1377,6 +1390,14 @@
   "venue": "HAU Hebbel am Ufer",
   "title": "TIME TAKES THE TIME TIME TAKES",
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/gn-mc-guy-nader-maria-campos-time-takes-the-time-time-takes/",
+  "opens": "2027-01-16",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Naledi Majola: Songs of the Progeny",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/songs-of-the-progeny",
   "opens": "2027-01-16",
   "aliases": []
  },
@@ -1450,6 +1471,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Johhan Rosenberg: TRIBUNAL",
+  "url": "https://tanztage.sophiensaele.com/en/stueck/tribunal",
+  "opens": "2027-01-21",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "François-Xavier Roth conducts Strauss, Berlioz and Boulanger",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57095/",
@@ -1472,6 +1501,14 @@
   "venue": "HAU Hebbel am Ufer",
   "title": "Denial",
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/sebastian-quack-denial/",
+  "opens": "2027-01-24",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "BiennaleHarlem Gospel Singers",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57099/",
   "opens": "2027-01-24",
   "aliases": []
  },
@@ -1640,6 +1677,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Urban Spree",
+  "title": "GOBLYNS - \"Who Do You Fight?\" Release Show",
+  "url": "https://www.urbanspree.com/program/concerts/goblyns-who-do-you-fight-release-show.html",
+  "opens": "2027-02-04",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Snake Wine (proto-punk garage r'n'r, us)",
   "url": "https://www.schokoladen-mitte.de/?page=5#e20270205",
@@ -1676,14 +1721,6 @@
   "title": "unpeople",
   "url": "https://www.urbanspree.com/program/concerts/unpeople-berlin-urban-spree.html",
   "opens": "2027-02-06",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Homage to Beethoven: Mahler Chamber Orchestra and Alina Ibragimova",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57105/",
-  "opens": "2027-02-08",
   "aliases": []
  },
  {
@@ -1853,14 +1890,6 @@
   "title": "Nathalie Froehlich",
   "url": "https://www.urbanspree.com/program/concerts/nathalie-froehlich-berlin-urban-spree.html",
   "opens": "2027-02-19",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Tristan und Isolde",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/tristan-und-isolde.27700/",
-  "opens": "2027-02-20",
   "aliases": []
  },
  {
@@ -2226,7 +2255,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "MUCK AND THE MIRES (Boston/ Garagerock) + special guest",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270412",
+  "url": "https://www.schokoladen-mitte.de/?page=8#e20270412",
   "opens": "2027-04-12",
   "aliases": []
  },
@@ -2450,6 +2479,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Piano recital with Yuja Wang",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57164/",
+  "opens": "2027-05-16",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Malmequer & Friends",
   "url": "https://www.schokoladen-mitte.de/?page=8#e20270516",
@@ -2460,7 +2497,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Berliner Philharmoniker Ensembles",
-  "url": "",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57167/",
   "opens": "2027-05-19",
   "aliases": []
  },
@@ -2476,7 +2513,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Klaus Mäkelä and Yunchan Lim",
-  "url": "",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57168/",
   "opens": "2027-05-20",
   "aliases": []
  },
@@ -2500,7 +2537,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Kirill Petrenko conducts “Hänsel und Gretel”",
-  "url": "",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57170/",
   "opens": "2027-05-27",
   "aliases": []
  },
@@ -2518,14 +2555,6 @@
   "title": "Chicxulub or The Devil's Flea",
   "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/chicxulub-en/305.html",
   "opens": "2027-05-29",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Dima Slobodeniouk and Yo-Yo Ma",
-  "url": "",
-  "opens": "2027-06-03",
   "aliases": []
  },
  {
@@ -2583,7 +2612,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Elim Chan and Seong-Jin Cho with Prokofiev’s Second Piano Concerto",
-  "url": "",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57178/",
   "opens": "2027-06-10",
   "aliases": []
  },
@@ -2631,6 +2660,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Alan Gilbert and Isabelle Faust",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57182/",
+  "opens": "2027-06-17",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "War Requiem",
   "url": "https://deutscheoperberlin.de/en_EN/production/war-requiem.1385838",
@@ -2649,7 +2686,7 @@
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Jazz at Berlin Philharmonic“Remember Esbjörn Svensson”",
-  "url": "",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57183/",
   "opens": "2027-06-19",
   "aliases": []
  },
