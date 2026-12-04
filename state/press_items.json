@@ -1,6 +1,25 @@
 [
  {
   "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Die Wildente (The Wild Duck)",
+  "url": "https://www.schaubuehne.de/en/produktionen/die-wildente-.html?ID_Vorstellung=7340&m=398",
+  "opens": "2027-01-08",
+  "aliases": [
+   "Die Wildente",
+   "The Wild Duck"
+  ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Stereophonic",
+  "url": "https://www.schaubuehne.de/en/produktionen/stereophonic.html?ID_Vorstellung=7317&m=398",
+  "opens": "2026-12-04",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "English Theatre Berlin",
   "title": "It’s Gonna Rain",
   "url": "https://www.etberlin.de/production/its-gonna-rain/",
@@ -68,6 +87,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Im Herzen der Gewalt (History of Violence)",
+  "url": "https://www.schaubuehne.de/en/produktionen/im-herzen-der-gewalt-2.html?ID_Vorstellung=7308&m=398",
+  "opens": "2026-12-19",
+  "aliases": [
+   "Im Herzen der Gewalt",
+   "History of Violence"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "HAU Hebbel am Ufer",
   "title": "Di/STRAUSS technique",
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/ivo-dimchev-di-strauss-technique/",
@@ -104,6 +134,14 @@
   "title": "Nixon in China",
   "url": "https://deutscheoperberlin.de/en_EN/production/nixon-in-china.1385484",
   "opens": "2027-01-10",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Salome",
+  "url": "https://www.schaubuehne.de/en/produktionen/salome.html?ID_Vorstellung=7343&m=398",
+  "opens": "2027-01-13",
   "aliases": []
  },
  {
@@ -145,6 +183,17 @@
   "url": "https://tanztage.sophiensaele.com/en/stueck/wucht",
   "opens": "2027-01-15",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Qui a tué mon père (Who killed my father)",
+  "url": "https://www.schaubuehne.de/en/produktionen/qui-a-tu-mon-pre-brwer-hat-meinen-vater-umgebracht.html?ID_Vorstellung=7367&m=398",
+  "opens": "2027-01-16",
+  "aliases": [
+   "Qui a tué mon père",
+   "Who killed my father"
+  ]
  },
  {
   "kind": "theatre",
@@ -430,17 +479,9 @@
  {
   "kind": "theatre",
   "venue": "Volksbühne",
-  "title": "20 Minuten",
-  "url": "https://www.volksbuehne-berlin.de/en/series-and-projects/20-minuten/20-minuten-2/",
-  "opens": "2026-12-03",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Maxim Gorki Theater",
-  "title": "The Hearing Trumpet",
-  "url": "https://www.gorki.de/en/the-hearing-trumpet",
-  "opens": "2026-12-03",
+  "title": "SAVE A HORSE RIDE A COWGIRL",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/save-a-horse-ride-a-cowgirl/20261204-2000/",
+  "opens": "2026-12-04",
   "aliases": []
  },
  {
@@ -448,54 +489,7 @@
   "venue": "Chamäleon Berlin",
   "title": "Kintsugi",
   "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-03",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Die Zauberflöte",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/die-zauberfloete.15/",
-  "opens": "2026-12-03",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "Around the World in 80 Days",
-  "url": "https://deutscheoperberlin.de/en_EN/production/around-the-world-in-80-days.1385725",
-  "opens": "2026-12-03",
-  "aliases": [
-   "In 80 Tagen um die Welt"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "The Abduction from the Seraglio",
-  "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
-  "opens": "2026-12-03",
-  "aliases": [
-   "Die Entführung aus dem Serail"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "The Wants (post-punk, nyc) & Schnallo (wave, bln)",
-  "url": "https://www.schokoladen-mitte.de/#e20261203",
-  "opens": "2026-12-03",
-  "aliases": [
-   "The Wants",
-   "post-punk, nyc) & Schnallo (wave, bln"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Urban Spree",
-  "title": "Novulent - Live in Europe 2026",
-  "url": "https://www.urbanspree.com/program/concerts/novulent-live-in-europe-2026.html",
-  "opens": "2026-12-03",
+  "opens": "2026-12-04",
   "aliases": []
  },
  {
@@ -542,6 +536,32 @@
   "url": "https://www.urbanspree.com/program/concerts/black-pope-furie-yetzt-live-at-urban-spree.html",
   "opens": "2026-12-04",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Maxim Gorki Theater",
+  "title": "The Hearing Trumpet",
+  "url": "https://www.gorki.de/en/the-hearing-trumpet",
+  "opens": "2026-12-05",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Die Zauberflöte",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/die-zauberfloete.15/",
+  "opens": "2026-12-05",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "The Abduction from the Seraglio",
+  "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
+  "opens": "2026-12-05",
+  "aliases": [
+   "Die Entführung aus dem Serail"
+  ]
  },
  {
   "kind": "theatre",
@@ -695,6 +715,16 @@
  },
  {
   "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "Around the World in 80 Days",
+  "url": "https://deutscheoperberlin.de/en_EN/production/around-the-world-in-80-days.1385725",
+  "opens": "2026-12-10",
+  "aliases": [
+   "In 80 Tagen um die Welt"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Marek Janowski conducts Bruckner’s Eighth",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57074/",
@@ -757,6 +787,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Maxim Gorki Theater",
+  "title": "Back to the Present. New Version",
+  "url": "https://www.gorki.de/en/back-to-the-present",
+  "opens": "2026-12-12",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsches Theater",
   "title": "Hospital der Geister (Hospital of the Spirits)",
   "url": "https://www.deutschestheater.de/en/program/productions/hospital-der-geister",
@@ -794,6 +832,14 @@
    "Kabale und Liebe",
    "Intrigue and Love"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Nabucco",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
+  "opens": "2026-12-14",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1016,6 +1062,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Ensemble",
+  "title": "It's Britney, Bitch!",
+  "url": "https://www.berliner-ensemble.de/en/production/its-britney-bitch",
+  "opens": "2026-12-26",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "La traviata",
   "url": "https://deutscheoperberlin.de/en_EN/production/la-traviata.1385739",
@@ -1053,12 +1107,20 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Sempf (pop-punk/ HH) + Bistro 11 (PopPunk/CollegeRock/ Bln)",
-  "url": "https://www.schokoladen-mitte.de/?page=3#e20261228",
+  "url": "https://www.schokoladen-mitte.de/?page=2#e20261228",
   "opens": "2026-12-28",
   "aliases": [
    "Sempf",
    "pop-punk/ HH) + Bistro 11 (PopPunk/CollegeRock/ Bln"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Antigone. Der Abschied",
+  "url": "https://www.schaubuehne.de/en/produktionen/antigone-der-abschied.html?ID_Vorstellung=7302&m=398",
+  "opens": "2026-12-29",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1256,7 +1318,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Slow Mass (Post-HC/Indie Rock, Chicago) + Outlander (Slow Rock, Birmingham)",
-  "url": "https://www.schokoladen-mitte.de/?page=4#e20270111",
+  "url": "https://www.schokoladen-mitte.de/?page=3#e20270111",
   "opens": "2027-01-11",
   "aliases": [
    "Slow Mass",
@@ -1303,17 +1365,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Echnaton (Akhnaten)",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/akhnaten-echnaton/",
-  "opens": "2027-01-14",
-  "aliases": [
-   "Echnaton",
-   "Akhnaten"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Kirill Petrenko opens the Biennale of the Berliner Philharmoniker",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57088/",
@@ -1338,6 +1389,17 @@
   "url": "https://www.berlinerfestspiele.de/en/performing-arts-season/programm/2026/spielplan/2020",
   "opens": "2027-01-15",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schokoladen",
+  "title": "Spy (60s Power Pop) & The Groovy Cellar (Mod Pop)",
+  "url": "https://www.schokoladen-mitte.de/?page=4#e20270115",
+  "opens": "2027-01-15",
+  "aliases": [
+   "Spy",
+   "60s Power Pop) & The Groovy Cellar (Mod Pop"
+  ]
  },
  {
   "kind": "theatre",
@@ -1449,6 +1511,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Echnaton (Akhnaten)",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/akhnaten-echnaton/",
+  "opens": "2027-01-22",
+  "aliases": [
+   "Echnaton",
+   "Akhnaten"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsches Theater",
   "title": "Die drei Leben der Hannah Arendt (The Three Escapes of Hannah Arendt)",
   "url": "https://www.deutschestheater.de/en/program/productions/die-drei-leben-der-hannah-arendt",
@@ -1468,17 +1541,25 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "It's Britney, Bitch!",
-  "url": "https://www.berliner-ensemble.de/en/production/its-britney-bitch",
+  "venue": "HAU Hebbel am Ufer",
+  "title": "Denial",
+  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/sebastian-quack-denial/",
   "opens": "2027-01-24",
   "aliases": []
  },
  {
   "kind": "theatre",
-  "venue": "HAU Hebbel am Ufer",
-  "title": "Denial",
-  "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/sebastian-quack-denial/",
+  "venue": "Berliner Philharmoniker",
+  "title": "BiennaleHarlem Gospel Singers",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57099/",
+  "opens": "2027-01-24",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Organ matinee with Wayne Marshall",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57097/",
   "opens": "2027-01-24",
   "aliases": []
  },
@@ -1570,6 +1651,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Bad Kingdom",
+  "url": "https://www.schaubuehne.de/en/produktionen/bad-kingdom.html?ID_Vorstellung=7355&m=398",
+  "opens": "2027-01-29",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "Rigoletto",
   "url": "https://deutscheoperberlin.de/en_EN/production/rigoletto.1385794",
@@ -1594,13 +1683,11 @@
  },
  {
   "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "King Roger",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/king-roger/",
+  "venue": "Schaubühne",
+  "title": "spinne",
+  "url": "https://www.schaubuehne.de/en/produktionen/spinne.html?ID_Vorstellung=7370&m=398",
   "opens": "2027-01-30",
-  "aliases": [
-   "Król Roger"
-  ]
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1655,6 +1742,16 @@
   "url": "https://www.urbanspree.com/program/concerts/goblyns-who-do-you-fight-release-show.html",
   "opens": "2027-02-04",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "King Roger",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/king-roger/",
+  "opens": "2027-02-05",
+  "aliases": [
+   "Król Roger"
+  ]
  },
  {
   "kind": "theatre",
@@ -1725,6 +1822,14 @@
    "Johnny Dynamite",
    "synth-pop, us"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Berliner Philharmoniker EnsemblesPhilharmonic String Quartet with Beethoven, Schubert and Brahms",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57107/",
+  "opens": "2027-02-10",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1833,6 +1938,14 @@
   "title": "GLUT 'BURN' Tour 2027 + Die Schlüppis",
   "url": "https://www.schokoladen-mitte.de/?page=6#e20270215",
   "opens": "2027-02-15",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Beethoven cycle with the Quatuor Ébène",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57109/",
+  "opens": "2027-02-16",
   "aliases": []
  },
  {
@@ -2034,6 +2147,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "WorldVärttinä – warm sounds from Finland",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57122/",
+  "opens": "2027-03-11",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Death By Horse (Punk/HC - SWE) + tba",
   "url": "https://www.schokoladen-mitte.de/?page=7#e20270311",
@@ -2045,6 +2166,14 @@
   "venue": "Deutsche Oper Berlin",
   "title": "Don Giovanni",
   "url": "https://deutscheoperberlin.de/en_EN/production/don-giovanni.1385522",
+  "opens": "2027-03-14",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Organ matinee with Alma Bettencourt",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57123/",
   "opens": "2027-03-14",
   "aliases": []
  },
@@ -2213,6 +2342,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Schokoladen",
+  "title": "SHTËPI (post-punk, uk)",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270405",
+  "opens": "2027-04-05",
+  "aliases": [
+   "SHTËPI",
+   "post-punk, uk"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Staatsoper Unter den Linden",
   "title": "Ariadne auf Naxos",
   "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/ariadne-auf-naxos.21/",
@@ -2309,9 +2449,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Piano recital with Leif Ove AndsnesBeethoven’s legacy",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57145/",
+  "opens": "2027-04-19",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Marla Moya (Americana, Soft-Rock, Psychedelic Folk)",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270421",
+  "url": "https://www.schokoladen-mitte.de/?page=8#e20270421",
   "opens": "2027-04-21",
   "aliases": [
    "Marla Moya",
@@ -2403,6 +2551,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "QuartetFinale of the Beethoven cycle with the Quatuor Ébène",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57152/",
+  "opens": "2027-04-30",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Bärchen und die Milchbubis (NDW/Pop/Punk) & Hatless Cat (Ska/Rocksteady)",
   "url": "https://www.schokoladen-mitte.de/?page=8#e20270430",
@@ -2482,6 +2638,14 @@
   "venue": "Deutsche Oper Berlin",
   "title": "Antikrist",
   "url": "https://deutscheoperberlin.de/en_EN/production/antikrist.1385820",
+  "opens": "2027-05-16",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Piano recital with Yuja Wang",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57164/",
   "opens": "2027-05-16",
   "aliases": []
  },
@@ -2651,6 +2815,14 @@
  {
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
+  "title": "Organ matinee with Isabelle Demers",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57179/",
+  "opens": "2027-06-13",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
   "title": "2 x Brahms: Yuja Wang and the Mahler Chamber Orchestra",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57180/",
   "opens": "2027-06-15",
@@ -2673,6 +2845,14 @@
   "aliases": [
    "Die Zauberflöte"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Alan Gilbert and Isabelle Faust",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57182/",
+  "opens": "2027-06-17",
+  "aliases": []
  },
  {
   "kind": "theatre",
