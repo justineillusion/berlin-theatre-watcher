@@ -12,14 +12,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Schaubühne",
-  "title": "Stereophonic",
-  "url": "https://www.schaubuehne.de/en/produktionen/stereophonic.html?ID_Vorstellung=7317&m=398",
-  "opens": "2026-12-04",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "English Theatre Berlin",
   "title": "It’s Gonna Rain",
   "url": "https://www.etberlin.de/production/its-gonna-rain/",
@@ -478,14 +470,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "SAVE A HORSE RIDE A COWGIRL",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/save-a-horse-ride-a-cowgirl/20261204-2000/",
-  "opens": "2026-12-04",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Chamäleon Berlin",
   "title": "Kintsugi",
   "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
@@ -507,27 +491,6 @@
   "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-boheme.24/",
   "opens": "2026-12-04",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Orpheus in the Underworld",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
-  "opens": "2026-12-04",
-  "aliases": [
-   "Orpheus in der Unterwelt"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "Bei Bedarf (punkrock / Berlin) + Pornobalken (punk / MV)",
-  "url": "https://www.schokoladen-mitte.de/#e20261204",
-  "opens": "2026-12-04",
-  "aliases": [
-   "Bei Bedarf",
-   "punkrock / Berlin) + Pornobalken (punk / MV"
-  ]
  },
  {
   "kind": "theatre",
@@ -757,6 +720,16 @@
   "url": "https://deutscheoperberlin.de/en_EN/production/la-boheme.1385732",
   "opens": "2026-12-11",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Orpheus in the Underworld",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
+  "opens": "2026-12-11",
+  "aliases": [
+   "Orpheus in der Unterwelt"
+  ]
  },
  {
   "kind": "theatre",
@@ -1113,14 +1086,6 @@
    "Sempf",
    "pop-punk/ HH) + Bistro 11 (PopPunk/CollegeRock/ Bln"
   ]
- },
- {
-  "kind": "theatre",
-  "venue": "Schaubühne",
-  "title": "Antigone. Der Abschied",
-  "url": "https://www.schaubuehne.de/en/produktionen/antigone-der-abschied.html?ID_Vorstellung=7302&m=398",
-  "opens": "2026-12-29",
-  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1601,10 +1566,13 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Yur mum (rock duo/ brazil + UK) + special guest",
+  "title": "Yur mum (rock duo/ brazil + UK) + gândara (stoner duo/ berlin)",
   "url": "https://www.schokoladen-mitte.de/?page=4#e20270126",
   "opens": "2027-01-26",
-  "aliases": []
+  "aliases": [
+   "Yur mum",
+   "rock duo/ brazil + UK) + gândara (stoner duo/ berlin"
+  ]
  },
  {
   "kind": "theatre",
@@ -1942,14 +1910,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Beethoven cycle with the Quatuor Ébène",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57109/",
-  "opens": "2027-02-16",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Alien Chicks (post-punk/london)",
   "url": "https://www.schokoladen-mitte.de/?page=6#e20270217",
@@ -2147,14 +2107,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "WorldVärttinä – warm sounds from Finland",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57122/",
-  "opens": "2027-03-11",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Death By Horse (Punk/HC - SWE) + tba",
   "url": "https://www.schokoladen-mitte.de/?page=7#e20270311",
@@ -2217,6 +2169,14 @@
  },
  {
   "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "Huma Bhabha",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/huma-bhabha/",
+  "opens": "2027-03-19",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
   "venue": "Gropius Bau",
   "title": "Wenn ich an Deutschland denke*",
   "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2027/ausstellungen/wenn-ich-an-deutschland-denke",
@@ -2237,14 +2197,6 @@
   "title": "Semele",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/semele/",
   "opens": "2027-03-20",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "OriginalklangIl Caravaggio and Camille Delaforge",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57126/",
-  "opens": "2027-03-21",
   "aliases": []
  },
  {
@@ -2449,14 +2401,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Piano recital with Leif Ove AndsnesBeethoven’s legacy",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57145/",
-  "opens": "2027-04-19",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Marla Moya (Americana, Soft-Rock, Psychedelic Folk)",
   "url": "https://www.schokoladen-mitte.de/?page=8#e20270421",
@@ -2551,14 +2495,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "QuartetFinale of the Beethoven cycle with the Quatuor Ébène",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57152/",
-  "opens": "2027-04-30",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Bärchen und die Milchbubis (NDW/Pop/Punk) & Hatless Cat (Ska/Rocksteady)",
   "url": "https://www.schokoladen-mitte.de/?page=8#e20270430",
@@ -2567,6 +2503,14 @@
    "Bärchen und die Milchbubis",
    "NDW/Pop/Punk) & Hatless Cat (Ska/Rocksteady"
   ]
+ },
+ {
+  "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "CHANEL Commission: Firelei Baez",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/chanel-commission-firelei-baez/",
+  "opens": "2027-04-30",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -2634,18 +2578,18 @@
   ]
  },
  {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "Antikrist",
-  "url": "https://deutscheoperberlin.de/en_EN/production/antikrist.1385820",
-  "opens": "2027-05-16",
+  "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "Emily Carr",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/emily-carr/",
+  "opens": "2027-05-14",
   "aliases": []
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "Piano recital with Yuja Wang",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57164/",
+  "venue": "Deutsche Oper Berlin",
+  "title": "Antikrist",
+  "url": "https://deutscheoperberlin.de/en_EN/production/antikrist.1385820",
   "opens": "2027-05-16",
   "aliases": []
  },
@@ -2745,6 +2689,14 @@
   "venue": "Staatsballett Berlin",
   "title": "Der Liebhaber",
   "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html",
+  "opens": "2027-06-05",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "14th Berlin Biennale for Contemporary Art",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/14th-berlin-biennale-for-contemporary-art/",
   "opens": "2027-06-05",
   "aliases": []
  },
@@ -2904,6 +2856,14 @@
  },
  {
   "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "Hans Op de Beeck",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/hans-op-de-beeck/",
+  "opens": "2027-09-03",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
   "venue": "Berlinische Galerie",
   "title": "Maria Lassnig — Paris – New York – Berlin",
   "url": "https://berlinischegalerie.de/en/exhibitions/preview/maria-lassnig/",
@@ -2936,6 +2896,14 @@
  },
  {
   "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "Cosima von Bonin",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/cosima-von-bonin/",
+  "opens": "2027-10-08",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
   "venue": "KW Institute for Contemporary Art",
   "title": "Vlassis Caniaris — Red Carnations",
   "url": "https://www.kw-berlin.de/en/exhibitions/vlassis-caniaris-red-carnations",
@@ -2956,6 +2924,22 @@
   "title": "Bridget Polk — In der Schwebe",
   "url": "https://www.kw-berlin.de/en/exhibitions/bridget-polk-in-der-schwebe",
   "opens": "2027-10-15",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "Taryn Simon",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/taryn-simon/",
+  "opens": "2027-11-05",
+  "aliases": []
+ },
+ {
+  "kind": "expo",
+  "venue": "Hamburger Bahnhof",
+  "title": "Ailbhe Ní Bhriain",
+  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/ailbhe-ni-bhriain/",
+  "opens": "2027-12-03",
   "aliases": []
  },
  {
@@ -3018,7 +3002,7 @@
   "kind": "expo",
   "venue": "Berlinische Galerie",
   "title": "NEOZOON — In the IBB Video Space",
-  "url": "https://berlinischegalerie.de/en/exhibitions/preview/neozoon/",
+  "url": "https://berlinischegalerie.de/en/exhibitions/current/neozoon/",
   "opens": "",
   "aliases": []
  },
