@@ -2,8 +2,13 @@
  "listings": {
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble": {
    "0": {
-    "at": 1796271018.781562,
+    "at": 1796478012.8743837,
     "items": [
+     {
+      "date": "5. Dezember 2026.",
+      "title": "Inter alia",
+      "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/inter-alia-berliner-ensemble-susanne-wolff-inszeniert-suzie-millers-gerichtsdrama"
+     },
      {
       "date": "6. November 2026.",
       "title": "Hamlet",
@@ -30,7 +35,7 @@
       "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/sturm-auf-berlin-ein-rechercheprojekt-zum-reichsbuerger-prozess-von-marie-schwesinger"
      },
      {
-      "date": "24. April 2026.",
+      "date": "Berlin - 24. April 2026",
       "title": "Drei Schwestern",
       "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/drei-schwestern-berliner-ensemble-mateja-kolezniks-tschechow-interpretation-sieht-sehr-alt-und-sehr-sehr-gegenwaertig-aus"
      },
@@ -193,11 +198,6 @@
       "date": "Berlin - 17. März 2023",
       "title": "Ich hab die Nacht geträumet",
       "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/ich-hab-die-nacht-getraeumet-berliner-ensemble-andrea-breth-versammelt-textfragmente"
-     },
-     {
-      "date": "Berlin - 26. Februar 2023",
-      "title": "Totentanz",
-      "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/totentanz-berliner-ensemble-kay-voges-inszeniert-strindbergs-ehedrama-mit-anleihen-an-quarantaene-an-samuel-beckett-und-an-die-serie-lost"
      }
     ]
    },
@@ -784,7 +784,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele": {
    "0": {
-    "at": 1796271065.0659451,
+    "at": 1796478051.1786702,
     "items": [
      {
       "date": "13. November 2026.",
@@ -998,7 +998,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/chamaeleon-berlin": {
    "0": {
-    "at": 1796271059.9837773,
+    "at": 1796478046.6581461,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -1022,7 +1022,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin": {
    "0": {
-    "at": 1796271032.4575546,
+    "at": 1796478024.5433688,
     "items": [
      {
       "date": "28. November 2026.",
@@ -1824,7 +1824,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/english-theatre-berlin": {
    "0": {
-    "at": 1796271056.9396443,
+    "at": 1796478043.4937918,
     "items": [
      {
       "date": "Berlin, 31. Mai 2018.",
@@ -1858,7 +1858,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin": {
    "0": {
-    "at": 1796271045.4459293,
+    "at": 1796478035.52108,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -2560,8 +2560,13 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin": {
    "0": {
-    "at": 1796271039.232461,
+    "at": 1796478030.1790278,
     "items": [
+     {
+      "date": "4. Dezember 2026.",
+      "title": "Das Hörrohr",
+      "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/das-hoerrohr-maxim-gorki-theater-berlin-ulrike-ottinger-zeigt-leonora-carringtons-surreale-altersparabel-mit-einem-cast-aus-schauspiellegenden"
+     },
      {
       "date": "5. September 2026.",
       "title": "FUGE",
@@ -2588,7 +2593,7 @@
       "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/east-side-story-a-german-jewsical-maxim-gorki-theater"
      },
      {
-      "date": "26. Oktober 2025.",
+      "date": "Berlin - 26. Oktober 2025",
       "title": "Todesfuge",
       "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/todesfuge-maxim-gorki-theater-berlin-nazanin-noori-laeuft-mit-gedichten-von-paul-celan-auf-grund"
      },
@@ -2751,11 +2756,6 @@
       "date": "Berlin - 02. Oktober 2022",
       "title": "Drei Schwestern",
       "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/drei-schwestern-maxim-gorki-theater-berlin-christian-weise-inszeniert-rueckblick-auf-langhoff-inszenierung-von-1979"
-     },
-     {
-      "date": "Berlin - 12. September 2022",
-      "title": "Mother Tongue",
-      "url": "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/mother-tongue-maxim-gorki-theater-berlin-lola-arias-neuste-recherchearbeit-ueber-elternschaft"
      }
     ]
    },
@@ -3362,7 +3362,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin": {
    "0": {
-    "at": 1796271012.4323046,
+    "at": 1796478007.1857493,
     "items": [
      {
       "date": "25. Oktober 2026.",
@@ -4164,7 +4164,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin": {
    "0": {
-    "at": 1796271054.1715865,
+    "at": 1796478040.7039776,
     "items": [
      {
       "date": "26. November 2026.",
@@ -4449,7 +4449,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin": {
    "0": {
-    "at": 1796271026.2356286,
+    "at": 1796478018.7552235,
     "items": [
      {
       "date": "26. November 2026.",
@@ -5272,6 +5272,15 @@
    ],
    "theater_ok": true
   },
+  "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/das-ereignis-berliner-ensemble-laura-linnenbaum-tanzt-mit-annie-ernauxs-autofiktionaler-erzaehlung-ueber-einen-schwangerschaftsabbruch": {
+   "at": 1796478056.1458151,
+   "published": 1729076464.0,
+   "scores": [
+    0.3333,
+    -0.8485
+   ],
+   "theater_ok": true
+  },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/de-profundis-berliner-ensemble-jens-harzer-debuetiert-am-bemit-einem-liebesbrief-von-oscar-wilde-inszeniert-von-be-intendant-oliver-reese": {
    "at": 1794146996.133831,
    "published": 1757232446.0,
@@ -5475,7 +5484,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk": {
-   "at": 1796271069.4451213,
+   "at": 1796478056.1606128,
    "published": 1795857104.0,
    "scores": [
     0.0,
@@ -5483,7 +5492,9 @@
     0.0,
     0.0,
     0.0,
-    -0.6
+    -0.6,
+    -0.6,
+    0.0
    ],
    "theater_ok": true
   },
@@ -5501,7 +5512,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/rosa-l-deutsches-theater-berlin-anica-tomic-bringt-ein-luxemburg-biopic-auf-die-buehne": {
-   "at": 1796271069.3469832,
+   "at": 1796478056.2511446,
    "published": 1794074995.0,
    "scores": [
     0.0,
@@ -5624,7 +5635,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/alles-glueck-der-welt-volksbuehne-berlin-lena-brasch-inszeniert-ein-generationenkonflikt-musical-frei-nach-einem-bisher-unveroeffentlichten-drehbuch-von-thomas-brasch": {
-   "at": 1796271069.497519,
+   "at": 1796478056.1814022,
    "published": 1795680279.0,
    "scores": [
     -0.6,
@@ -6619,7 +6630,7 @@
    ]
   },
   "60 Minuten": {
-   "at": 1796166211.498735,
+   "at": 1796478128.6673653,
    "results": [
     [
      "Mietmarkt – TEATA im Nestroyhof Hamakon Wien – Das Institut für Medien, Politik und Theater durchleuchtet die lokale Wohnsituation",
@@ -7089,7 +7100,7 @@
    ]
   },
   "60 Minuten Volksbühne": {
-   "at": 1796166215.5989215,
+   "at": 1796478132.659092,
    "results": [
     [
      "Gesellschaft mit besonderer Hingabe (GmbH) – Theater Basel – Die Teams von Christoph Marthaler und vom Theater Hora vereinigen sich zu einem wunderbar schrägen Bühnen-Unternehmen",
@@ -8096,15 +8107,15 @@
    "results": []
   },
   "Barnett Cohen": {
-   "at": 1796054599.9936445,
+   "at": 1796478189.481768,
    "results": []
   },
   "Barnett Cohen Sophiensaele": {
-   "at": 1796054602.2755914,
+   "at": 1796478191.7778635,
    "results": []
   },
   "Berlin Release Show": {
-   "at": 1795960120.0657482,
+   "at": 1796478268.3644435,
    "results": []
   },
   "Berlin Review x Volksbühne": {
@@ -8120,7 +8131,7 @@
    "results": []
   },
   "Black Pearl": {
-   "at": 1796166255.4771743,
+   "at": 1796478167.5870426,
    "results": [
     [
      "Hillbrowification – Maxim Gorki Theater / Ruhrtriennale – Constanza Macras und das Hillbrow Theatre Project versetzen dem Tanztheater einen Energiestoß",
@@ -8130,7 +8141,7 @@
    ]
   },
   "Black Pearl Sophiensaele": {
-   "at": 1796166258.1808739,
+   "at": 1796478170.0118916,
    "results": []
   },
   "Black Pope + Furie + Yetzt": {
@@ -8162,11 +8173,11 @@
    "results": []
   },
   "Coilguns": {
-   "at": 1796166368.122901,
+   "at": 1796478206.6599848,
    "results": []
   },
   "Crave": {
-   "at": 1796166248.699791,
+   "at": 1796478155.5885658,
    "results": [
     [
      "Gier:Crave – Schauspiel Frankfurt – Robert Borgmann findet schwindelerregende Bilder für Sarah Kanes Existenzschmerz",
@@ -8180,7 +8191,7 @@
    "results": []
   },
   "Das Bildnis des Dorian Gray": {
-   "at": 1794744576.8118665,
+   "at": 1796478265.9457464,
    "results": [
     [
      "Pretty Privilege – Schauspiel Stuttgart – Wilke Weermann erzählt Wilde im Zeitalter der KI",
@@ -8215,7 +8226,7 @@
    ]
   },
   "Deutscher Herbst": {
-   "at": 1796166390.6984942,
+   "at": 1796478229.8507648,
    "results": [
     [
      "House of Hopes – Volksbühne am Rosa-Luxemburg-Platz Berlin – Rimini Protokoll eröffnen die Volksbühnen-Intendanz von Matthias Lilienthal mit einer globalen Demokratiebesinnung",
@@ -8314,8 +8325,33 @@
     ]
    ]
   },
+  "Deutscher Herbst Deutsches Theater": {
+   "at": 1796478267.0690508,
+   "results": [
+    [
+     "Deutscher Herbst – Ruhrtriennale – Christopher Rüping assoziiert sich durch einen Gehörgang",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrtriennale/deutscher-herbst-ruhrtriennale-christopher-rueping-assoziiert-sich-durch-einen-gehoergang",
+     "2026-09-27T07:43:59+02:00"
+    ],
+    [
+     "Die Abweichlerin – Deutsches Schauspielhaus Hamburg – Karin Henkel bringt Tove Ditlevsen letzten Roman auf die Bühne. Mit Lina Beckmann",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/die-abweichlerin-deutsches-schauspielhaus-hamburg-karin-henkel-tove-ditlevsen",
+     "2025-03-13T09:12:02+01:00"
+    ],
+    [
+     "Decamerone – Deutsches Theater Berlin – Kirill Serebrennikov verlegt Giovanni Boccaccios Pestgeschichten in die Turnhalle",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/decamerone-deutsches-theater-berlin-kirill-serebrennikow",
+     "2020-03-08T23:00:00+01:00"
+    ],
+    [
+     "Herbstzeithelden – Michaela Dicu und Anna Gerhards bereiten den Alten am Deutschen Theater in Göttingen eine Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/goettingen/deutsches-theater-goettingen/herbstzeithelden-bereitet-den-alten-am-deutschen-theater-in-goettingen-eine-buehne",
+     "2012-11-17T23:45:19+01:00"
+    ]
+   ]
+  },
   "Di/STRAUSS technique": {
-   "at": 1796054559.87939,
+   "at": 1796478115.1228228,
    "results": []
   },
   "Di/STRAUSS technique HAU": {
@@ -8667,7 +8703,7 @@
    "results": []
   },
   "Die Wildente": {
-   "at": 1796166187.1575515,
+   "at": 1796478075.4685693,
    "results": [
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
@@ -9390,11 +9426,11 @@
    "results": []
   },
   "Fiddler! One Night Only HAU": {
-   "at": 1796054530.5190725,
+   "at": 1796478088.000676,
    "results": []
   },
   "Frida Zack": {
-   "at": 1796166217.195901,
+   "at": 1796478134.6524968,
    "results": [
     [
      "Die Eroberung von Mexico – Die Salzburger Festspiele zeigen als erste szenische Produktion Wolfgang Rihms Musik-Theater in einer Inszenierung von Peter Konwitschny",
@@ -9404,7 +9440,7 @@
    ]
   },
   "Frida Zack Sophiensaele": {
-   "at": 1796166218.9741561,
+   "at": 1796478136.6100395,
    "results": []
   },
   "FÏX8:SËD8 + NEROGRIS + SCHNEIDER": {
@@ -9416,8 +9452,33 @@
    "results": []
   },
   "Gier": {
-   "at": 1796166246.3462572,
+   "at": 1796478154.0540638,
    "results": [
+    [
+     "Andere Leute – Schauspiel Frankfurt – Dennis Duszczak bringt Dorota Masłowskas Roman auf die Bühne",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hessen/frankfurt/schauspiel-frankfurt/andere-leute-schauspiel-frankfurt-dorota-maslowska-dennis-duszczak",
+     "2026-12-05T08:11:25+01:00"
+    ],
+    [
+     "Das große Heft – Schauspielhaus Zürich – Lucia Bihler legt den Fokus in ihrer Ágota Kristóf-Inszenierung auf die Verantwortung der kindlichen Erzähler",
+     "https://nachtkritik.de/nachtkritiken/schweiz/zuerich-region/zuerich/schauspielhaus-zuerich/das-grosse-heft-schauspielhaus-zuerich-lucia-bihler-legt-den-fokus-in-ihrer-agota-kristof-inszenierung-auf-die-verantwortung-der-kindlichen-erzaehler",
+     "2026-12-05T07:50:21+01:00"
+    ],
+    [
+     "Lichter in der Nacht – Mecklenburgisches Staatstheater Schwerin – Simone Geyer bringt Sonia Ristićs Drama über Schicksale im libanesischen Bürgerkrieg zur Uraufführung",
+     "https://nachtkritik.de/nachtkritiken/deutschland/mecklenburg-vorpommern/schwerin/mecklenburgisches-staatstheater-schwerin/lichter-in-der-nacht",
+     "2026-12-05T00:12:36+01:00"
+    ],
+    [
+     "Guten Abend, Herr Morgan! – Theater in der Josefstadt Wien – Ruth Brauer-Kvam inszeniert das Theaterdebüt von Teresa Präauer",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-in-der-josefstadt-wien/guten-abend-herr-morgan-theater-in-der-josefstadt-wien-ruth-brauer-kvam-inszeniert-das-theaterdebuet-von-teresa-praeauer",
+     "2026-12-04T08:30:09+01:00"
+    ],
+    [
+     "Drei Schwestern – Pfalztheater Kaiserslautern – Jan Langenheim inszeniert Christian Barons Roman über eine Familie im prekären Milieu der Achtzigerjahre",
+     "https://nachtkritik.de/nachtkritiken/deutschland/rheinland-pfalz/kaiserslautern/pfalztheater-kaiserslautern/drei-schwestern-pfalztheater-kaiserslautern-jan-langenheim-inszeniert-christian-barons-roman-ueber-eine-familie-im-prekaeren-milieu-der-achtzigerjahre",
+     "2026-12-04T07:34:45+01:00"
+    ],
     [
      "Der Auftrag – Staatstheater Cottbus – Javor Gardev inszeniert Heiner Müllers Revolutionsstück mit Samuel Finzi als Mann im Fahrstuhl",
      "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/brandenburg/cottbus/staatstheater-cottbus/der-auftrag-staatstheater-cottbus",
@@ -9712,21 +9773,11 @@
      "Der aufhaltsame Aufstieg des Arturo Ui – Theater Münster – Ruth Mensah gewinnt Bertolt Brechts Hitler-Parabel eine ungewöhnliche Lesart ab",
      "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/muenster/theater-muenster/der-aufhaltsame-aufstieg-des-arturo-ui-theater-muenster",
      "2026-09-26T07:59:02+02:00"
-    ],
-    [
-     "Meine Kirschen, mein Garten, mein Geld – Theater Bonn – Rebekka David zeigt Tschechows versetzt Tschechow ins Zeitalter neoliberaler Selbstausbeutung",
-     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/bonn/schauspiel-bonn/meine-kirschen-mein-garten-mein-geld-theater-bonn-rebekka-david-zeigt-tschechows-versetzt-tschechow-ins-zeitalter-neoliberaler-selbstausbeutung",
-     "2026-09-20T08:38:47+02:00"
-    ],
-    [
-     "Die Holländerinnen – Theater Magdeburg – Clara Weyde wagt die Uraufführung von Dorothee Elmigers preisgekrönten Roman",
-     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen-anhalt/magdeburg/theater-magdeburg/die-hollaenderinnen-theater-magdeburg-clara-weyde-wagt-die-urauffuehrung-von-dorothee-elmigers-preisgekroenten-roman",
-     "2026-09-20T08:28:06+02:00"
     ]
    ]
   },
   "Gier Deutsches Theater": {
-   "at": 1796166299.064254,
+   "at": 1796478179.701492,
    "results": [
     [
      "Kabale und Liebe – Deutsches Theater Berlin – Anne Lenk wendet Schillers Trauerspiel über tödliche Klassengegensätze ins Zeitlose",
@@ -10069,12 +10120,27 @@
    "results": []
   },
   "Hanako Hayakawa": {
-   "at": 1796054515.357378,
+   "at": 1796478075.601912,
    "results": []
   },
   "Hanako Hayakawa Sophiensaele": {
-   "at": 1796054517.1425495,
+   "at": 1796478077.622845,
    "results": []
+  },
+  "Hansel and Gretel": {
+   "at": 1796478269.5517683,
+   "results": [
+    [
+     "Die Entfremdeten – Theater St. Gallen – Alexander Stutz erzählt das Märchen von Hänsel und Gretel neu",
+     "https://nachtkritik.de/nachtkritiken/schweiz/ostschweiz/st-gallen/theater-st-gallen/die-entfremdeten-theater-st-gallen-alexander-stutz-erzaehlt-das-maerchen-von-haensel-und-gretel-neu",
+     "2023-01-20T07:53:20+01:00"
+    ],
+    [
+     "Republik der Wölfe – Claudia Bauer richtet zusammen mit der Band The Ministry of Wolves ein suggestives Märchenmassaker in Dortmund an",
+     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/republik-der-woelfe-claudia-bauer-richtet-zusammen-mit-der-band-the-ministry-of-wolves-ein-suggestives-maerchenmassaker-in-dortmund-an",
+     "2014-02-15T23:09:09+01:00"
+    ]
+   ]
   },
   "Hedda": {
    "at": 1794488604.268093,
@@ -10432,11 +10498,11 @@
    ]
   },
   "It’s Gonna Rain": {
-   "at": 1796054493.9761727,
+   "at": 1796478059.0448985,
    "results": []
   },
   "It’s Gonna Rain English Theatre": {
-   "at": 1796054497.5461466,
+   "at": 1796478062.168817,
    "results": []
   },
   "Jazz at Berlin Philharmonic“Conversations”": {
@@ -10819,7 +10885,7 @@
    ]
   },
   "KIDS HAU": {
-   "at": 1796054520.5735242,
+   "at": 1796478079.878611,
    "results": [
     [
      "Der kleine Prinz / Kleine Prinzen – Schauspielhaus Zürich & Theater Basel – Antú Romero Nunes erkundet den berühmten Stoff von Antoine de Saint-Exupéry",
@@ -11213,7 +11279,7 @@
    ]
   },
   "Kintsugi Chamäleon": {
-   "at": 1796166266.677705,
+   "at": 1796478187.7040477,
    "results": []
   },
   "Kolonialismus erinnern. Vom Konzept zum Ort": {
@@ -11246,7 +11312,7 @@
    "results": []
   },
   "LLL": {
-   "at": 1796166212.6416667,
+   "at": 1796478130.0379622,
    "results": [
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
@@ -11596,7 +11662,7 @@
    ]
   },
   "LLL HAU": {
-   "at": 1796166237.83172,
+   "at": 1796478150.1582503,
    "results": [
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
@@ -12178,7 +12244,7 @@
    "results": []
   },
   "Madama Butterfly": {
-   "at": 1796166293.94438,
+   "at": 1796478197.4266186,
    "results": [
     [
      "Antigone – Staatstheater Nürnberg – Andreas Kriegenburg ringt dem Sophokles-Klassiker ein Bekenntnis gegen die Vorherrschaft des Mannes ab",
@@ -13023,7 +13089,7 @@
    "results": []
   },
   "Olympia Bukkakis": {
-   "at": 1796054493.3513432,
+   "at": 1796478058.2541938,
    "results": [
     [
      "Cast Away + Liars – Sophiensaele Berlin – Neue Abende von Markus&Markus und Henrike Iglesias",
@@ -13043,7 +13109,7 @@
    ]
   },
   "Olympia Bukkakis Sophiensaele": {
-   "at": 1796054495.2956781,
+   "at": 1796478060.283135,
    "results": [
     [
      "Cast Away + Liars – Sophiensaele Berlin – Neue Abende von Markus&Markus und Henrike Iglesias",
@@ -13053,7 +13119,7 @@
    ]
   },
   "OriginalklangBaroque Christmas music with Les Accents": {
-   "at": 1796166393.520913,
+   "at": 1796478257.4136555,
    "results": []
   },
   "OriginalklangIl pomo d’oro & Jakub Józef Orliński": {
@@ -13073,11 +13139,11 @@
    "results": []
   },
   "Planta Industrial": {
-   "at": 1796166379.4828942,
+   "at": 1796478220.2769055,
    "results": []
   },
   "Polaris": {
-   "at": 1796166375.8528943,
+   "at": 1796478208.9519923,
    "results": [
     [
      "Zerstörungslust – Theater Paderborn – Katharina Kreuzhage bringt die Studie über rechtsextreme Einstellungen von Carolin Amlinger und Oliver Nachtwey auf die Bühne",
@@ -13293,8 +13359,12 @@
    "at": 1796271157.250145,
    "results": []
   },
+  "Read the Room with Ana Teixeira Pinto Volksbühne": {
+   "at": 1796478230.7004771,
+   "results": []
+  },
   "Reading List Berlin": {
-   "at": 1796166204.004727,
+   "at": 1796478121.2804239,
    "results": [
     [
      "De Profundis – Berliner Ensemble – Jens Harzer debütiert am BE mit einem Liebesbrief von Oscar Wilde, inszeniert von BE-Intendant Oliver Reese",
@@ -13304,7 +13374,7 @@
    ]
   },
   "Reading List Berlin Volksbühne": {
-   "at": 1796166211.0504105,
+   "at": 1796478128.2341647,
    "results": []
   },
   "Rome with Kirill Petrenko and Ottorino Respighi": {
@@ -13312,7 +13382,7 @@
    "results": []
   },
   "SEASON FINALE": {
-   "at": 1796166189.1303878,
+   "at": 1796478090.26612,
    "results": [
     [
      "Bark of Millions – Berliner Festspiele – Taylor Mac und Matt Ray besingen und beschwören in 55 Songs den queeren Geist",
@@ -13327,7 +13397,7 @@
    ]
   },
   "SEASON FINALE Sophiensaele": {
-   "at": 1796166192.175444,
+   "at": 1796478092.280251,
    "results": []
   },
   "SPK + ALVAR": {
@@ -13374,7 +13444,7 @@
    ]
   },
   "Scratch Theater": {
-   "at": 1796054513.466668,
+   "at": 1796478074.015355,
    "results": [
     [
      "Der Diener zweier Herren – Volkstheater Wien – Antonio Latella dringt mit sensationellem Ensemble zum brutalen Kern von Carlo Goldoni berühmter Komödie vor",
@@ -13429,19 +13499,19 @@
    ]
   },
   "Sick and Tired": {
-   "at": 1796054551.5794866,
+   "at": 1796478106.926671,
    "results": []
   },
   "Sick and Tired English Theatre": {
-   "at": 1796166197.1982114,
+   "at": 1796478135.0420272,
    "results": []
   },
   "Siegmar Zacharias": {
-   "at": 1796166239.0000803,
+   "at": 1796478138.8907154,
    "results": []
   },
   "Siegmar Zacharias Sophiensaele": {
-   "at": 1796166241.177228,
+   "at": 1796478140.741312,
    "results": []
   },
   "Simone Dede Ayivi & Kompliz*innen": {
@@ -13489,11 +13559,15 @@
    "results": []
   },
   "Thaylo x URBAN SPREE": {
-   "at": 1796166364.9045935,
+   "at": 1796478205.0619516,
    "results": []
   },
   "The Abduction from the Seraglio": {
-   "at": 1796054584.4573054,
+   "at": 1796478195.38597,
+   "results": []
+  },
+  "The Farndale Avenue ... Production of Macbeth": {
+   "at": 1796478183.8028731,
    "results": []
   },
   "The Flying Dutchman": {
@@ -13501,8 +13575,14 @@
    "results": []
   },
   "The Hearing Trumpet": {
-   "at": 1796054605.8145773,
-   "results": []
+   "at": 1796478218.2222872,
+   "results": [
+    [
+     "Das Hörrohr – Maxim Gorki Theater Berlin – Ulrike Ottinger zeigt Leonora Carringtons surreale Altersparabel mit einem Cast aus Schauspiellegenden",
+     "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin/das-hoerrohr-maxim-gorki-theater-berlin-ulrike-ottinger-zeigt-leonora-carringtons-surreale-altersparabel-mit-einem-cast-aus-schauspiellegenden",
+     "2026-12-04T08:57:27+01:00"
+    ]
+   ]
   },
   "The Hearing Trumpet Gorki": {
    "at": 1796271215.2799737,
@@ -13513,7 +13593,7 @@
    "results": []
   },
   "The Magic Touch feat. The Floorettes": {
-   "at": 1796166364.4441104,
+   "at": 1796478201.5287762,
    "results": []
   },
   "The Nutcracker": {
@@ -13521,7 +13601,7 @@
    "results": []
   },
   "The Picture of Dorian Gray": {
-   "at": 1794656563.498584,
+   "at": 1796478227.2889802,
    "results": [
     [
      "Love Me More – Schauspiel Köln – Saar Magal choreografiert Oscar Wildes \"Dorian Gray\" als turbokapitalistischen Narziss",
@@ -13956,7 +14036,7 @@
    "results": []
   },
   "Who killed my father": {
-   "at": 1796166354.343778,
+   "at": 1796478264.4232857,
    "results": []
   },
   "WorldKlezmer, Hora and love songs with She’Koyokh and Çiğdem Aslan": {
@@ -13996,7 +14076,11 @@
    "results": []
   },
   "punkrock, NL) + GOOD VIEWS, BAD NEWS (punkrock, BLN": {
-   "at": 1795960141.8922114,
+   "at": 1796478276.8007073,
+   "results": []
+  },
+  "read the room mit ana teixeira pinto the world ends masculinity": {
+   "at": 1796478187.94417,
    "results": []
   },
   "ska- + pop-punk) + Buster Beat (ska": {
