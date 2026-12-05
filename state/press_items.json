@@ -12,17 +12,17 @@
  },
  {
   "kind": "theatre",
-  "venue": "English Theatre Berlin",
-  "title": "It’s Gonna Rain",
-  "url": "https://www.etberlin.de/production/its-gonna-rain/",
-  "opens": "2026-12-04",
+  "venue": "Sophiensæle",
+  "title": "Olympia Bukkakis: Queer and Present Dangers/GOD",
+  "url": "https://sophiensaele.com/en/stueck/queer-and-present-dangersgod",
+  "opens": "2026-12-05",
   "aliases": []
  },
  {
   "kind": "theatre",
-  "venue": "Sophiensæle",
-  "title": "Olympia Bukkakis: Queer and Present Dangers/GOD",
-  "url": "https://sophiensaele.com/en/stueck/queer-and-present-dangersgod",
+  "venue": "English Theatre Berlin",
+  "title": "It’s Gonna Rain",
+  "url": "https://www.etberlin.de/production/its-gonna-rain/",
   "opens": "2026-12-05",
   "aliases": []
  },
@@ -38,7 +38,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Twelfth Night (Was ihr wollt)",
-  "url": "https://www.berliner-ensemble.de/en/production/twelfth-night-was-ihr-wollt",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/twelfth-night-was-ihr-wollt",
   "opens": "2026-12-08",
   "aliases": [
    "Twelfth Night",
@@ -116,7 +116,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "De Profundis",
-  "url": "https://www.berliner-ensemble.de/en/production/de-profundis",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/de-profundis",
   "opens": "2027-01-09",
   "aliases": []
  },
@@ -248,9 +248,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "ACUD Theater",
+  "title": "The Farndale Avenue ... Production of Macbeth",
+  "url": "https://www.acud-theater.de/programm/5779-the-farndale-avenue-production-of-macbeth.html",
+  "opens": "2027-01-27",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Happening (Das Ereignis)",
-  "url": "https://www.berliner-ensemble.de/en/production/happening-das-ereignis",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/happening-das-ereignis",
   "opens": "2027-01-28",
   "aliases": [
    "Happening",
@@ -261,7 +269,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "The Picture of Dorian Gray (Das Bildnis des Dorian Gray)",
-  "url": "https://www.berliner-ensemble.de/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
   "opens": "2027-02-04",
   "aliases": [
    "The Picture of Dorian Gray",
@@ -470,38 +478,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Chamäleon Berlin",
-  "title": "Kintsugi",
-  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-04",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Sophiensæle",
-  "title": "Barnett Cohen: pain is a cave",
-  "url": "https://sophiensaele.com/en/stueck/pain-is-a-cave",
-  "opens": "2026-12-04",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "La Bohème",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-boheme.24/",
-  "opens": "2026-12-04",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Urban Spree",
-  "title": "Black Pope + Furie + Yetzt - Live at Urban Spree",
-  "url": "https://www.urbanspree.com/program/concerts/black-pope-furie-yetzt-live-at-urban-spree.html",
-  "opens": "2026-12-04",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Maxim Gorki Theater",
   "title": "The Hearing Trumpet",
   "url": "https://www.gorki.de/en/the-hearing-trumpet",
@@ -510,9 +486,17 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Die Zauberflöte",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/die-zauberfloete.15/",
+  "venue": "Chamäleon Berlin",
+  "title": "Kintsugi",
+  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
+  "opens": "2026-12-05",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Barnett Cohen: pain is a cave",
+  "url": "https://sophiensaele.com/en/stueck/pain-is-a-cave",
   "opens": "2026-12-05",
   "aliases": []
  },
@@ -559,18 +543,18 @@
   "aliases": []
  },
  {
-  "kind": "expo",
-  "venue": "KW Institute for Contemporary Art",
-  "title": "BPA// Exhibition 2026 — Undercurrents",
-  "url": "https://www.kw-berlin.de/en/exhibitions/bpa-exhibition-2026-undercurrents",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
   "kind": "theatre",
   "venue": "Deutsches Theater",
   "title": "Polaris",
   "url": "https://www.deutschestheater.de/en/program/productions/polaris",
+  "opens": "2026-12-06",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "La Bohème",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-boheme.24/",
   "opens": "2026-12-06",
   "aliases": []
  },
@@ -824,6 +808,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Die Zauberflöte",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/die-zauberfloete.15/",
+  "opens": "2026-12-15",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Berliner Philharmoniker EnsemblesBerliner Barock Solisten and Daishin Kashimoto with Vivaldi’s “The Four Seasons”",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57448/",
@@ -954,7 +946,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "T-Boy on Grindr",
-  "url": "https://www.berliner-ensemble.de/en/production/t-boy-grindr",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/t-boy-grindr",
   "opens": "2026-12-21",
   "aliases": []
  },
@@ -1037,7 +1029,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "It's Britney, Bitch!",
-  "url": "https://www.berliner-ensemble.de/en/production/its-britney-bitch",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/its-britney-bitch",
   "opens": "2026-12-26",
   "aliases": []
  },
@@ -1091,7 +1083,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "The Arsonists (Biedermann und die Brandstifter)",
-  "url": "https://www.berliner-ensemble.de/en/production/arsonists-biedermann-und-die-brandstifter",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/arsonists-biedermann-und-die-brandstifter",
   "opens": "2026-12-31",
   "aliases": [
    "The Arsonists",
@@ -1228,12 +1220,12 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Death Party (garage-punk, us)",
+  "title": "Death Party (garage-punk, us) + Bikinizone (synth-punk, bln)",
   "url": "https://www.schokoladen-mitte.de/?page=3#e20270107",
   "opens": "2027-01-07",
   "aliases": [
    "Death Party",
-   "garage-punk, us"
+   "garage-punk, us) + Bikinizone (synth-punk, bln"
   ]
  },
  {
@@ -1313,7 +1305,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Ida the Young (psych / alt-rock / indie-folk, cz)",
-  "url": "https://www.schokoladen-mitte.de/?page=4#e20270112",
+  "url": "https://www.schokoladen-mitte.de/?page=3#e20270112",
   "opens": "2027-01-12",
   "aliases": [
    "Ida the Young",
@@ -1637,7 +1629,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "remine [clicker voodoo noisepop°da 'rec release'] + Emperor X [experimental folk pop°jacksonville°bln]",
-  "url": "https://www.schokoladen-mitte.de/?page=5#e20270129",
+  "url": "https://www.schokoladen-mitte.de/?page=4#e20270129",
   "opens": "2027-01-29",
   "aliases": []
  },
@@ -1668,19 +1660,19 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Whippets (grunge-gaze / garage-post-punk, us)",
+  "title": "Whippets (grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln)",
   "url": "https://www.schokoladen-mitte.de/?page=5#e20270130",
   "opens": "2027-01-30",
   "aliases": [
    "Whippets",
-   "grunge-gaze / garage-post-punk, us"
+   "grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln"
   ]
  },
  {
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Die Blechtrommel (The Tin Drum)",
-  "url": "https://www.berliner-ensemble.de/en/production/tin-drum",
+  "url": "https://www.berliner-ensemble.de/index.php/en/production/tin-drum",
   "opens": "2027-02-01",
   "aliases": [
    "Die Blechtrommel",
@@ -1904,19 +1896,27 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "GLUT 'BURN' Tour 2027 + Die Schlüppis",
-  "url": "https://www.schokoladen-mitte.de/?page=6#e20270215",
+  "url": "https://www.schokoladen-mitte.de/?page=5#e20270215",
   "opens": "2027-02-15",
   "aliases": []
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Beethoven cycle with the Quatuor Ébène",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57109/",
+  "opens": "2027-02-16",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Alien Chicks (post-punk/london)",
+  "title": "Alien Chicks (post-punk/london) + Bellevue Blood (alt-indie)",
   "url": "https://www.schokoladen-mitte.de/?page=6#e20270217",
   "opens": "2027-02-17",
   "aliases": [
    "Alien Chicks",
-   "post-punk/london"
+   "post-punk/london) + Bellevue Blood (alt-indie"
   ]
  },
  {
@@ -1937,6 +1937,14 @@
    "The Klittens",
    "post-punk, nl"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Urban Spree",
+  "title": "Ch'ahom + Supports",
+  "url": "https://www.urbanspree.com/program/concerts/chahom-supports.html",
+  "opens": "2027-02-18",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -2055,7 +2063,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Palinstar (indie, zürich)",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270303",
+  "url": "https://www.schokoladen-mitte.de/?page=6#e20270303",
   "opens": "2027-03-03",
   "aliases": [
    "Palinstar",
@@ -2104,6 +2112,14 @@
    "DORFTERROR",
    "Punkrock/Oberbillig) + Pastor Gerald (Punkrock"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "WorldVärttinä – warm sounds from Finland",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57122/",
+  "opens": "2027-03-11",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -2197,6 +2213,14 @@
   "title": "Semele",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/semele/",
   "opens": "2027-03-20",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "OriginalklangIl Caravaggio and Camille Delaforge",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57126/",
+  "opens": "2027-03-21",
   "aliases": []
  },
  {
@@ -2401,9 +2425,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Piano recital with Leif Ove AndsnesBeethoven’s legacy",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57145/",
+  "opens": "2027-04-19",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Marla Moya (Americana, Soft-Rock, Psychedelic Folk)",
-  "url": "https://www.schokoladen-mitte.de/?page=8#e20270421",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270421",
   "opens": "2027-04-21",
   "aliases": [
    "Marla Moya",
@@ -2480,7 +2512,7 @@
  {
   "kind": "expo",
   "venue": "Berlinische Galerie",
-  "title": "Anne Duk Hee Jordan",
+  "title": "Anne Duk Hee Jordan — Total Eclipse of the Heart",
   "url": "https://berlinischegalerie.de/en/exhibitions/preview/anne-duk-hee-jordan/",
   "opens": "2027-04-29",
   "aliases": []
@@ -2490,6 +2522,14 @@
   "venue": "Staatsoper Unter den Linden",
   "title": "La Vestale",
   "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-vestale.27273/",
+  "opens": "2027-04-30",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "QuartetFinale of the Beethoven cycle with the Quatuor Ébène",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57152/",
   "opens": "2027-04-30",
   "aliases": []
  },
@@ -2555,7 +2595,7 @@
   "venue": "Komische Oper Berlin",
   "title": "Porgy and Bess",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/porgy-and-bess/",
-  "opens": "2027-05-11",
+  "opens": "2027-05-09",
   "aliases": []
  },
  {
@@ -2590,6 +2630,14 @@
   "venue": "Deutsche Oper Berlin",
   "title": "Antikrist",
   "url": "https://deutscheoperberlin.de/en_EN/production/antikrist.1385820",
+  "opens": "2027-05-16",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Piano recital with Yuja Wang",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57164/",
   "opens": "2027-05-16",
   "aliases": []
  },
@@ -2946,7 +2994,7 @@
   "kind": "theatre",
   "venue": "Volksbühne",
   "title": "CURSED – a preinvented world.",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/cursed-a-preinvented-world/20261210-1900/",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/cursed-a-preinvented-world/20261214-1900/",
   "opens": null,
   "aliases": []
  },
@@ -2956,6 +3004,14 @@
   "title": "A Year without Summer",
   "url": "https://www.volksbuehne-berlin.de/en/productions/a-year-without-summer/20270106-1930/",
   "opens": null,
+  "aliases": []
+ },
+ {
+  "kind": "expo",
+  "venue": "KW Institute for Contemporary Art",
+  "title": "BPA// Exhibition 2026 — Undercurrents",
+  "url": "https://www.kw-berlin.de/en/exhibitions/bpa-exhibition-2026-undercurrents",
+  "opens": "",
   "aliases": []
  },
  {
