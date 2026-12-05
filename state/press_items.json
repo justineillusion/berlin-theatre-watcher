@@ -38,7 +38,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Twelfth Night (Was ihr wollt)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/twelfth-night-was-ihr-wollt",
+  "url": "https://www.berliner-ensemble.de/en/production/twelfth-night-was-ihr-wollt",
   "opens": "2026-12-08",
   "aliases": [
    "Twelfth Night",
@@ -116,7 +116,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "De Profundis",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/de-profundis",
+  "url": "https://www.berliner-ensemble.de/en/production/de-profundis",
   "opens": "2027-01-09",
   "aliases": []
  },
@@ -258,7 +258,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Happening (Das Ereignis)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/happening-das-ereignis",
+  "url": "https://www.berliner-ensemble.de/en/production/happening-das-ereignis",
   "opens": "2027-01-28",
   "aliases": [
    "Happening",
@@ -269,7 +269,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "The Picture of Dorian Gray (Das Bildnis des Dorian Gray)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
+  "url": "https://www.berliner-ensemble.de/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
   "opens": "2027-02-04",
   "aliases": [
    "The Picture of Dorian Gray",
@@ -946,7 +946,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "T-Boy on Grindr",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/t-boy-grindr",
+  "url": "https://www.berliner-ensemble.de/en/production/t-boy-grindr",
   "opens": "2026-12-21",
   "aliases": []
  },
@@ -1029,7 +1029,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "It's Britney, Bitch!",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/its-britney-bitch",
+  "url": "https://www.berliner-ensemble.de/en/production/its-britney-bitch",
   "opens": "2026-12-26",
   "aliases": []
  },
@@ -1083,7 +1083,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "The Arsonists (Biedermann und die Brandstifter)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/arsonists-biedermann-und-die-brandstifter",
+  "url": "https://www.berliner-ensemble.de/en/production/arsonists-biedermann-und-die-brandstifter",
   "opens": "2026-12-31",
   "aliases": [
    "The Arsonists",
@@ -1672,7 +1672,7 @@
   "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "Die Blechtrommel (The Tin Drum)",
-  "url": "https://www.berliner-ensemble.de/index.php/en/production/tin-drum",
+  "url": "https://www.berliner-ensemble.de/en/production/tin-drum",
   "opens": "2027-02-01",
   "aliases": [
    "Die Blechtrommel",
@@ -2595,7 +2595,7 @@
   "venue": "Komische Oper Berlin",
   "title": "Porgy and Bess",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/porgy-and-bess/",
-  "opens": "2027-05-09",
+  "opens": "2027-05-11",
   "aliases": []
  },
  {
