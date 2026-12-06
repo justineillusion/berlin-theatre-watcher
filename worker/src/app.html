@@ -1061,9 +1061,25 @@ async function loadGuest() {
   document.body.classList.remove("landing"); document.querySelector(".top").hidden = false;
   render();
 }
+/** Réglages de connexion (email, Google). Réseau faible (sortie de théâtre, métro) : 3 essais ; si ça rate encore,
+ *  on ne le garde pas en mémoire. L'écran propose « Recommencer » et réessaie seul quand le réseau revient.
+ *  Avant (2026-12-01), un seul échec laissait « Erreur » sans champ email jusqu'au rechargement : inscription impossible. */
+async function fetchLoginCfg() {
+  for (let i = 0; i < 3; i++) {
+    try { return await api("login/config"); } catch {}
+    await new Promise((r) => setTimeout(r, 800 * (i + 1)));
+  }
+  return { email: false, failed: true };
+}
+function retryLoginCfg() {
+  if (!loginCfg?.failed) return;
+  loginCfg = null;
+  if (document.body.classList.contains("landing")) landing(); else if (S?.guest) render(); else showLogin();
+}
+window.addEventListener("online", retryLoginCfg);
 async function showLogin() {
   shownAt = Date.now();
-  if (!loginCfg) { try { loginCfg = await api("login/config"); } catch { loginCfg = { email: false }; } }
+  if (!loginCfg || loginCfg.failed) loginCfg = await fetchLoginCfg();
   if (!guestMode()) return void landing();
   if (!GUEST) return void loadGuest();
   S = GUEST; st.tab = "set"; st.friend = null; document.body.classList.remove("landing"); document.querySelector(".top").hidden = false;
@@ -1077,7 +1093,8 @@ function loginForm() {
   // « Continuer avec Google » d'abord (web seulement : Google refuse les navigateurs intégrés comme Telegram), puis l'email.
   const gBlock = WEB && loginCfg.google ? `<div id="gbtn" class="gbtn"></div><div class="gor"><span>${esc(T.orEmail)}</span></div>` : "";
   const emailIn = `<input id="lemail" class="note" type="email" inputmode="email" autocomplete="email webauthn" placeholder="${esc(T.emailPh)}" value="${esc(login.email)}"><input id="lweb" class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">`;
-  if (!loginCfg.email) form = PK_OK ? `<button class="act on" data-pklogin="1">${esc(T.pkLogin)}</button>` : `<p>${esc(T.error)}</p>`;
+  if (loginCfg.failed) form = `<p>${esc(T.offNo)}</p><button class="act on" data-cfgretry="1">${esc(T.retry)}</button>`;
+  else if (!loginCfg.email) form = PK_OK ? `<button class="act on" data-pklogin="1">${esc(T.pkLogin)}</button>` : `<p>${esc(T.error)}</p>`;
   // Un seul écran « envoyé » (connexion comme inscription) : on touche le lien, ou on tape le code s'il s'ouvre ailleurs.
   else if (login.step === "code" || login.step === "link") form = `<b class="ftitle">${esc(T.sentT)}</b><p>${esc(T.sentP(login.email))}</p>
        <input id="lcode" class="note" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="${esc(T.codePh)}">
@@ -1111,7 +1128,7 @@ function loginFormReady() {
 async function landing() {
   S = null;
   document.querySelector(".top").hidden = true;
-  if (!loginCfg) { try { loginCfg = await api("login/config"); } catch { loginCfg = { email: false }; } }
+  if (!loginCfg || loginCfg.failed) loginCfg = await fetchLoginCfg();
   if (INVITE && inviter === undefined) { try { inviter = await api("invite/info", { invite: INVITE }); } catch { inviter = null; } }
   const lang = `<div class="lpick">${["fr", "en"].map((c) => `<button class="${T === L[c] ? "on" : ""}" data-loginlang="${c}">${c.toUpperCase()}</button>`).join("")}</div>`;
   const hero = `<section class="hero">${lang}<div class="wm"><small>Berlin</small><b>Encore<i>!</i></b></div>
@@ -2386,7 +2403,7 @@ function render() {
   if (S.guest && st.tab !== "prog") {
     K.hidden = true; W.hidden = true;
     if (st.tab === "mine") { list.innerHTML = `<div class="gmine"><b class="ftitle">${esc(T.gMineT)}</b>${ghostTicket()}${ghostWish()}<button class="act on gcta" data-tab="set">${esc(T.gSignin)}</button><p>${esc(T.gMineP)}</p></div>`; return; }
-    if (!loginCfg) { api("login/config").then((c) => { loginCfg = c; }, () => { loginCfg = { email: false }; }).then(render); list.innerHTML = ""; return; }
+    if (!loginCfg) { fetchLoginCfg().then((c) => { loginCfg = c; render(); }); list.innerHTML = ""; return; }
     const lang = `<div class="acts">${[["fr", "🇫🇷 Français"], ["en", "🇬🇧 English"]].map(([c, l]) => `<button class="act${T === L[c] ? " on" : ""}" data-loginlang="${c}">${l}</button>`).join("")}</div>`;
     list.innerHTML = `<div class="login gset">${st.why ? `<p class="gwhy">${esc(T.gWhy)}</p>` : ""}<div class="lform">${loginForm()}</div></div>` + dayHead(T.language) + lang;
     return void loginFormReady();
@@ -3025,6 +3042,7 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("button"); if (!t) return;
   const d = t.dataset, stop = () => { e.preventDefault(); e.stopPropagation(); };
   if (d.iball) { stop(); st.ibAll = !st.ibAll; return void render(); }
+  if (d.cfgretry) { stop(); return void retryLoginCfg(); }
   if (d.npanel) { stop(); st.npanel = !st.npanel; window.scrollTo?.(0, 0); render(); if (st.npanel) markRead(); else st.inboxNew = new Set(); return; }
   if (d.calshow) { stop(); st.calShow = !st.calShow; if (!st.calShow) st.wkSel = null; window.scrollTo?.(0, 0); render(); if (st.calShow) showCal(); return; }
   if (d.cmo) { stop(); st.mo = (st.mo || 0) + Number(d.cmo); return void render(); }

@@ -193,7 +193,7 @@ async function mailCode(env: Env, chat: number, email: string, name: string, lan
     env.DB.prepare("INSERT INTO email_logins (id, chat_id, code_hash, link_hash) VALUES (?, ?, ?, ?)")
       .bind(id, chat, await sha256(id + code), await sha256(link)),
   ]);
-  if (!(await sendLoginMail(env, email, name, lang, code, link, join))) return Response.json({ error: "mail_failed" }, { status: 502 });
+  if (!(await sendLoginMail(env, email, name, lang, code, link, join))) { await track(env, null, chat, "mail_failed", null, join ? "signup" : "login"); return Response.json({ error: "mail_failed" }, { status: 502 }); }
   return id;
 }
 
@@ -255,13 +255,15 @@ async function tooMany(env: Env, key: string, max: number, minutes: number): Pro
 const slowDown = () => Response.json({ error: "too_many" }, { status: 429 });
 /** Formulaire rempli par un robot : champ piège rempli, ou envoyé moins d'une seconde après l'affichage. On fait semblant. */
 const looksBot = (body: any) => !!String(body.website ?? "").trim() || (typeof body.t === "number" && body.t < 900);
+/** Blocage anti-robots : la personne voit « envoyé » sans rien recevoir ; on le note (events) pour pouvoir le retrouver. */
+const botWhy = (body: any) => String(body.website ?? "").trim() ? "honeypot" : `fast:${body.t}ms`;
 const fakeSent = () => Response.json({ id: randomHex(12) });
 
 async function emailLogin(env: Env, path: string, body: any, ip = ""): Promise<Response | null> {
   if (path === "/app/api/login/config") return Response.json({ email: !!env.RESEND_API_KEY, google: env.GOOGLE_CLIENT_ID || undefined, bot: env.BOT_USERNAME, v: BUILD });
   if (path === "/app/api/login/email") {
     if (!env.RESEND_API_KEY) return Response.json({ error: "mail_off" }, { status: 503 });
-    if (looksBot(body)) return fakeSent();
+    if (looksBot(body)) { await track(env, null, null, "auth_blocked", null, "login " + botWhy(body)); return fakeSent(); }
     if (await tooMany(env, "login:" + ip, 10, 60)) return slowDown();
     const email = normEmail(body.email);
     if (!EMAIL_RE.test(email)) return Response.json({ error: "bad_email" }, { status: 400 });
@@ -293,10 +295,13 @@ async function emailLogin(env: Env, path: string, body: any, ip = ""): Promise<R
   if (path === "/app/api/signup") {
     // Inscription web : prénom + email ; le compte n'existe vraiment qu'après le clic sur le lien de l'email.
     if (!env.RESEND_API_KEY) return Response.json({ error: "mail_off" }, { status: 503 });
-    if (looksBot(body)) return Response.json({ id: randomHex(12), link: true });
-    // 4 inscriptions / h par IP, 25 / h en tout ; les comptes jamais confirmés disparaissent après 2 jours.
+    if (looksBot(body)) { await track(env, null, null, "auth_blocked", null, "signup " + botWhy(body) + " " + String(body.name ?? "").slice(0, 40)); return Response.json({ id: randomHex(12), link: true }); }
+    // 4 inscriptions / h par IP, 25 / h en tout ; les comptes jamais confirmés disparaissent après 7 jours (notés « signup_expired »).
     if (await tooMany(env, "signup:" + ip, 4, 60) || await tooMany(env, "signupall:", 25, 60)) return slowDown();
-    await env.DB.prepare("DELETE FROM users WHERE pending = 1 AND active = 0 AND joined_at < datetime('now', '-2 days')").run();
+    await env.DB.batch([
+      env.DB.prepare("INSERT INTO events (chat_id, name, target) SELECT chat_id, 'signup_expired', first_name FROM users WHERE pending = 1 AND active = 0 AND joined_at < datetime('now', '-7 days')"),
+      env.DB.prepare("DELETE FROM users WHERE pending = 1 AND active = 0 AND joined_at < datetime('now', '-7 days')"),
+    ]);
     // Avec un lien d'invitation : connecté·e à qui invite. Sans : compte seul (amis à ajouter par pseudo).
     const inviter = body.invite ? await inviterOf(env, body.invite) : null;
     if (body.invite && !inviter) return Response.json({ error: "bad_invite" }, { status: 404 });
@@ -321,6 +326,7 @@ async function emailLogin(env: Env, path: string, body: any, ip = ""): Promise<R
     else await env.DB.prepare("UPDATE users SET invited_by = COALESCE(invited_by, ?) WHERE chat_id = ? AND chat_id != ?").bind(inviter?.chat_id ?? null, u.chat_id, inviter?.chat_id ?? null).run();
     // Nouveau compte : email « confirme ton inscription » ; déjà inscrit·e : connexion habituelle. Les deux : lien + code.
     const join = !!u.pending;
+    if (join) await track(env, null, u.chat_id, "signup_request", null, name);
     const sent = await mailCode(env, u.chat_id, email, u.first_name, asLang(u.lang), join);
     return sent instanceof Response ? sent : Response.json({ id: sent, link: join });
   }

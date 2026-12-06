@@ -13,6 +13,10 @@ Name | Source | item_id | target
 `open` | server, `state` (max 1 per 30 min per person) | — | `web` / `telegram`
 `signup` | server, first valid code of a new account | — | —
 `login` | server, each new session | — | —
+`signup_request` | server, sign-up email asked (account still pending) | — | first name
+`signup_expired` | server, pending account never confirmed, deleted after 7 days | — | first name
+`auth_blocked` | server, anti-bot block (user sees « sent », nothing is sent) | — | `signup`/`login` + `honeypot` or `fast:<ms>` (+ name)
+`mail_failed` | server, Resend refused the login / sign-up email | — | `signup`/`login`
 `want` / `unwant` | server, op `i` / `ui` | item | —
 `book` / `book_cancel` | server, op `bd` / `bx` | item | `with:N` (booked for N friends)
 `seen` | server, op `v` | item | —
