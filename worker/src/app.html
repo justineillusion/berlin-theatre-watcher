@@ -2103,9 +2103,11 @@ const noteRow = (n) => {
       <div><div>${line}</div>${n.note ? `<div class="quote">« ${esc(n.note)} »</div>` : ""}<small>${esc(ago(n.created_at))}</small></div>
       <button class="ibx" data-dismiss="${n.id}" aria-label="${esc(T.dismiss)}" title="${esc(T.dismiss)}">✕</button></div>`;
   };
-/** 🔔 Les nouvelles (pas ce qui attend une réponse : propositions et suggestions sont dans Mes sorties). 7 jours max. */
+/** 🔔 Les nouvelles (pas ce qui attend une réponse : propositions et suggestions sont dans Mes sorties).
+ *  Elles s'en vont toutes seules : 24 h après avoir été lues, et au plus tard 7 jours après leur arrivée. */
+const ageMs = (t) => Date.now() - Date.parse(String(t).replace(" ", "T") + "Z");
 const newsOf = () => (S && !S.guest ? (S.inbox || []) : []).filter((n) => !["friend_request", "share", "proposal"].includes(n.kind) && !staleMsg(n)
-  && Date.now() - Date.parse(String(n.created_at).replace(" ", "T") + "Z") < 7 * 864e5);
+  && ageMs(n.created_at) < 7 * 864e5 && (!n.read_at || st.inboxNew?.has(n.id) || ageMs(n.read_at) < 864e5));
 function newsPanel() {
   const ns = newsOf(), isNew = (n) => !n.read_at || st.inboxNew?.has(n.id);
   const rows = (xs) => xs.map(noteRow).join("");
@@ -2152,6 +2154,14 @@ async function dismissNote(body) {
   S.inbox = (S.inbox || []).filter((n) => n.kind === "friend_request" || (!body.all && n.id !== body.id)); render();
   try { S = await api("inbox/dismiss", body); } catch {}
   render();
+}
+/** Le calendrier vient d'apparaître : on le montre en entier sous la barre du haut, quel que soit l'endroit où on était
+ *  (après le rendu, et une 2e fois à l'image suivante : sur iPhone un défilement encore en cours annule le 1er saut). */
+function showCal() {
+  const go = () => { const c = document.querySelector(".cm"); if (!c) return;
+    const bar = document.querySelector(".top"), off = bar ? bar.getBoundingClientRect().height : 0;
+    window.scrollTo({ top: Math.max(0, window.scrollY + c.getBoundingClientRect().top - off - 8), behavior: "instant" }); };
+  go(); requestAnimationFrame(() => requestAnimationFrame(go));
 }
 function openItem(id) {
   st.tab = "prog"; st.kind = "all"; st.when = "all"; st.open = id; render();
@@ -3016,7 +3026,7 @@ document.addEventListener("click", (e) => {
   const d = t.dataset, stop = () => { e.preventDefault(); e.stopPropagation(); };
   if (d.iball) { stop(); st.ibAll = !st.ibAll; return void render(); }
   if (d.npanel) { stop(); st.npanel = !st.npanel; window.scrollTo?.(0, 0); render(); if (st.npanel) markRead(); else st.inboxNew = new Set(); return; }
-  if (d.calshow) { stop(); st.calShow = !st.calShow; if (!st.calShow) st.wkSel = null; window.scrollTo?.(0, 0); return void render(); }
+  if (d.calshow) { stop(); st.calShow = !st.calShow; if (!st.calShow) st.wkSel = null; window.scrollTo?.(0, 0); render(); if (st.calShow) showCal(); return; }
   if (d.cmo) { stop(); st.mo = (st.mo || 0) + Number(d.cmo); return void render(); }
   if (d.pqpick) { stop(); st.pa[d.pqpick] = !st.pa[d.pqpick]; return void render(); }
   if (d.wopen) { stop(); st.wOpen = st.wOpen === d.wopen ? null : d.wopen; return void render(); }

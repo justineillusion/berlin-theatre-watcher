@@ -145,6 +145,8 @@ Menu « / » (privé, fr/en) : **/programme** (à l'affiche), **/sorties** (« M
   gérés dans Réglages → Amis.
 - Rafraîchissement en direct : empreinte `/app/api/ping` toutes les 15 s (app visible), au retour dans l'app,
   et à chaque notification push (le service worker prévient la page). Jamais pendant une saisie.
+- 🔔 Notifications (panneau et haut de Mes sorties) : partent toutes seules 24 h après lecture, 7 jours max non lues.
+- 📅 Calendrier (Mes sorties) : à l'ouverture, la page défile pour le montrer en entier sous la barre du haut.
 
 ## Retours du 2026-11-22 (lien partagé, invitations, cartes)
 
