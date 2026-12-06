@@ -15,15 +15,7 @@
   "venue": "Sophiensæle",
   "title": "Olympia Bukkakis: Queer and Present Dangers/GOD",
   "url": "https://sophiensaele.com/en/stueck/queer-and-present-dangersgod",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "English Theatre Berlin",
-  "title": "It’s Gonna Rain",
-  "url": "https://www.etberlin.de/production/its-gonna-rain/",
-  "opens": "2026-12-05",
+  "opens": "2026-12-06",
   "aliases": []
  },
  {
@@ -481,7 +473,7 @@
   "venue": "Maxim Gorki Theater",
   "title": "The Hearing Trumpet",
   "url": "https://www.gorki.de/en/the-hearing-trumpet",
-  "opens": "2026-12-05",
+  "opens": "2026-12-06",
   "aliases": []
  },
  {
@@ -489,57 +481,7 @@
   "venue": "Chamäleon Berlin",
   "title": "Kintsugi",
   "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Sophiensæle",
-  "title": "Barnett Cohen: pain is a cave",
-  "url": "https://sophiensaele.com/en/stueck/pain-is-a-cave",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "The Abduction from the Seraglio",
-  "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
-  "opens": "2026-12-05",
-  "aliases": [
-   "Die Entführung aus dem Serail"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Madama Butterfly",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/madama-butterfly/",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "The Magic Touch feat. The Floorettes - Ladies",
-  "url": "https://www.schokoladen-mitte.de/#e20261205",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Urban Spree",
-  "title": "Thaylo x URBAN SPREE",
-  "url": "https://www.urbanspree.com/program/concerts/thaylo-darin-epsilon-gareden.html",
-  "opens": "2026-12-05",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Urban Spree",
-  "title": "Coilguns",
-  "url": "https://www.urbanspree.com/program/concerts/coilguns-berlin-urban-spree.html",
-  "opens": "2026-12-05",
+  "opens": "2026-12-06",
   "aliases": []
  },
  {
@@ -547,6 +489,14 @@
   "venue": "Deutsches Theater",
   "title": "Polaris",
   "url": "https://www.deutschestheater.de/en/program/productions/polaris",
+  "opens": "2026-12-06",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Sophiensæle",
+  "title": "Barnett Cohen: pain is a cave",
+  "url": "https://sophiensaele.com/en/stueck/pain-is-a-cave",
   "opens": "2026-12-06",
   "aliases": []
  },
@@ -646,6 +596,16 @@
  },
  {
   "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "The Abduction from the Seraglio",
+  "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
+  "opens": "2026-12-09",
+  "aliases": [
+   "Die Entführung aus dem Serail"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "QuartetBeethoven cycle with the Quatuor Ébène",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57073/",
@@ -669,6 +629,14 @@
   "aliases": [
    "In 80 Tagen um die Welt"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Madama Butterfly",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/madama-butterfly/",
+  "opens": "2026-12-10",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -736,14 +704,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "House of Hopes",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261212-1930/",
-  "opens": "2026-12-12",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Maxim Gorki Theater",
   "title": "Back to the Present. New Version",
   "url": "https://www.gorki.de/en/back-to-the-present",
@@ -792,14 +752,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Nabucco",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
-  "opens": "2026-12-14",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Volksbühne",
   "title": "Mononoke",
   "url": "https://www.volksbuehne-berlin.de/en/productions/mononoke/20261215-1930/",
@@ -826,7 +778,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Cloks Tik (experimental-pop/ch) + Husbandry (post-rock)",
-  "url": "https://www.schokoladen-mitte.de/?page=2#e20261216",
+  "url": "https://www.schokoladen-mitte.de/#e20261216",
   "opens": "2026-12-16",
   "aliases": [
    "Cloks Tik",
@@ -971,6 +923,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Nabucco",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
+  "opens": "2026-12-22",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "The Magic Flute",
   "url": "https://deutscheoperberlin.de/en_EN/production/the-magic-flute.1385471",
@@ -1005,17 +965,6 @@
   "url": "https://deutscheoperberlin.de/en_EN/production/haensel-und-gretel.1385736",
   "opens": "2026-12-23",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Jeder stirbt für sich allein (Every Man Dies Alone)",
-  "url": "https://www.deutschestheater.de/en/program/productions/jeder-stirbt-fuer-sich-allein",
-  "opens": "2026-12-25",
-  "aliases": [
-   "Jeder stirbt für sich allein",
-   "Every Man Dies Alone"
-  ]
  },
  {
   "kind": "theatre",
@@ -1238,6 +1187,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "House of Hopes",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20270109-1930/",
+  "opens": "2027-01-09",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Rat Hole (punk from england) + Not The Ones (punk from east-berlin)",
   "url": "https://www.schokoladen-mitte.de/?page=3#e20270109",
@@ -1332,7 +1289,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "MIGHT (Doom/Sludge/Post-Noir, Hannover) + Alphatrip (Psychedelic Post-Rock, Berlin)",
-  "url": "https://www.schokoladen-mitte.de/?page=4#e20270114",
+  "url": "https://www.schokoladen-mitte.de/?page=3#e20270114",
   "opens": "2027-01-14",
   "aliases": [
    "MIGHT",
@@ -1365,6 +1322,17 @@
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/gn-mc-guy-nader-maria-campos-time-takes-the-time-time-takes/",
   "opens": "2027-01-16",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Jeder stirbt für sich allein (Every Man Dies Alone)",
+  "url": "https://www.deutschestheater.de/en/program/productions/jeder-stirbt-fuer-sich-allein",
+  "opens": "2027-01-16",
+  "aliases": [
+   "Jeder stirbt für sich allein",
+   "Every Man Dies Alone"
+  ]
  },
  {
   "kind": "theatre",
@@ -1661,7 +1629,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Whippets (grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln)",
-  "url": "https://www.schokoladen-mitte.de/?page=5#e20270130",
+  "url": "https://www.schokoladen-mitte.de/?page=4#e20270130",
   "opens": "2027-01-30",
   "aliases": [
    "Whippets",
@@ -2106,7 +2074,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "DORFTERROR (Punkrock/Oberbillig) + Pastor Gerald (Punkrock)",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270306",
+  "url": "https://www.schokoladen-mitte.de/?page=6#e20270306",
   "opens": "2027-03-06",
   "aliases": [
    "DORFTERROR",
@@ -2454,7 +2422,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Diogo Strausz (bra)",
-  "url": "https://www.schokoladen-mitte.de/?page=8#e20270422",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270422",
   "opens": "2027-04-22",
   "aliases": [
    "Diogo Strausz",
