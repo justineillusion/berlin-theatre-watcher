@@ -923,14 +923,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Nabucco",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
-  "opens": "2026-12-22",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "The Magic Flute",
   "url": "https://deutscheoperberlin.de/en_EN/production/the-magic-flute.1385471",
@@ -1054,17 +1046,6 @@
   "url": "https://chamaeleonberlin.com/en/shows/new-years-eve-at-chamaeleon-berlin/",
   "opens": "2026-12-31",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Das Dinner (The Dinner)",
-  "url": "https://www.deutschestheater.de/en/program/productions/das-dinner",
-  "opens": "2026-12-31",
-  "aliases": [
-   "Das Dinner",
-   "The Dinner"
-  ]
  },
  {
   "kind": "theatre",
