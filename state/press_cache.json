@@ -1,7 +1,7 @@
 {
  "articles": [
   {
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "dek": "",
    "entries": [],
    "headline": "Aktuelle ausstellungen berlin kunst tipps 2026",
@@ -13,6 +13,36 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.tip-berlin.de/kultur/kunst/aktuelle-ausstellungen-berlin-kunst-tipps-2026/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "No good men film kritik shahrbanoo sadat",
+   "is_pick": false,
+   "match": "kultur film no good men film kritik shahrbanoo sadat",
+   "origin": "sitemap",
+   "outlet": "tip Berlin",
+   "section": "film",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tip-berlin.de/kultur/film/no-good-men-film-kritik-shahrbanoo-sadat/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Der festlaender the incomer film kritik",
+   "is_pick": false,
+   "match": "kultur film der festlaender the incomer film kritik",
+   "origin": "sitemap",
+   "outlet": "tip Berlin",
+   "section": "film",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tip-berlin.de/kultur/film/der-festlaender-the-incomer-film-kritik/",
    "venues": []
   },
   {
@@ -58,21 +88,6 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.tip-berlin.de/kultur/film/szenario-bundeswehr-film-marie-wilke/",
-   "venues": []
-  },
-  {
-   "date": "2026-12-04",
-   "dek": "",
-   "entries": [],
-   "headline": "No good men film kritik shahrbanoo sadat",
-   "is_pick": false,
-   "match": "kultur film no good men film kritik shahrbanoo sadat",
-   "origin": "sitemap",
-   "outlet": "tip Berlin",
-   "section": "film",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.tip-berlin.de/kultur/film/no-good-men-film-kritik-shahrbanoo-sadat/",
    "venues": []
   },
   {
@@ -5207,6 +5222,21 @@
   },
   {
    "date": "2026-12-07",
+   "dek": "Die Verdrängungsleistung der deutschen Mehrheitsgesellschaft nach 1945 war phänomenal. Nun, da die AfD an die Macht kommen kann, ist sie vollends gefährlich. mehr...",
+   "entries": [],
+   "headline": "Zu wenig Proteste gegen rechts: Heute war gestern wird morgen sein",
+   "is_pick": false,
+   "match": "zu wenig proteste gegen rechts 6236110",
+   "origin": "feed",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Zu-wenig-Proteste-gegen-rechts/!6236110/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
    "dek": "mehr...",
    "entries": [],
    "headline": ": TV-Programm",
@@ -5221,18 +5251,93 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "Die Hamburger Künstlerin Katharina Kohl spürte der Motivation der NSU-Ermittler und ihren Erinnerungslücken nach. Nun ist sie mit 70 Jahren verstorben. mehr...",
+   "entries": [],
+   "headline": "Nachruf auf Künstlerin Katharina Kohl: Die konsequente Weigerung zu urteilen",
+   "is_pick": false,
+   "match": "nachruf auf kuenstlerin katharina kohl 6236652",
+   "origin": "feed",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Nachruf-auf-Kuenstlerin-Katharina-Kohl/!6236652/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "In Jerusalem mahnt Steinmeier, Kritiker nicht pauschal als Feinde Israels abzustempeln. In Doha nannte er zuvor den Irankrieg „unklug und vermeidbar“. mehr...",
+   "entries": [],
+   "headline": "Letzte Nahost-Reise als Bundespräsident: Steinmeier ruft Israel zu mehr Offenheit für Kritik auf",
+   "is_pick": false,
+   "match": "letzte nahost reise als bundespraesident 6236656",
+   "origin": "search",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Letzte-Nahost-Reise-als-Bundespraesident/!6236656/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Was tun bei verbalen Angriffen? Deeskalation laute die Devise, heißt es auf der Bühne. Ausprobieren lässt sich das auch gleich in den Publikumsreihen. mehr...",
+   "entries": [],
+   "headline": "In der Philharmonie: Kunst der Beleidigung",
+   "is_pick": false,
+   "match": "in der philharmonie 6236692",
+   "origin": "feed",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/In-der-Philharmonie/!6236692/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Als Kurator der Wehrmachtsausstellung zerstörte Hannes Heer eine bundesrepublikanische Lebenslüge. Nun ist der Historiker, Publizist und Dokumentarfilmer gestorben. mehr...",
+   "entries": [],
+   "headline": "Zum Tod von Hannes Heer: Ein kämpferischer Mythenforscher",
+   "is_pick": false,
+   "match": "zum tod von hannes heer 6236462",
+   "origin": "feed",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Zum-Tod-von-Hannes-Heer/!6236462/",
+   "venues": []
+  },
+  {
    "date": "2026-12-06",
    "dek": "Harte Schale, ganz weicher Kern: Begegnungen am Currywurststand. mehr...",
    "entries": [],
    "headline": "Riesen in Lederjacke: Sensible Kreuzberger",
    "is_pick": false,
    "match": "riesen in lederjacke 6235878",
-   "origin": "search",
+   "origin": "feed",
    "outlet": "taz",
    "section": "",
    "stars": null,
    "subjects": [],
    "url": "https://taz.de/Riesen-in-Lederjacke/!6235878/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Tugay Saraç ist in einer Berliner Moschee Ansprechpartner für queere Menschen und ist schwul. Dass er in seiner Jugend Salafist war, hat auch damit zu tun. mehr...",
+   "entries": [],
+   "headline": "Queerness im Islam: „Da war immer so ein Leidensdruck“",
+   "is_pick": false,
+   "match": "queerness im islam 6231865",
+   "origin": "search",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Queerness-im-Islam/!6231865/",
    "venues": []
   },
   {
@@ -5269,6 +5374,21 @@
   },
   {
    "date": "2026-12-06",
+   "dek": "Hermeskeil wird zum Literaturort, Sandra Hüller brilliert in vielen Rollen, Beckett reist durch Nazideutschland, „La bola negra“ hat Wucht. mehr...",
+   "entries": [],
+   "headline": "Die Kulturredaktion blickt zurück: Die Filme und Bücher des Jahres",
+   "is_pick": false,
+   "match": "die kulturredaktion blickt zurueck 6233108",
+   "origin": "feed",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Die-Kulturredaktion-blickt-zurueck/!6233108/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
    "dek": "Ein Symposium erinnert an das welterste Punkfestival von 1976. Das war nicht im Epizentrum London, sondern in der französischen Provinz. mehr...",
    "entries": [],
    "headline": "Die Anfänge des Punk: In der Arena der Rebellen",
@@ -5280,6 +5400,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://taz.de/Die-Anfaenge-des-Punk/!6231875/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Warum musste seine geplante Kleist-Biografie am Ende scheitern? Zu Joachim Fests 100. Geburtstag bringen wir eine Beobachtung von seinem Biografen. mehr...",
+   "entries": [],
+   "headline": "100. Geburtstag von Joachim Fest: In ihm sperrte sich alles dagegen",
+   "is_pick": false,
+   "match": "100 geburtstag von joachim fest 6231887",
+   "origin": "feed",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/100-Geburtstag-von-Joachim-Fest/!6231887/",
    "venues": []
   },
   {
@@ -5400,6 +5535,36 @@
    "stars": null,
    "subjects": [],
    "url": "https://taz.de/Jahresrueckblick-Literatur-von-Jens-Uthoff/!6233214/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-05",
+   "dek": "mehr...",
+   "entries": [],
+   "headline": ": Jahresrückblick Film von: Tim Caspar Boehme",
+   "is_pick": false,
+   "match": "jahresrueckblick film von tim caspar boehme 6233116",
+   "origin": "search",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Jahresrueckblick-Film-von-Tim-Caspar-Boehme/!6233116/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-05",
+   "dek": "Die maritime Wirtschaft hat ein massives CO2-Problem. Dadurch sind plötzlich auch Containerschiffe mit Atomantrieb ein Thema. Ist das eine Chance oder Scheindebatte? mehr...",
+   "entries": [],
+   "headline": ": Eine Seefahrt, die ist schmutzig",
+   "is_pick": false,
+   "match": "eine seefahrt die ist schmutzig 6231885",
+   "origin": "search",
+   "outlet": "taz",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://taz.de/Eine-Seefahrt-die-ist-schmutzig/!6231885/",
    "venues": []
   },
   {
@@ -5891,7 +6056,7 @@
    "headline": "Ausstellungen von Tanja Ostojić: Mit vollem Körpereinsatz",
    "is_pick": false,
    "match": "ausstellungen von tanja ostojic 6230926",
-   "origin": "search",
+   "origin": "feed",
    "outlet": "taz",
    "section": "",
    "stars": null,
@@ -21399,66 +21564,6 @@
    "venues": []
   },
   {
-   "date": "2025-12-06",
-   "dek": "mehr...",
-   "entries": [],
-   "headline": ": Jahresrückblick Literatur von: Julia Hubernagel",
-   "is_pick": false,
-   "match": "jahresrueckblick literatur von julia hubernagel 6134080",
-   "origin": "search",
-   "outlet": "taz",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://taz.de/Jahresrueckblick-Literatur-von-Julia-Hubernagel/!6134080/",
-   "venues": []
-  },
-  {
-   "date": "2025-12-06",
-   "dek": "mehr...",
-   "entries": [],
-   "headline": ": Jahresrückblick Literatur von: Andreas Fanizadeh",
-   "is_pick": false,
-   "match": "jahresrueckblick literatur von andreas fanizadeh 6134131",
-   "origin": "search",
-   "outlet": "taz",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://taz.de/Jahresrueckblick-Literatur-von-Andreas-Fanizadeh/!6134131/",
-   "venues": []
-  },
-  {
-   "date": "2025-12-06",
-   "dek": "Ergüsse auf drei Split-Screens: Die Bayreuther Wagner-Festspiele 2026 stehen ganz im Zeichen der Jugend. Mit dem Babo-Rapper Haftbefehl. mehr...",
-   "entries": [],
-   "headline": "Die Wahrheit: Mein Lambo hat ’nen Platten",
-   "is_pick": false,
-   "match": "die wahrheit 6127336",
-   "origin": "search",
-   "outlet": "taz",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://taz.de/Die-Wahrheit/!6127336/",
-   "venues": []
-  },
-  {
-   "date": "2025-12-06",
-   "dek": "Von Liebe in Oslo und Paranoia während Brasiliens Militärdiktatur, über die preisgekrönten Holländerinnen im Dschungel und Judith Butler: Die Kulturredaktion blickt zurück auf die Filme und Bücher des Jahres mehr...",
-   "entries": [],
-   "headline": ": Das war 2025",
-   "is_pick": false,
-   "match": "das war 2025 6133971",
-   "origin": "search",
-   "outlet": "taz",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://taz.de/Das-war-2025/!6133971/",
-   "venues": []
-  },
-  {
    "date": "2026-12-05",
    "dek": "",
    "entries": [],
@@ -23961,7 +24066,22 @@
   },
   {
    "date": "2026-12-06",
-   "dek": "La Gioconda, Anna Netrebko © Bernd Uhlig Es gibt Stimmen, die sind so wunderbar, dass sie sich in das kollektive Gedächtnis eingebrannt haben. Manche gelten als Jahrhundertstimmen. AutorInnen berichten über Sängerinnen und Sänger, die ihnen den Atem verschlagen haben. von Marc Rho",
+   "dek": "CD-Besprechung: Kurz gesagt: Nach der ausgiebigen früheren Beschäftigung mit Beethoven, Brahms und Haydn und entsprechender Einspielungen schließt diese ausnehmend gelungene dritte CD des Schubert-Zyklus an die bereits mehrfach prämierte Erfolgsgeschichte früherer Aufnahmen des „Dreamteams“ Paavo Jä",
+   "entries": [],
+   "headline": "Paavo Järvi, Schubert Symphonies N0. 1 & 3 6. Dezember 2026",
+   "is_pick": false,
+   "match": "paavo jaervi schubert symphonies n0 1 3 klassik begeistert de 6 dezember 2026",
+   "origin": "search",
+   "outlet": "klassik-begeistert",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://klassik-begeistert.de/paavo-jaervi-schubert-symphonies-n0-1-3-klassik-begeistert-de-6-dezember-2026/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Es gibt Stimmen, die sind so wunderbar, dass sie sich in das kollektive Gedächtnis eingebrannt haben. Manche gelten als Jahrhundertstimmen. AutorInnen berichten über Sängerinnen und Sänger, die ihnen den Atem verschlagen haben. von Marc Rohde Schon bei meinen ersten Opernbegegnung",
    "entries": [],
    "headline": "Große Stimmen 3: Anna Netrebko 6. November 2026",
    "is_pick": false,
@@ -23975,13 +24095,30 @@
    "venues": []
   },
   {
+   "date": "2026-12-06",
+   "dek": "Letters from Lincoln: Konradin Seitzer (Solo-Violine), Silvia Azzoni, Alexandre Riabko, Edvin Revazov (Choreographie und Lichtkonzept), Thomas Hampson (Gesang), Anna Laudere, Florian Pohl, Verena Hemmerlein (Bühnenbild und Kostüme) (Foto: RW) PREMIERE +++ Neue Welten +++ Hamburg Ballett, 5. Dezember",
+   "entries": [],
+   "headline": "Ballettabend Neue Welten, Edvin Revazov und Justin Peck Hamburgische Staatsoper, 5. Dezember 2026, PREMIERE",
+   "is_pick": false,
+   "match": "ballettabend neue welten edvin revazov und justin peck hamburgische staatsoper 5 dezember 2026 premiere",
+   "origin": "search",
+   "outlet": "klassik-begeistert",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://klassik-begeistert.de/ballettabend-neue-welten-edvin-revazov-und-justin-peck-hamburgische-staatsoper-5-dezember-2026-premiere/",
+   "venues": [
+    "Staatsoper Unter den Linden"
+   ]
+  },
+  {
    "date": "2026-12-05",
    "dek": "Constellation Chor © Carlos Suare John Eliot Gardiner lobend zu erwähnen, hieße „Eulen nach Athen tragen“. An diesem ersten Abend hörte man eine Weihnachtsgeschichte; eine persönliche Reminiszenz an seine Jugend. Und dieser Abend war ein musikalisches Feuerwerk, das man so nur selten erlebt. Da konn",
    "entries": [],
    "headline": "Weihnachtskonzerte, Sir John Eliot Gardiner / Daniel Harding Wiener Konzerthaus, 3./4. Dezember 2026",
    "is_pick": false,
    "match": "weihnachtskonzerte sir john eliot gardiner daniel harding wiener konzerthaus 3 4 dezember 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -23996,7 +24133,7 @@
    "headline": "Quatuor Ébène, Beethoven, Streichquartette Wiener Konzerthaus, Mozart-Saal, 3. Dezember 2026",
    "is_pick": false,
    "match": "quatuor ebene beethoven streichquartette wiener konzerthaus mozart saal 3 dezember 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24011,7 +24148,7 @@
    "headline": "Netrebko, Köpeczi, Misi Boros, Liszt und Bartók Wiener Konzerthaus, 2. Dezember 2026",
    "is_pick": false,
    "match": "netrebko koepeczi misi boros liszt und bartok wiener konzerthaus 2 dezember 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24101,7 +24238,7 @@
    "headline": "Verdis „Rigoletto“ in der Inszenierung von Inken Rahardt Opernloft im Alten Fährterminal Altona, Hamburg, 28. November 2026",
    "is_pick": false,
    "match": "verdis rigoletto in der inszenierung von inken rahardt opernloft im alten faehrterminal altona hamburg 28 november 2026",
-   "origin": "search",
+   "origin": "feed",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24193,7 +24330,7 @@
    "headline": "Mozart, Don Giovanni, Wiener KammerOrchester, Alma Deutscher Wiener Konzerthaus, Mozartsaal, 28. November 2026",
    "is_pick": false,
    "match": "wiener kammerorchester alma deutscher don giovanni wiener konzerthaus mozartsaal 28 november 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24362,7 +24499,7 @@
    "headline": "Marek Janowski, Wagner und Brucker Kölner Philharmonie, 27. November 2026",
    "is_pick": false,
    "match": "marek janowski wagner und brucker koelner philharmonie 27 november 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24441,7 +24578,7 @@
    "headline": "im Gespräch mit Szymon Nehring, Pianist 26. November 2026",
    "is_pick": false,
    "match": "klassik begeistert im gespraech mit szymon nehring pianist klassik begeistert de 26 november 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24486,7 +24623,7 @@
    "headline": "Cuarteto Quiroga, Arriaga, Zhao, Beethoven Kölner Philharmonie, 25. November 2026",
    "is_pick": false,
    "match": "cuarteto quiroga arriga koelner philharmonie 25 november 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -24576,7 +24713,7 @@
    "headline": "Große Stimmen 1: Gundula Janowitz (*2. August 1937), lyrischer Sopran 22. November 2026",
    "is_pick": false,
    "match": "grosse stimmen 1 gundula janowitz 2 august 1937 lyrischer sopran klassik begeistert de 22 november 2026",
-   "origin": "feed",
+   "origin": "search",
    "outlet": "klassik-begeistert",
    "section": "",
    "stars": null,
@@ -29961,6 +30098,111 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "Legislative gehört ins Parlament und nicht auf die Straße. Wenn sich Abgeordnete als Hools gegen die Demokratie verdingen, brauchen wir eine weitere Gewaltenteilung.",
+   "entries": [],
+   "headline": "Mit der neuen Demonstrative gegen die Magdeburger Lustreisen",
+   "is_pick": false,
+   "match": "kultur stuetzen der gesellschaft plus6b158052054a9871c77f4699 parlamentarischer arbeitszeitbetrug mit der neuen demonstrative gegen die magdeburger lustreisen html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b158052054a9871c77f4699/parlamentarischer-arbeitszeitbetrug-mit-der-neuen-demonstrative-gegen-die-magdeburger-lustreisen.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Sie nennen sich „marxistischer Huthi“ oder bauen Auschwitz nach. Constantin Winkler erforscht Radikalismus in der Gaming-Szene – und findet ihn zuhauf. Auch in Spielen für Grundschüler werden islamistische Inhalte verbreitet.",
+   "entries": [],
+   "headline": "Da sagt das Kind: „Ich muss noch Israel vernichten, danach mache ich Hausaufgaben“",
+   "is_pick": false,
+   "match": "kultur plus6b0ec438dc1375407706aab6 gaming da sagt das kind ich muss noch israel vernichten danach mache ich hausaufgaben html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/plus6b0ec438dc1375407706aab6/gaming-da-sagt-das-kind-ich-muss-noch-israel-vernichten-danach-mache-ich-hausaufgaben.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Beton, Kahlschlagsanierung und die autogerechte Stadt sollten Fortschritt bringen. Zurück blieben zerstörte Quartiere. Eine Generation von Architekten zog daraus radikale Konsequenzen. Doch ihre wichtigste Erkenntnis geht gerade verloren.",
+   "entries": [],
+   "headline": "Stadtkultur auf dem Weg in den Kollaps",
+   "is_pick": false,
+   "match": "kultur plus6b043323172877701c06fe89 architektur und bauwende stadtkultur auf dem weg in den kollaps html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/plus6b043323172877701c06fe89/architektur-und-bauwende-stadtkultur-auf-dem-weg-in-den-kollaps.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der Feldherr Wallenstein ist eine Denkaufgabe für die größten deutschen Historiker. Nach Schiller, Ranke, Golo Mann und Diwald gibt es jetzt eine neue Entschlüsselung. Warum Bernd Roeck noch mehr weiß als seine Vorgänger.",
+   "entries": [],
+   "headline": "Im 19. Jahrhundert zankten Historiker darüber, ob Wallenstein Deutscher oder Tscheche war",
+   "is_pick": false,
+   "match": "kultur literarischewelt plus6b102615afcf6e398431ceb9 albrecht von wallenstein im 19 jahrhundert zankten historiker darueber ob wallenstein deutscher oder tscheche war html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/literarischewelt/plus6b102615afcf6e398431ceb9/albrecht-von-wallenstein-im-19-jahrhundert-zankten-historiker-darueber-ob-wallenstein-deutscher-oder-tscheche-war.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Schauspielerin Sandra Hüller gehört bei den Golden Globes zu den prägenden Namen. Sie ist für „Rose“ und „Vaterland“ nominiert. Auch Hans Zimmer hat Chancen auf einen Preis.",
+   "entries": [],
+   "headline": "Sandra Hüller zweifach für Golden Globes nominiert – „Odyssee“ erhält neun Nominierungen",
+   "is_pick": false,
+   "match": "kultur article6b16bb595f60270cb3821aab preisverleihung sandra hueller zweifach fuer golden globes nominiert odyssee erhaelt neun nominierungen html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b16bb595f60270cb3821aab/preisverleihung-sandra-hueller-zweifach-fuer-golden-globes-nominiert-odyssee-erhaelt-neun-nominierungen.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der internationale Kunstbetrieb entdeckt Afrika, doch das Etikett „afrikanisch“ schafft neue Grenzen. Die Biennale von Dakar im Senegal feiert Künstler, die sie überwinden. Was der Ausstellung fehlt, sind Kritiker.",
+   "entries": [],
+   "headline": "„Wo der Staat zerstört, baut die Kunst auf“",
+   "is_pick": false,
+   "match": "kultur article6b167b525dd56e60f2c90b42 biennale von dakar wo der staat zerstoert baut die kunst auf html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b167b525dd56e60f2c90b42/biennale-von-dakar-wo-der-staat-zerstoert-baut-die-kunst-auf.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Wie schreibt man die Biografie seines Vaters, ohne daraus eine Familienaufstellung zu machen? Clemens Luhmann hat ein Buch über den berühmten Systemtheoretiker Niklas Luhmann veröffentlicht. Ein Treffen in Oerlinghausen, wo die Luhmanns lange lebten.",
+   "entries": [],
+   "headline": "„Wer sich gut verborgen hat, hat gut gelebt“",
+   "is_pick": false,
+   "match": "kultur article6b0843e209772de37184ff51 niklas luhmann biografie jetzt mach erst deine hausaufgaben clemens html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b0843e209772de37184ff51/niklas-luhmann-biografie-jetzt-mach-erst-deine-hausaufgaben-clemens.html",
+   "venues": []
+  },
+  {
    "date": "2026-12-06",
    "dek": "Die Kaulitz-Brüder feierten ihre Premiere als Gastgeber von „Wetten, dass..?“. „Die Herausforderung war, die Gäste strahlen zu lassen. Das ist den beiden wahnsinnig gut gelungen“, sagt WELT-Redakteur Dennis Sand.",
    "entries": [],
@@ -29988,6 +30230,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.welt.de/kultur/video6b151f5774f0c32b518192ee/wetten-dass-neuauflage-ich-bin-dafuer-den-kaulitz-bruedern-eine-faire-chance-zu-geben.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt trifft Maler Neo Rauch auf Sachsens Regierungschef Michael Kretschmer. Rauch erklärt die konservative Mitte für verschwunden, attackiert die „Brandmauer“ und den linken Kulturbetrieb.",
+   "entries": [],
+   "headline": "„Ich gehöre zu den heimatlos gewordenen Konservativen“",
+   "is_pick": false,
+   "match": "kultur plus6b147a6538d09186b4b7e9b0 maler neo rauch ich gehoere zu den heimatlos gewordenen konservativen html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/plus6b147a6538d09186b4b7e9b0/maler-neo-rauch-ich-gehoere-zu-den-heimatlos-gewordenen-konservativen.html",
    "venues": []
   },
   {
@@ -30026,6 +30283,21 @@
    "entries": [],
    "headline": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
    "is_pick": false,
+   "match": "kultur literarischewelt plus6b1003fcd732f4e951de62a7 tony tulathimutte ich bin mittlerweile beim neunten therapeuten mein letzter hat mich geghostet html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-ich-bin-mittlerweile-beim-neunten-therapeuten-mein-letzter-hat-mich-geghostet.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Erst türmt eine Frau aus seiner Lesung, dann fehlt ihm seine Playstation und dann kommen wir endlich zu seiner Depression. Wir haben Tony Tulathimutte getroffen, der der Millennial-Generation aus der wunden Seele spricht.",
+   "entries": [],
+   "headline": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
+   "is_pick": false,
    "match": "kultur literarischewelt plus6b1003fcd732f4e951de62a7 tony tulathimutte ich bin mittlerweile beim neunten therapeuten mein letzter hat mich einfach geghostet html",
    "origin": "feed",
    "outlet": "Welt",
@@ -30033,6 +30305,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-ich-bin-mittlerweile-beim-neunten-therapeuten-mein-letzter-hat-mich-einfach-geghostet.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Drake feiert in Fortnite seine erste Show seit drei Jahren. Vor Gericht streitet sein Team weiter mit Universal Music über Kendrick Lamars Lied „Not Like Us“.",
+   "entries": [],
+   "headline": "Drake tritt in „Fortnite“ vor 19 Millionen Fans auf – und geht gegen Universal Music in Berufung",
+   "is_pick": false,
+   "match": "kultur article6b15c8579c0057569438e759 virtuelle buehne drake tritt in fortnite vor 19 millionen fans auf und geht gegen universal music in berufung html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b15c8579c0057569438e759/virtuelle-buehne-drake-tritt-in-fortnite-vor-19-millionen-fans-auf-und-geht-gegen-universal-music-in-berufung.html",
    "venues": []
   },
   {
@@ -30056,6 +30343,21 @@
    "entries": [],
    "headline": "Wir sind hier nicht bei Caren Miosga",
    "is_pick": false,
+   "match": "kultur article6b0e880e741a4ef947854d8a tatort aus stuttgart ein leiser fall ueber einsamkeit schuld und scham html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b0e880e741a4ef947854d8a/tatort-aus-stuttgart-ein-leiser-fall-ueber-einsamkeit-schuld-und-scham.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Es muss ja nicht immer die große gesellschaftsanalytische Keule sein, die im Sonntagabendkrimi geschwungen wird. „Lucys Geburtstag“ ist das Gegenprogramm zum Thesen- und Themenkrimi.",
+   "entries": [],
+   "headline": "Wir sind hier nicht bei Caren Miosga",
+   "is_pick": false,
    "match": "kultur article6b0e880e741a4ef947854d8a so wird der stuttgarter tatort wir sind hier nicht bei caren miosga html",
    "origin": "feed",
    "outlet": "Welt",
@@ -30063,6 +30365,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.welt.de/kultur/article6b0e880e741a4ef947854d8a/so-wird-der-stuttgarter-tatort-wir-sind-hier-nicht-bei-caren-miosga.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Otto Muehl wollte die Grenze zwischen Kunst und Leben einreißen und errichtete ein System sexuellen Missbrauchs. Ein Wiener Museum versuchte trotzdem, Werk und Autor zu trennen. Nach Protesten schließt es. Eine viel größere Frage bleibt offen.",
+   "entries": [],
+   "headline": "Wenn dem Künstler alles zum Material wird – auch andere Menschen",
+   "is_pick": false,
+   "match": "kultur article6b0957a946039c5f0be5c20b otto muehl und der missbrauch wenn dem kuenstler alles zum material wird auch andere menschen html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b0957a946039c5f0be5c20b/otto-muehl-und-der-missbrauch-wenn-dem-kuenstler-alles-zum-material-wird-auch-andere-menschen.html",
    "venues": []
   },
   {
@@ -30093,6 +30410,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b12d836ddca4313c12536bc/in-der-dunkelflaute-mit-schweroel-das-gruene-wirtschaftswunder-befeuern.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-05",
+   "dek": "Ein Weihnachtsfilm, ein Grammy, eine Oscar-Nominierung, ein Vergewaltigungsprozess: Viele, die MeToo zu Fall gebracht hat, dürfen wieder arbeiten – aber fast immer eine Etage tiefer.",
+   "entries": [],
+   "headline": "Warum Johnny Depp zurück darf, Kevin Spacey nicht – und Gérard Depardieu den Sünder spielt",
+   "is_pick": false,
+   "match": "kultur plus6b116351da8687562b84fb50 johnny depp warum ihm hollywood verzeiht und kevin spacey trotz freispruch aussen vor bleibt html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/plus6b116351da8687562b84fb50/johnny-depp-warum-ihm-hollywood-verzeiht-und-kevin-spacey-trotz-freispruch-aussen-vor-bleibt.html",
    "venues": []
   },
   {
@@ -30213,6 +30545,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.welt.de/kultur/article6b128a20ddca4313c1252c4d/down-and-out-in-paris-die-neuen-tageloehner.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-05",
+   "dek": "Lorenzo der Prächtige organisierte seine Macht mit Krediten, Beziehungen und Ästhetik. In Florenz wird das raffinierte Herrschaftssystem des vermeintlich „angenehmen Tyrannen“ nun rekonstruiert.",
+   "entries": [],
+   "headline": "Lorenzo war nur ein Bürger. Und beherrschte trotzdem die ganze Republik",
+   "is_pick": false,
+   "match": "kultur article6b119b69da8687562b85037f medici in florenz lorenzo war nur ein einfacher buerger und beherrschte trotzdem ganz florenz html",
+   "origin": "feed",
+   "outlet": "Welt",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.welt.de/kultur/article6b119b69da8687562b85037f/medici-in-florenz-lorenzo-war-nur-ein-einfacher-buerger-und-beherrschte-trotzdem-ganz-florenz.html",
    "venues": []
   },
   {
@@ -37395,6 +37742,96 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Zum tod der niederlandischen schriftstellerin margriet de moor die liebes und schicksalsforscherin",
+   "is_pick": false,
+   "match": "kultur zum tod der niederlandischen schriftstellerin margriet de moor die liebes und schicksalsforscherin 16376858 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/zum-tod-der-niederlandischen-schriftstellerin-margriet-de-moor-die-liebes-und-schicksalsforscherin-16376858.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Neue biografie uber die gebruder grimm berlin ist die schonste stadt die ich gesehen",
+   "is_pick": false,
+   "match": "kultur neue biografie uber die gebruder grimm berlin ist die schonste stadt die ich gesehen 16317272 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/neue-biografie-uber-die-gebruder-grimm-berlin-ist-die-schonste-stadt-die-ich-gesehen-16317272.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Gutes tun mit papier 200 kunstler und kunstlerinnen beteiligen sich an einer charity auktion",
+   "is_pick": false,
+   "match": "kultur gutes tun mit papier 200 kunstler und kunstlerinnen beteiligen sich an einer charity auktion 16368605 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/gutes-tun-mit-papier-200-kunstler-und-kunstlerinnen-beteiligen-sich-an-einer-charity-auktion-16368605.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Die odyssee geht als favorit ins rennen  huller zweifach im rennen",
+   "is_pick": false,
+   "match": "kultur dpa die odyssee geht als favorit ins rennen huller zweifach im rennen 16378277 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/dpa-die-odyssee-geht-als-favorit-ins-rennen--huller-zweifach-im-rennen-16378277.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Tagesspiegel leserumfrage welches waren die besten comics 2026",
+   "is_pick": false,
+   "match": "kultur comics tagesspiegel leserumfrage welches waren die besten comics 2026 16367442 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/comics/tagesspiegel-leserumfrage-welches-waren-die-besten-comics-2026-16367442.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Sprache stampf grubel wie der erikativ die sprache pragte",
+   "is_pick": false,
+   "match": "kultur comics sprache stampf grubel wie der erikativ die sprache pragte 16372228 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/comics/sprache-stampf-grubel-wie-der-erikativ-die-sprache-pragte-16372228.html",
+   "venues": []
+  },
+  {
    "date": "2026-12-06",
    "dek": "",
    "entries": [],
@@ -37452,6 +37889,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.tagesspiegel.de/kultur/karikaturist-klaus-stuttmann-zieht-jahresbilanz-donald-trump-ubertrifft-jede-satire-16333890.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "",
+   "entries": [],
+   "headline": "Helene fischer und ihr neues album wir die echten hauptgewinne sind die kleinen dinge",
+   "is_pick": false,
+   "match": "kultur helene fischer und ihr neues album wir die echten hauptgewinne sind die kleinen dinge 16370273 html",
+   "origin": "sitemap",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/kultur/helene-fischer-und-ihr-neues-album-wir-die-echten-hauptgewinne-sind-die-kleinen-dinge-16370273.html",
    "venues": []
   },
   {
@@ -37536,7 +37988,7 @@
    "date": "2026-12-05",
    "dek": "„Wetten, dass..?“ ist wieder da: Das Moderatorenpaar Bill und Tom Kaulitz führte durch die neue Ausgabe des ZDF‑Klassikers. Das Protokoll zum Nachlesen.",
    "entries": [],
-   "headline": "ZDF bringt „Wetten, dass...?“ zurück: Ein zuckender Po, ein magischer Moment und ein glücklicher Baggerfahrer",
+   "headline": "ZDF bringt „Wetten, dass..?“ zurück: Ein zuckender Po, ein magischer Moment und ein glücklicher Baggerfahrer",
    "is_pick": false,
    "match": "wetten dass im liveticker heidi klum wunscht ehemann tom gluck 16373301 html",
    "origin": "feed",
@@ -37638,21 +38090,6 @@
    "venues": [
     "Berliner Ensemble"
    ]
-  },
-  {
-   "date": "2026-12-05",
-   "dek": "",
-   "entries": [],
-   "headline": "Helene fischer und ihr neues album wir die echten hauptgewinne sind die kleinen dinge",
-   "is_pick": false,
-   "match": "kultur helene fischer und ihr neues album wir die echten hauptgewinne sind die kleinen dinge 16370273 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/helene-fischer-und-ihr-neues-album-wir-die-echten-hauptgewinne-sind-die-kleinen-dinge-16370273.html",
-   "venues": []
   },
   {
    "date": "2026-12-05",
@@ -37984,21 +38421,6 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.tagesspiegel.de/kultur/der-26-jahrige-pultstar-tarmo-peltokoski-in-der-philharmonie-tierischer-spass-und-ein-enttauschender-wagner-16369226.html",
-   "venues": []
-  },
-  {
-   "date": "2026-12-04",
-   "dek": "",
-   "entries": [],
-   "headline": "Tagesspiegel leserumfrage welches waren die besten comics 2026",
-   "is_pick": false,
-   "match": "kultur comics tagesspiegel leserumfrage welches waren die besten comics 2026 16367442 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/comics/tagesspiegel-leserumfrage-welches-waren-die-besten-comics-2026-16367442.html",
    "venues": []
   },
   {
@@ -45259,6 +45681,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.tagesspiegel.de/kultur/das-exilmuseum-tragt-einen-mollton-in-die-stadt-die-tragodien-hinter-den-prachtfassaden-16107779.html",
+   "venues": []
+  },
+  {
+   "date": "2026-09-29",
+   "dek": "Politische Essays zum Rechtsruck, kindgerecht vermittelte NS-Geschichte, Neues von einem Buchpreisträger und der fünfte Auftritt eines Kängurus – Literaturempfehlungen aus der Region.",
+   "entries": [],
+   "headline": "Von Paula Fürstenberg bis Marc-Uwe Kling: Potsdamer Buchempfehlungen zum Jahresende",
+   "is_pick": false,
+   "match": "potsdam potsdam kultur zum start der frankfurter buchmesse was potsdams bucherherbst zu bieten hat 16084891 html",
+   "origin": "feed",
+   "outlet": "Tagesspiegel",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.tagesspiegel.de/potsdam/potsdam-kultur/zum-start-der-frankfurter-buchmesse-was-potsdams-bucherherbst-zu-bieten-hat-16084891.html",
    "venues": []
   },
   {
@@ -56269,125 +56706,93 @@
    "venues": []
   },
   {
-   "date": "2026-06-06",
-   "dek": "",
+   "date": "2026-12-07",
+   "dek": "Walter Grasskamp fragt sich in seinem famosen neuen Buch, ob die Avantgarden oder die Akademien wichtiger für die Kunst waren – und erledigt nebenbei eine liebgewonnene Legende.",
    "entries": [],
-   "headline": "Proustbetrieb die baume stehen in unerhort luxurioser blute",
+   "headline": "Sachbuch: Wo ich bin, ist vorn",
    "is_pick": false,
-   "match": "kultur proustbetrieb die baume stehen in unerhort luxurioser blute 15684240 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
+   "match": "kultur walter grasskamp akademie und avantgarde rezension li 3582612",
+   "origin": "feed",
+   "outlet": "SZ",
    "section": "",
    "stars": null,
    "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/proustbetrieb-die-baume-stehen-in-unerhort-luxurioser-blute-15684240.html",
+   "url": "https://www.sueddeutsche.de/kultur/walter-grasskamp-akademie-und-avantgarde-rezension-li.3582612",
    "venues": []
   },
   {
-   "date": "2026-06-06",
-   "dek": "",
+   "date": "2026-12-07",
+   "dek": "An mehr als 70 Schauspiel- und Opernhäusern legten Beschäftigte am Wochenende die Arbeit nieder. Sie protestieren in laufenden Tarifverhandlungen für besseren Kündigungsschutz.",
    "entries": [],
-   "headline": "Ns raubgut brunnen aus kolbe museum gehort nun zu us privatsammlung",
+   "headline": "Theater: Streiks an deutschen Theatern",
    "is_pick": false,
-   "match": "kultur ns raubgut brunnen aus kolbe museum gehort nun zu us privatsammlung 15685945 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
+   "match": "kultur streik theater tarifvertraege verhandlungen li 3592366",
+   "origin": "feed",
+   "outlet": "SZ",
    "section": "",
    "stars": null,
    "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/ns-raubgut-brunnen-aus-kolbe-museum-gehort-nun-zu-us-privatsammlung-15685945.html",
+   "url": "https://www.sueddeutsche.de/kultur/streik-theater-tarifvertraege-verhandlungen-li.3592366",
    "venues": []
   },
   {
-   "date": "2026-06-06",
-   "dek": "",
+   "date": "2026-12-07",
+   "dek": "Hört auf, ihn zu bemuttern und zu bevormunden: Wer die AfD wählt, darf nicht wie ein ungezogenes Kind behandelt werden. Nicht kopfstreichelnde Fürsorge ist angemessen. Sondern harter Streit unter Erwachsenen.",
    "entries": [],
-   "headline": "Input satt die lange nacht der wissenschaften und mehr berliner kultur tipps die das hirn futtern",
+   "headline": "Debatte: Westler, lasst den Osten in Ruhe!",
    "is_pick": false,
-   "match": "kultur input satt die lange nacht der wissenschaften und mehr berliner kultur tipps die das hirn futtern 15673102 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
+   "match": "kultur sachsen anhalt ulrich siegmund wahlverhalten bevormundung auswanderung li 3589950",
+   "origin": "feed",
+   "outlet": "SZ",
    "section": "",
    "stars": null,
    "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/input-satt-die-lange-nacht-der-wissenschaften-und-mehr-berliner-kultur-tipps-die-das-hirn-futtern-15673102.html",
+   "url": "https://www.sueddeutsche.de/kultur/sachsen-anhalt-ulrich-siegmund-wahlverhalten-bevormundung-auswanderung-li.3589950",
    "venues": []
   },
   {
-   "date": "2026-06-06",
-   "dek": "",
+   "date": "2026-12-07",
+   "dek": "Marina Abramović und Ulay waren ein Liebespaar – und Kunstextremisten, die an körperliche, seelische und rechtliche Grenzen gingen. Eine Ausstellung in Berlin zeigt ihr gemeinsames Werk.",
    "entries": [],
-   "headline": "Fernsehtipps zum wochenende das dynamische duo mescal und pascal im clinch tom hanks allein unter piraten",
+   "headline": "Kunst: Aufs Herz gezielt",
    "is_pick": false,
-   "match": "kultur fernsehtipps zum wochenende das dynamische duo mescal und pascal im clinch tom hanks allein unter piraten 15673587 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
+   "match": "kultur marina abramovic ulay ausstellung berlin li 3586864",
+   "origin": "feed",
+   "outlet": "SZ",
    "section": "",
    "stars": null,
    "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/fernsehtipps-zum-wochenende-das-dynamische-duo-mescal-und-pascal-im-clinch-tom-hanks-allein-unter-piraten-15673587.html",
+   "url": "https://www.sueddeutsche.de/kultur/marina-abramovic-ulay-ausstellung-berlin-li.3586864",
    "venues": []
   },
   {
-   "date": "2026-06-06",
-   "dek": "",
+   "date": "2026-12-07",
+   "dek": "Die Golden Globes machen den Auftakt bei der „Award Season“ – und die deutsche Schauspielerin kann sich berechtigte Hoffnungen machen. Größter Favorit aber: Christopher Nolans „The Odyssee“ mit gleich neun Nominierungen.",
    "entries": [],
-   "headline": "Deutsches theater schauspieler reisten fur stuck uber messerstecherei in die antarktis",
+   "headline": "Film: Zweifach nominiert: Sandra Hüller",
    "is_pick": false,
-   "match": "kultur deutsches theater schauspieler reisten fur stuck uber messerstecherei in die antarktis 15686910 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
+   "match": "kultur golden globes sandra hueller the odyssee li 3592462",
+   "origin": "feed",
+   "outlet": "SZ",
    "section": "",
    "stars": null,
    "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/deutsches-theater-schauspieler-reisten-fur-stuck-uber-messerstecherei-in-die-antarktis-15686910.html",
-   "venues": [
-    "Deutsches Theater"
-   ]
-  },
-  {
-   "date": "2026-06-06",
-   "dek": "",
-   "entries": [],
-   "headline": "Das ende von euphoria irgendwo zwischen manosphere und christlicher propaganda",
-   "is_pick": false,
-   "match": "kultur das ende von euphoria irgendwo zwischen manosphere und christlicher propaganda 15671854 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/das-ende-von-euphoria-irgendwo-zwischen-manosphere-und-christlicher-propaganda-15671854.html",
+   "url": "https://www.sueddeutsche.de/kultur/golden-globes-sandra-hueller-the-odyssee-li.3592462",
    "venues": []
   },
   {
-   "date": "2026-06-06",
-   "dek": "",
+   "date": "2026-12-07",
+   "dek": "Anna Schapiro hat für ihr Debüt berührend chaotische Geschichten sowjetisch-jüdischer Migranten gesammelt. Es ist ein Zeitzeugendokument und der Versuch der Autorin, sich selbst zu verorten.",
    "entries": [],
-   "headline": "Berlins toxische denkmaler in der zitadelle kunstler verbuddeln hitler buste unter giftpflanze",
+   "headline": "Literatur: Fühlen Sie sich bloß nicht wie zu Hause",
    "is_pick": false,
-   "match": "kultur berlins toxische denkmaler in der zitadelle kunstler verbuddeln hitler buste unter giftpflanze 15679751 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
+   "match": "kultur anna schapiro fuehlen sie sich wie zu hause roman rezension li 3548542",
+   "origin": "feed",
+   "outlet": "SZ",
    "section": "",
    "stars": null,
    "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/berlins-toxische-denkmaler-in-der-zitadelle-kunstler-verbuddeln-hitler-buste-unter-giftpflanze-15679751.html",
-   "venues": []
-  },
-  {
-   "date": "2026-06-06",
-   "dek": "",
-   "entries": [],
-   "headline": "400000 holzklotze und keine regeln wie bringt man kinder dazu freiwillig ins museum zu gehen",
-   "is_pick": false,
-   "match": "kultur 400000 holzklotze und keine regeln wie bringt man kinder dazu freiwillig ins museum zu gehen 15663269 html",
-   "origin": "sitemap",
-   "outlet": "Tagesspiegel",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.tagesspiegel.de/kultur/400000-holzklotze-und-keine-regeln-wie-bringt-man-kinder-dazu-freiwillig-ins-museum-zu-gehen-15663269.html",
+   "url": "https://www.sueddeutsche.de/kultur/anna-schapiro-fuehlen-sie-sich-wie-zu-hause-roman-rezension-li.3548542",
    "venues": []
   },
   {
@@ -56452,7 +56857,7 @@
   },
   {
    "date": "2026-12-04",
-   "dek": "Bücher erscheinen fehlerhaft, Autoren werden geghostet: Die Beschwerden über den Berliner Trabanten Verlag häufen sich. Und sie werfen die Frage auf: Wer arbeitet in dieser Firma wirklich?",
+   "dek": "Bücher erscheinen fehlerhaft, Autoren werden geghostet: Die Beschwerden über den Berliner Trabanten-Verlag häufen sich. Und sie werfen die Frage auf: Wer arbeitet in dieser Firma wirklich?",
    "entries": [],
    "headline": "Literatur: Ist Isabelle Fontanella Pornostar oder Lektorin?",
    "is_pick": false,
@@ -59665,6 +60070,98 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.sueddeutsche.de/kultur/annika-lau-adhs-ihr-kind-ist-anders-kritik-instagram-li.3573466",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Wann ist es Zeit, die Kunst hinter sich zu lassen? Alia Lübben Mon, 12/07/2026 - 07:09",
+   "entries": [],
+   "headline": "Wann ist es Zeit, die Kunst hinter sich zu lassen?",
+   "is_pick": false,
+   "match": "wann ist es zeit die kunst hinter sich zu lassen",
+   "origin": "feed",
+   "outlet": "Monopol",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.monopol-magazin.de/wann-ist-es-zeit-die-kunst-hinter-sich-zu-lassen",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Türchen auf, Film ab: 7. Dezember Daniel Völzke Mon, 12/07/2026 - 06:53",
+   "entries": [],
+   "headline": "Türchen auf, Film ab: 7. Dezember",
+   "is_pick": false,
+   "match": "tuerchen auf film ab 7 dezember",
+   "origin": "feed",
+   "outlet": "Monopol",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.monopol-magazin.de/tuerchen-auf-film-ab-7-dezember",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Wo die Kunst Pirouetten dreht Saskia Trebing Mon, 12/07/2026 - 11:45",
+   "entries": [],
+   "headline": "Wo die Kunst Pirouetten dreht",
+   "is_pick": false,
+   "match": "tanz kunsthalle mannheim",
+   "origin": "feed",
+   "outlet": "Monopol",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.monopol-magazin.de/tanz-kunsthalle-mannheim",
+   "venues": [
+    "Kunsthalle"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "\"Jetzt geht es an die Substanz\" Daniel Völzke Mon, 12/07/2026 - 07:39",
+   "entries": [],
+   "headline": "\"Jetzt geht es an die Substanz\"",
+   "is_pick": false,
+   "match": "medienschau 07122026",
+   "origin": "feed",
+   "outlet": "Monopol",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.monopol-magazin.de/medienschau-07122026",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Kurator und Historiker Hannes Heer ist tot Daniel Völzke Mon, 12/07/2026 - 09:01",
+   "entries": [],
+   "headline": "Kurator und Historiker Hannes Heer ist tot",
+   "is_pick": false,
+   "match": "kurator und historiker hannes heer ist tot",
+   "origin": "feed",
+   "outlet": "Monopol",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.monopol-magazin.de/kurator-und-historiker-hannes-heer-ist-tot",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Kulturkampf und Kaviar Saskia Trebing Mon, 12/07/2026 - 16:30",
+   "entries": [],
+   "headline": "Kulturkampf und Kaviar",
+   "is_pick": false,
+   "match": "drei tage auf der art basel miami beach art daddy",
+   "origin": "feed",
+   "outlet": "Monopol",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.monopol-magazin.de/drei-tage-auf-der-art-basel-miami-beach-art-daddy",
    "venues": []
   },
   {
@@ -91775,6 +92272,231 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "Am Sonntagaben hat die Jüdische Studierendenunion (JSUD) ihr zehnjähriges Bestehen mit einem Festakt begangen. Dabei wurde in Berlin auch erstmals der von der Studierendenunion gestiftete Helle-Hirsch-Preis an die Band »Antilopen Gang« verliehen. Es sei »nicht selbstverständlich, sich zu positionier",
+   "entries": [],
+   "headline": "Ein sicherer Ort für alle",
+   "is_pick": false,
+   "match": "unsere woche ein sicherer ort fuer alle",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/unsere-woche/ein-sicherer-ort-fuer-alle/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Viele der heute unter 30-jährigen Deutschen lehnen das außenpolitische Diktum der Bundesregierung ab, wonach Israels Sicherheit Teil der deutschen Staatsräson ist. Das ergab eine Umfrage des Westdeutschen Rundfunks, die vom Meinungsforschungsinstitut Infratest Dimap durchgeführt wurde. 53 Prozent de",
+   "entries": [],
+   "headline": "Mehrheit hält Israels Sicherheit nicht für Teil der deutschen Staatsräson",
+   "is_pick": false,
+   "match": "politik mehrheit haelt israels sicherheit nicht fuer teil der deutschen staatsraeson",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/politik/mehrheit-haelt-israels-sicherheit-nicht-fuer-teil-der-deutschen-staatsraeson/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die mögliche Ablösung der Regierung Benjamin Netanjahus durch eine von Gadi Eisenkot geführte Koalition sorgt in der jüdischen Gemeinschaft Nordamerikas für gemischte Reaktionen. Während der Dachverband der jüdischen Gemeinden in den USA den möglichen Regierungswechsel als Beleg für die Stärke der i",
+   "entries": [],
+   "headline": "Jüdische Organisationen uneins über Eisenkots Regierungspläne",
+   "is_pick": false,
+   "match": "politik juedische organisationen uneins ueber eisenkots regierungsplaene",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/politik/juedische-organisationen-uneins-ueber-eisenkots-regierungsplaene/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Herr Schreiber, Ihr neues Buch trägt den Titel »Die Kraft des Islam«. Das kann als konstruktiv und positiv, aber auch als gefährlich verstanden werden. Wie ist es gemeint?Kraft ist etwas, was gewaltig ist und wirkt. Und dass der Islam als Religion, als gesellschaftliches Phänomen, demografische Kraf",
+   "entries": [],
+   "headline": "»Der Westen verleugnet sich«",
+   "is_pick": false,
+   "match": "politik der westen verleugnet sich",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/politik/der-westen-verleugnet-sich/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Christian Pfeil weiß nicht, wann er geboren wurde. »Es war wohl irgendwann im Januar 1944«, in einem Lager in Lublin. »Es ist ein Wunder, dass ich damals überlebt habe«, sagt er. Pfeil ist deutscher Sinto und einer der letzten Holocaust-Überlebenden, die noch von ihren Erfahrungen berichten können. ",
+   "entries": [],
+   "headline": "Christian Pfeil: »Der Mord an Sinti und Roma darf nie vergessen werden«",
+   "is_pick": false,
+   "match": "politik christian pfeil der mord an sinti und roma darf nie vergessen werden",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/politik/christian-pfeil-der-mord-an-sinti-und-roma-darf-nie-vergessen-werden/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Israel braucht eine Einheitsregierung. Vier Jahre der Krisen, der Proteste, der Kriege, der Korruption, der Isolation und extremen Polarisierung. Vier Jahre im Dauerausnahmezustand. Die Zeit war lang und düster. Denn statt sich auf das zu besinnen, was es ist – eine unglaublich innovative, mutige un",
+   "entries": [],
+   "headline": "Eine echte Einheitsregierung",
+   "is_pick": false,
+   "match": "meinung eine echte einheitsregierung",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/meinung/eine-echte-einheitsregierung/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Am Dienstag soll in Sachsen-Anhalt ein neuer Ministerpräsident gewählt werden. Doch irgendwie steht der Sieger gefühlt schon seit Wochen fest. Nein, Ulrich Siegmund von der AfD ist noch nicht im Amt. Aber man muss anerkennen, dass er schon seit einem Jahr wie ein Regierungschef im Wartestand auftrit",
+   "entries": [],
+   "headline": "Drei starke Frauen gegen die AfD - aber überparteilich ist keine von ihnen",
+   "is_pick": false,
+   "match": "meinung drei starke frauen gegen die afd aber ueberparteilich ist keine von ihnen",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/meinung/drei-starke-frauen-gegen-die-afd-aber-ueberparteilich-ist-keine-von-ihnen/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Es war ein eher ungewöhnlicher Termin für einen Hollywoodstar: Der Schauspieler Timothée Chalamet schaute sich am Wochenende ein Verbandsliga-Fußballspiel in Berlin an. Der 30-Jährige hielt sich am Wochenende in Berlin auf, um den dritten Teil der Science-Fiction-Saga »Dune« vorzustellen, in der er ",
+   "entries": [],
+   "headline": "Timothée Chalamet beim Amateurfußball in Berlin",
+   "is_pick": false,
+   "match": "kultur timothee chalamet beim amateurfussball in berlin",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/kultur/timothee-chalamet-beim-amateurfussball-in-berlin/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "In den 70er- und 80er-Jahren trug er in verschiedenen Rollen viel zur Pop-Musik bei. Jetzt ist der englische Musiker Kevin Godley im Alter von 81 Jahren gestorben. Das teilte die PR-Unternehmerin Lynne Franks mit, eine langjährige Freundin der Familie. Eine Todesursache wurde nicht genannt. Godley h",
+   "entries": [],
+   "headline": "Kevin Godley ist tot",
+   "is_pick": false,
+   "match": "kultur kevin godley ist tot",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/kultur/kevin-godley-ist-tot/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Nissim Black hat wohl den wandlungsreichsten Lebensweg hinter sich, den sich religiöse Menschen vorstellen können. Geboren am 9. Dezember 1986 als Damian Jamohl Black und aufgewachsen in einer afro-amerikanisch-muslimischen Familie in Seattle, konvertierte er als Jugendlicher erst zum Christentum un",
+   "entries": [],
+   "headline": "Jewish Hip-Hop: Ein charedischer Rapper singt am Brandenburger Tor",
+   "is_pick": false,
+   "match": "kultur jewish hip hop ein charedischer rapper singt am brandenburger tor",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/kultur/jewish-hip-hop-ein-charedischer-rapper-singt-am-brandenburger-tor/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Mehr als 19 Millionen Fans haben einen Live-Auftritt des kanadischen Rappers Drake im Online-Videospiel Fortnite mitverfolgt. Das sei ein Rekord bei dem größten Live-Event in der Geschichte des Videospiels, teilten die Fortnite-Macher auf Instagram mit. Der jüdische Grammy-Preisträger stand am Samst",
+   "entries": [],
+   "headline": "Drake: Auftritt in Videospiel vor 19 Millionen Fans",
+   "is_pick": false,
+   "match": "kultur drake auftritt in videospiel vor 19 millionen fans",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/kultur/drake-auftritt-in-videospiel-vor-19-millionen-fans/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Es beginnt in Köln, und von dort aus entwickelt sich die Hetze zu einer weltweiten Epidemie. Das Kriegsende ist erst 15 Jahre her. In der Weihnachtsnacht 1959 erscheint zunächst ein geschmiertes Hakenkreuz an der neu errichteten Synagoge in der Roonstraße. Schnell werden es mehr. Naziembleme und -sy",
+   "entries": [],
+   "headline": "»1959: Die Spur der Hakenkreuze«",
+   "is_pick": false,
+   "match": "kultur 1959 die spur der hakenkreuze",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/kultur/1959-die-spur-der-hakenkreuze/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "In israelischen Kinos ist der umstrittene Dokumentarfilm »NAZA« bislang nicht gezeigt worden. Nun soll eine kostenlose Veröffentlichung im Internet dafür sorgen, dass auch Zuschauer dort die Produktion sehen können. Die britische Zeitung »Guardian«, die an der Produktion beteiligt war, will ihn ab h",
+   "entries": [],
+   "headline": "Online-Streaming: »NAZA« erreicht erstmals Publikum in Israel",
+   "is_pick": false,
+   "match": "israel online streaming naza erreicht erstmals publikum in israel",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/online-streaming-naza-erreicht-erstmals-publikum-in-israel/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die Ankündigung von Gadi Eisenkot zur Bildung einer neuen Regierung hat im Lager von Ministerpräsident Benjamin Netanjahu heftige Reaktionen ausgelöst. Mehrere noch amtierende Minister griffen Eisenkot scharf an. Seine möglichen Koalitionspartner begrüßten hingegen den angekündigten Machtwechsel. »T",
+   "entries": [],
+   "headline": "Likud über mögliche Eisenkot-Regierung: »Größte Täuschung in Israels Geschichte«",
+   "is_pick": false,
+   "match": "israel likud ueber moegliche eisenkot regierung groesste taeuschung in israels geschichte",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/likud-ueber-moegliche-eisenkot-regierung-groesste-taeuschung-in-israels-geschichte/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "An Naftali Bennett wird dieser Tage in israelischen sozialen Medien kein gutes Haar gelassen. Statt dem Namen des Bündnisses, das er mit Yair Lapid gegründet hat, »Bejachad« – Hebräisch für »Zusammen« – steht unter seinem Porträt »Allein«. Was den Zustand seiner Partei »Bennett 2026« angeht, ist das",
+   "entries": [],
+   "headline": "Die sechs Ex von Bennett gehen »geradeaus« weiter",
+   "is_pick": false,
+   "match": "israel die sechs ex von bennett gehen geradeaus weiter",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/die-sechs-ex-von-bennett-gehen-geradeaus-weiter/",
+   "venues": []
+  },
+  {
    "date": "2026-12-06",
    "dek": "Zusammenleben muss keine Floskel sein. Gemeinsam den Abend verbringen, zusammen lachen – miteinander und gelegentlich auch übereinander: dass das funktionieren kann, demonstrierte am letzten Novembersonntag die »Jewish Comedy Night« in Darmstadt. Die nunmehr dritte Ausgabe des Stand-up-Comedy-Abends",
    "entries": [],
@@ -91881,21 +92603,6 @@
   },
   {
    "date": "2026-12-06",
-   "dek": "Herr Schreiber, Ihr neues Buch trägt den Titel »Die Kraft des Islam«. Das kann als konstruktiv und positiv, aber auch als gefährlich verstanden werden. Wie ist es gemeint?Kraft ist etwas, was gewaltig ist und wirkt. Und dass der Islam als Religion, als gesellschaftliches Phänomen, demografische Kraf",
-   "entries": [],
-   "headline": "»Der Westen verleugnet sich«",
-   "is_pick": false,
-   "match": "politik der westen verleugnet sich",
-   "origin": "feed",
-   "outlet": "Jüdische Allgemeine",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.juedische-allgemeine.de/politik/der-westen-verleugnet-sich/",
-   "venues": []
-  },
-  {
-   "date": "2026-12-06",
    "dek": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt warnt CDU-Generalsekretärin Franziska Hoppermann die Landtagsabgeordneten in Magdeburg davor, den AfD-Kandidaten Ulrich Siegmund zu wählen. »Wer sich als gewählter Abgeordneter für einen Ministerpräsidenten der AfD ausspricht und ihm erkennbar ins Am",
    "entries": [],
    "headline": "CDU-Spitze warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
@@ -91922,6 +92629,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.juedische-allgemeine.de/kultur/wer-wird-dement/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Am Montag informierte der frühere Fußball-Bundesligist Tennis Borussia Berlin (Tebe) über neue finanzielle Schwierigkeiten, am Freitag berichtete der »Tagesspiegel«, dass der Verein vor der erneuten Insolvenz stünde. »Schwerer Montag für Tebe«, hieß es auf dem Instagram-Account des Clubs. Laut dem »",
+   "entries": [],
+   "headline": "Tennis Borussia Berlin vor der Insolvenz?",
+   "is_pick": false,
+   "match": "kultur tennis borussia berlin vor der insolvenz",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/kultur/tennis-borussia-berlin-vor-der-insolvenz/",
    "venues": []
   },
   {
@@ -92016,6 +92738,21 @@
   },
   {
    "date": "2026-12-06",
+   "dek": "Bundespräsident Frank-Walter Steinmeier hat im Konflikt zwischen Israel und den Palästinensern vehement für eine Zweistaatenlösung geworben. Zugleich appellierte er an Israel, seinen Freunden und ihren Ratschlägen mehr Vertrauen entgegenzubringen. »Wenn gerade eure deutschen Freunde an dieser Hoffnu",
+   "entries": [],
+   "headline": "Steinmeier wirbt in Israel für Zweistaatenlösung und entzündet Chanukka-Licht",
+   "is_pick": false,
+   "match": "israel steinmeier wirbt in israel fuer zweistaatenloesung",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/steinmeier-wirbt-in-israel-fuer-zweistaatenloesung/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
    "dek": "Der Vorsitzende der Jaschar-Partei, Gadi Eisenkot, wird voraussichtlich heute verkünden, dass er eine Regierung gebildet hat, auch wenn noch keine Entscheidung der ultra-orthodoxen Partei »Vereinigtes Tora-Judentum« (UTJ) vorliegt. Das berichtet unter anderem die »Times of Israel«. In der Nacht fand",
    "entries": [],
    "headline": "Regierungsbildung in Israel: Kommt es heute zum Showdown?",
@@ -92027,6 +92764,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.juedische-allgemeine.de/israel/regierungsbildung-in-israel-kommt-es-heute-zum-showdown/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Israels Ex-Militärchef Gadi Eisenkot will eine Minderheitsregierung bilden. Der Vorsitzende der Mitte-Partei Jaschar teilte Staatspräsident Isaac Herzog nach eigenen Angaben kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Da seinem Bündnis die absolute Mehrheit fehlt",
+   "entries": [],
+   "headline": "Eisenkot meldet Regierungsbildung",
+   "is_pick": false,
+   "match": "israel machtwechsel in israel eisenkot meldet regierungsbildung",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/machtwechsel-in-israel-eisenkot-meldet-regierungsbildung/",
    "venues": []
   },
   {
@@ -92046,6 +92798,21 @@
   },
   {
    "date": "2026-12-06",
+   "dek": "Eisenkots von Präsident Izchak Herzog erteiltes Mandat zur Regierungsbildung läuft heute Abend aus, er kann jedoch eine zweiwöchige Verlängerung beantragen. Israelische Medien berichteten am Sonntagmorgen, dass der ehemalige Chef der israelischen Streitkräfte nicht vorhabe, eine solche Verlängerung ",
+   "entries": [],
+   "headline": "Hängepartie um Eisenkot",
+   "is_pick": false,
+   "match": "israel haengepartie um eisenkot",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/haengepartie-um-eisenkot/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
    "dek": "Fünf israelische Staatsbürger zwischen 19 und 22 Jahren sollen »Kontakt zu einem ausländischen Agenten« gehabt haben. Vier von ihnen wird vorgeworfen, im Auftrag der Islamischen Republik Iran in Israel spioniert haben. Drei der Verdächtigen sind aus Petach Tikwa, einer aus Herzliya und eine aus Holo",
    "entries": [],
    "headline": "Fünf Israelis wegen mutmaßlicher Spionage für den Iran angeklagt",
@@ -92057,6 +92824,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.juedische-allgemeine.de/israel/fuenf-israelis-wegen-mutmasslicher-spionage-fuer-den-iran-angeklagt/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Den Regen in Tel Aviv liebe ich am zweitmeisten. Erst die ganze Stadt, aber gleich danach den ganzen Regen. Natürlich ist der israelische Regen unterm Strich nicht anders als der deutsche, wobei - ein bisschen doch. Denn so, wie die Menschen hier einfach nicht hintereinander in Schlangen anstehen kö",
+   "entries": [],
+   "headline": "Der Regen von Tel Aviv, Dana Vowinckel und ich",
+   "is_pick": false,
+   "match": "israel der regen von tel aviv dana vowinckel und ich",
+   "origin": "feed",
+   "outlet": "Jüdische Allgemeine",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.juedische-allgemeine.de/israel/der-regen-von-tel-aviv-dana-vowinckel-und-ich/",
    "venues": []
   },
   {
@@ -100588,6 +101370,36 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "Das nun eröffnete Memphis Art Museum von Herzog & de Meuron ist ein Musentempel für alle – und für die Zukunft. Es ist das erste Gebäude seiner Art ganz in Holz und energiesparendem Backstein.",
+   "entries": [],
+   "headline": "Memphis Art Museum: Ein Haus der Kunst aus Holz, doch nicht hölzern",
+   "is_pick": false,
+   "match": "aktuell feuilleton kunst und architektur besuch im neuen memphis art museum von herzog de meuron accg 201745126 html",
+   "origin": "feed",
+   "outlet": "FAZ",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/besuch-im-neuen-memphis-art-museum-von-herzog-de-meuron-accg-201745126.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Im Dia:Beacon bringt Haegue Yang industrielle Materialien in ein rätselhaftes Zusammenspiel. Inspiriert von dem koreanischen Komponisten Isang Yun schafft sie Werke, die sich nicht auf Bedeutungen festlegen lassen.",
+   "entries": [],
+   "headline": "haegue yang: Die Unruhe der Formen",
+   "is_pick": false,
+   "match": "aktuell feuilleton kunst und architektur ausstellung die suedkoreanische kuenstlerin haegue yang im dia beacon accg 201674399 html",
+   "origin": "feed",
+   "outlet": "FAZ",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/die-suedkoreanische-kuenstlerin-haegue-yang-im-dia-beacon-accg-201674399.html",
+   "venues": []
+  },
+  {
    "date": "2026-12-05",
    "dek": "Wer an Claude Monet denkt, hat Giverny vor Augen: sein letztes Haus und den dazugehörigen Garten. Doch Kunstgeschichte schrieb der Maler auch woanders, etwa in Argenteuil. Ein Besuch in der „Maison impressionniste“.",
    "entries": [],
@@ -101531,6 +102343,246 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Warnstreik an Theatern in NRW",
+   "is_pick": false,
+   "match": "warnstreik an theatern in nrw 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/warnstreik-an-theatern-in-nrw-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Zwei Jahre nach der Wiedereröffnung der Pariser Kathedrale Notre-Dame sind am Montag sechs neue Fenster mit zeitgenössischen Glasmalereien eingeweiht worden. Französischen Medienberichten zufolge wurden die Werke der Künstlerin Claire Tabouret in den Kapellen des südlichen Seitenschiffs von Präsiden",
+   "entries": [],
+   "headline": "Umstrittene zeitgenössische Fenster der Pariser Kathedrale Notre Dame eingeweiht",
+   "is_pick": false,
+   "match": "umstrittene zeitgenoessische fenster der pariser kathedrale notre dame eingeweiht 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/umstrittene-zeitgenoessische-fenster-der-pariser-kathedrale-notre-dame-eingeweiht-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Tote Hosen erobern mit letztem Studioalbum die Spitze der Jahrescharts",
+   "is_pick": false,
+   "match": "tote hosen erobern mit letztem studioalbum die spitze der jahrescharts 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/tote-hosen-erobern-mit-letztem-studioalbum-die-spitze-der-jahrescharts-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Sandra Hüller ist zwei Mal für den Golden Globe nominiert",
+   "is_pick": false,
+   "match": "sandra hueller ist zwei mal fuer den golden globe nominiert 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/sandra-hueller-ist-zwei-mal-fuer-den-golden-globe-nominiert-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Rapper Drake zieht bei virtuellem Konzert im Computerspiel Fortnite Millionenpublikum an",
+   "is_pick": false,
+   "match": "rapper drake zieht bei virtuellem konzert im computerspiel fortnite millionenpublikum an 102 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/rapper-drake-zieht-bei-virtuellem-konzert-im-computerspiel-fortnite-millionenpublikum-an-102.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Rapper Drake zieht bei virtuellem Konzert im Computerspiel Fortnite Millionenpublikum an",
+   "is_pick": false,
+   "match": "rapper drake zieht bei virtuellem konzert im computerspiel fortnite millionenpublikum an 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/rapper-drake-zieht-bei-virtuellem-konzert-im-computerspiel-fortnite-millionenpublikum-an-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Japanische und französische Autoren schreiben bei gemeinsamer Zugfahrt einen Roman",
+   "is_pick": false,
+   "match": "japanische und franzoesische autoren schreiben bei gemeinsamer zugfahrt einen roman 102 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/japanische-und-franzoesische-autoren-schreiben-bei-gemeinsamer-zugfahrt-einen-roman-102.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Japanische und französische Autoren schreiben bei gemeinsamer Zugfahrt einen Roman",
+   "is_pick": false,
+   "match": "japanische und franzoesische autoren schreiben bei gemeinsamer zugfahrt einen roman 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/japanische-und-franzoesische-autoren-schreiben-bei-gemeinsamer-zugfahrt-einen-roman-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Granada wird eine von zwei europäischen Kulturhauptstädten 2031",
+   "is_pick": false,
+   "match": "granada wird eine von zwei europaeischen kulturhauptstaedten 106 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/granada-wird-eine-von-zwei-europaeischen-kulturhauptstaedten-106.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "",
+   "entries": [],
+   "headline": "Britisch-nigerianische Künstlerin Karimah Ashadu erhält Edwin-Scharff-Preis",
+   "is_pick": false,
+   "match": "britisch nigerianische kuenstlerin karimah ashadu erhaelt edwin scharff preis 106 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunkkultur.de/britisch-nigerianische-kuenstlerin-karimah-ashadu-erhaelt-edwin-scharff-preis-106.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die Düsseldorfer Band Tote Hosen hat mit ihrem letzten Studioalbum \"Trink aus, wir müssen gehen!\" das erfolgreichste Album des Jahres veröffentlicht. Es steht an erster Stelle der vom Marktforschungsinstitut GfK Entertainment veröffentlichten offiziellen deutschen Jahrescharts.",
+   "entries": [],
+   "headline": "Musikforschung - Tote Hosen erobern mit letztem Studioalbum die Spitze der Jahrescharts",
+   "is_pick": false,
+   "match": "tote hosen erobern mit letztem studioalbum die spitze der jahrescharts 102 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/tote-hosen-erobern-mit-letztem-studioalbum-die-spitze-der-jahrescharts-102.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die deutsche Schauspielerin Sandra Hüller hat Chancen, mit zwei Golden Globes ausgezeichnet zu werden. Die Jury des US-Film- und Fernsehpreises nominierte die 48-Jährige als beste weibliche Darstellerin in dem Historiendrama \"Rose\".",
+   "entries": [],
+   "headline": "Film - Sandra Hüller für zwei Golden Globes nominiert",
+   "is_pick": false,
+   "match": "sandra hueller fuer zwei golden globes nominiert 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/sandra-hueller-fuer-zwei-golden-globes-nominiert-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "In Sachsen-Anhalt könnte die AfD erstmals den Ministerpräsidenten stellen. Doch der Partei fehlen drei Stimmen zur absoluten Mehrheit. Welche Wahlszenarien sind denkbar und welche Folgen hätte eine AfD-Landesregierung für die Bundespolitik?",
+   "entries": [],
+   "headline": "Ministerpräsidentenwahl in Sachsen-Anhalt: die möglichen Szenarien",
+   "is_pick": false,
+   "match": "sachsen anhalt ministerpraesidentenwahl ulrich siegmund afd szenarien folgen 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/sachsen-anhalt-ministerpraesidentenwahl-ulrich-siegmund-afd-szenarien-folgen-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der Generalsekretär von Reporter ohne Grenzen, Thibaut Bruttin, hat der ARD, dem ZDF und dem Deutschlandradio vor der Ministerpräsidentenwahl in Sachsen-Anhalt in der kommenden Woche Unterstützung zugesagt.",
+   "entries": [],
+   "headline": "Vor Wahl in Sachsen-Anhalt - Reporter ohne Grenzen sagt ARD, ZDF und Deutschlandradio Unterstützung zu",
+   "is_pick": false,
+   "match": "reporter ohne grenzen sagt ard zdf und deutschlandradio unterstuetzung zu 104 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/reporter-ohne-grenzen-sagt-ard-zdf-und-deutschlandradio-unterstuetzung-zu-104.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die Neuauflage von „Wetten, dass..?“ mit Bill und Tom Kaulitz hat im ZDF ein großes Publikum erreicht. Nach Angaben des Senders verfolgten rund 9,8 Millionen Menschen die Sendung, besonders viele in der Altersgruppe zwischen 14- 49 Jahren. Die Kaulitz-Brüder sprachen von einer einmaligen Sache.",
+   "entries": [],
+   "headline": "Samstagabend-Show - Knapp zehn Millionen TV-Zuschauer für Kaulitz-Brüder und \"Wetten, dass..?\"",
+   "is_pick": false,
+   "match": "knapp zehn millionen tv zuschauer fuer kaulitz brueder und wetten dass 102 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/knapp-zehn-millionen-tv-zuschauer-fuer-kaulitz-brueder-und-wetten-dass-102.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Großbritannien will härter gegen überhöhte Ticketpreise vorgehen. Ein neues Gesetz soll dafür sorgen, dass Tickets auf dem Zweitmarkt nicht teurer weiterverkauft werden dürfen. Die britische Kulturministerin Nandy erklärte, die derzeitige Praxis, dass Eintrittskarten massenhaft aufgekauft würden, um",
+   "entries": [],
+   "headline": "London - Großbritannien kündigt Gesetz gegen überteuerte Tickets an",
+   "is_pick": false,
+   "match": "grossbritannien kuendigt gesetz gegen ueberteuerte tickets an 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/grossbritannien-kuendigt-gesetz-gegen-ueberteuerte-tickets-an-100.html",
+   "venues": []
+  },
+  {
    "date": "2026-12-06",
    "dek": "",
    "entries": [],
@@ -101697,6 +102749,51 @@
   },
   {
    "date": "2026-12-06",
+   "dek": "Frankreich und Großbritannien wollen künftig noch härter gegen die russische Schattenflotte vorgehen. Deutschland will sich ihnen anschließen, muss dafür aber noch politische und rechtliche Voraussetzungen schaffen.",
+   "entries": [],
+   "headline": "Warum Deutschland zögert, gegen Putins Tanker vorzugehen",
+   "is_pick": false,
+   "match": "schattenflotte russland oelexporte eu sanktionen deutsche marine 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/schattenflotte-russland-oelexporte-eu-sanktionen-deutsche-marine-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Ohne Bestäubung, sauberes Wasser und fruchtbare Böden ginge vielen Unternehmen das Geschäft aus. Trotzdem tauchen diese Leistungen der Natur in keiner Bilanz auf. Sollten sie einen Preis bekommen?",
+   "entries": [],
+   "headline": "Was ist uns die Natur wert?",
+   "is_pick": false,
+   "match": "natur umweltschutz biodiversitaet zertifikate wirtschaft 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/natur-umweltschutz-biodiversitaet-zertifikate-wirtschaft-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Australien geht weltweit besonders strikt gegen die Nutzung sozialer Medien durch Minderjährige vor. Nach Angaben von Meta, dem Konzern von Facebook und Instagram, wurden seit Inkrafttreten des Nutzungsverbots für unter 16-Jährige mehr als 1,5 Millionen Konten gesperrt.",
+   "entries": [],
+   "headline": "Social Media-Verbot - Meta sperrt in Australien mehr als 1,5 Millionen Konten von Kinder und Jugendlichen unter 16 Jahren",
+   "is_pick": false,
+   "match": "meta sperrt in australien mehr als 1 5 millionen konten von kinder und jugendlichen unter 16 jahren 114 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/meta-sperrt-in-australien-mehr-als-1-5-millionen-konten-von-kinder-und-jugendlichen-unter-16-jahren-114.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
    "dek": "Australien geht weltweit besonders strikt gegen die Nutzung sozialer Medien durch Minderjährige vor. Nach Angaben von Meta, dem Konzern von Facebook und Instagram, wurden seit Inkrafttreten des Nutzungsverbots für unter 16-Jährige mehr als 1,5 Millionen Konten gesperrt.",
    "entries": [],
    "headline": "Social Media-Verbot - Meta sperrt in Australien mehr als 1,5 Millionen Konten von Kinder und Jugendlichen unter 16 Jahren",
@@ -101708,6 +102805,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.deutschlandfunk.de/meta-sperrt-in-australien-mehr-als-1-5-millionen-konten-von-kinder-und-jugendlichen-unter-16-jahren-100.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Dokumentationen über Migration, den Krieg in der Ukraine und den gesellschaftlichen Umgang mit Antisemitismus gehören zu den Gewinnern des Deutschen Menschenrechts-Filmpreises 2026. Die Auszeichnungen wurden gestern Abend in der Nürnberger Tafelhalle in sechs Kategorien verliehen.",
+   "entries": [],
+   "headline": "Auszeichnung - Menschenrechts-Filmpreis in Nürnberg vergeben",
+   "is_pick": false,
+   "match": "menschenrechts filmpreis in nuernberg vergeben 104 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/menschenrechts-filmpreis-in-nuernberg-vergeben-104.html",
    "venues": []
   },
   {
@@ -101768,6 +102880,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.deutschlandfunk.de/forderung-nach-raschem-bau-des-unesco-dokumentationszentrums-in-erfurt-104.html",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Je höher der Bildungsabschluss, desto seltener sind laut Umfragen rechtsextreme und antisemitische Einstellungen. Bildung allein schützt aber nicht vor Extremismus. Umso wichtiger ist eine gezielte Demokratieförderung.",
+   "entries": [],
+   "headline": "Extremismus: Wo Bildung an ihre Grenzen stößt",
+   "is_pick": false,
+   "match": "extremismus praevention bildung demokratiefoerderung schule 100 html",
+   "origin": "feed",
+   "outlet": "Deutschlandfunk Kultur",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.deutschlandfunk.de/extremismus-praevention-bildung-demokratiefoerderung-schule-100.html",
    "venues": []
   },
   {
@@ -110927,6 +112054,666 @@
    "venues": []
   },
   {
+   "date": "2026-12-07",
+   "dek": "Der DDR-Klassiker Zetti aus Zeitz senkt die Preise für Knusperflocken, auch Weihnachtsschokolade ist teils billiger – doch wie lange die Entlastung hält, ist offen.",
+   "entries": [],
+   "headline": "Schokolade im Preis-Check: DDR-Klassiker aus Zeitz wird billiger",
+   "is_pick": false,
+   "match": "article zetti knusperflocken preissenkung kakaopreis 10673979",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/zetti-knusperflocken-preissenkung-kakaopreis-10673979",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "„Dune: Part Three“-Premiere in Berlin: Hier gingen Zendaya, Jason Momoa und Timothée Chalamet in der Hauptstadt einkaufen – von Vintage-Mode bis Valentino.",
+   "entries": [],
+   "headline": "Zendaya, Momoa, Chalamet in Berlin: Hier ging Hollywood shoppen",
+   "is_pick": false,
+   "match": "article zendaya momoa chalamet einkaufen berlin 10674317",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/zendaya-momoa-chalamet-einkaufen-berlin-10674317",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Bill und Tom Kaulitz moderieren die Neuauflage der legendären Samstagabend-Show und fast zehn Millionen Menschen schauen zu. Ein Generationenwechsel vor laufender Kamera.",
+   "entries": [],
+   "headline": "„Wetten, dass..?“ – der Millennial-Monsun ist zurück",
+   "is_pick": false,
+   "match": "article wetten dass kaulitz millennial monsun kommentar 10675423",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/wetten-dass-kaulitz-millennial-monsun-kommentar-10675423",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Politiker und Moderatoren haben sich bei der AfD auf das Thema Inklusion eingeschossen. Das weckt furchtbare Assoziationen. Doch schockierend ist etwas anderes.",
+   "entries": [],
+   "headline": "„Was die AfD mit behinderten Kindern vorhat...“ Ja, was hat sie eigentlich mit denen vor?",
+   "is_pick": false,
+   "match": "article was die afd mit behinderten kindern vorhat ja was hat sie eigentlich mit denen vor 10674071",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/was-die-afd-mit-behinderten-kindern-vorhat-ja-was-hat-sie-eigentlich-mit-denen-vor-10674071",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Für Sachsens Halbleiterindustrie wird mehr Energie gebraucht. Doch die neue Höchstspannungsleitung soll ausgerechnet durch ein beliebtes Naherholungsgebiet führen. Das lehnen die Bürger ab.",
+   "entries": [],
+   "headline": "Warum die neue Stromtrasse für Dresdens Chipfabriken Bürgerproteste auslöst",
+   "is_pick": false,
+   "match": "article warum die neue stromtrasse fuer dresdens chipfabriken fuer buergerproteste sorgt 10674991",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/warum-die-neue-stromtrasse-fuer-dresdens-chipfabriken-fuer-buergerproteste-sorgt-10674991",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Außenminister Wadephul reist nach Peking: Es geht um Handel, den Ukraine-Krieg und die Frage, ob sich das angespannte Verhältnis zu China entspannt.",
+   "entries": [],
+   "headline": "Nach dem diplomatischen Eklat: Warum China Wadephul jetzt freundlich empfängt",
+   "is_pick": false,
+   "match": "article wadephul in china neustart nach diplomatischen verstimmungen 10675756",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/wadephul-in-china-neustart-nach-diplomatischen-verstimmungen-10675756",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Ungarns größte Bank OTP verdient in Russland in neun Monaten 427 Millionen Euro. Doch ihr Russlandgeschäft könnte ihr jetzt einen Kauf in der EU erschweren.",
+   "entries": [],
+   "headline": "Ungarns Großbank kassiert in Russland ab und nennt den Ausstieg anderer Banken „großen Fehler“",
+   "is_pick": false,
+   "match": "article ungarns grossbank kassiert in russland ab und nennt den ausstieg anderer banken grossen fehler 10674352",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/ungarns-grossbank-kassiert-in-russland-ab-und-nennt-den-ausstieg-anderer-banken-grossen-fehler-10674352",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Trotz voller Auftragsbücher steht in Riesa die Produktion still. Das Elektrostahlwerk Feralpi Stahl schaltet seine Öfen ab, weil die derzeitigen Strompreise die Fertigung unrentabel machen.",
+   "entries": [],
+   "headline": "Strompreis-Schock in Riesa: Feralpi schaltet seine Stahlöfen ab",
+   "is_pick": false,
+   "match": "article strompreis schock in riesa feralpi schaltet seine stahloefen ab 10675396",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/strompreis-schock-in-riesa-feralpi-schaltet-seine-stahloefen-ab-10675396",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Über 100 Staaten kamen nach Jordanien. Steinmeier betont die universelle Geltung des Völkerrechts. Kurz zuvor erhebt Mahmud Abbas schwere Vorwürfe gegen Israel.",
+   "entries": [],
+   "headline": "Steinmeiers letzte internationale Rede: Am Toten Meer wirbt er für das Völkerrecht",
+   "is_pick": false,
+   "match": "article steinmeiers letzte internationale rede am toten meer wirbt der bundespraesident fuer das voelkerrecht 10675629",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/steinmeiers-letzte-internationale-rede-am-toten-meer-wirbt-der-bundespraesident-fuer-das-voelkerrecht-10675629",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Morgens Protest in Magdeburg, später kurz im Bundestag? Das kann 200 Euro sparen. Einem Hinweis zufolge könnten einige Abgeordnete ihre Anwesenheit von Mitarbeitern erfassen lassen.",
+   "entries": [],
+   "headline": "SPD, Grüne und Linke fahren zum AfD-Protest nach Magdeburg – wem drohen 200 Euro Abzug",
+   "is_pick": false,
+   "match": "article spd gruene und linke fahren zum afd protest nach magdeburg wem drohen 200 euro abzug 10676571",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/spd-gruene-und-linke-fahren-zum-afd-protest-nach-magdeburg-wem-drohen-200-euro-abzug-10676571",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Seit 2022 hat Sido seinen eigenen Weihnachtsmarkt neben der Columbiahalle. In diesem Jahr gibt es dort den berüchtigten Weihnachtsdöner. Ein Geschmackstest.",
+   "entries": [],
+   "headline": "Sidos Weihnachtsdöner für 11,90 Euro: Klöße sind drin und Bratensoße",
+   "is_pick": false,
+   "match": "article sidos weihnachtsdoener fuer 1190 euro festessen oder frechheit 10673801",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/sidos-weihnachtsdoener-fuer-1190-euro-festessen-oder-frechheit-10673801",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Ehemaliger Besitzer forderte vergebens einstweilige Verfügung. Im Hauptsacheverfahren am 14. Januar erhebt er auch Schadensersatzansprüche.",
+   "entries": [],
+   "headline": "SEZ-Schicksal weiter ungewiss: Gericht weist Eilantrag für Abrissstopp ab",
+   "is_pick": false,
+   "match": "article sez schicksal weiter ungewiss gericht weist eilantrag fuer abrissstopp ab 10674364",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/sez-schicksal-weiter-ungewiss-gericht-weist-eilantrag-fuer-abrissstopp-ab-10674364",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Während die CDU Sachsen-Anhalt einen eigenen Kandidaten für die Ministerpräsidentenwahl sucht, liefert sich ihr neuer Landeschef bei Miosga einen Schlagabtausch mit der AfD.",
+   "entries": [],
+   "headline": "„Was Sie hier tun, das ist krank“: CDU-Landeschef Müller und AfD-Mann Holm fetzen sich bei Miosga",
+   "is_pick": false,
+   "match": "article sepp mueller tamara zieschang ministerpraesidentenwahl sachsen anhalt 10673214",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/sepp-mueller-tamara-zieschang-ministerpraesidentenwahl-sachsen-anhalt-10673214",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Den Pfannkuchen mit Senffüllung kennt man als Scherz zu Karneval, Fasching oder Silvester. In Berlin aber landen zum Jahreswechsel noch ganz andere Überraschungen auf dem Teller.",
+   "entries": [],
+   "headline": "Senf war gestern: Pfannkuchen mit Chili und Curry bringen Berliner zum Schwitzen",
+   "is_pick": false,
+   "match": "article senf war gestern pfannkuchen mit chili und curry bringen berlin zum schwitzen 10663636",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/senf-war-gestern-pfannkuchen-mit-chili-und-curry-bringen-berlin-zum-schwitzen-10663636",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Das Parteiensystem zerbröselt, die Industrie verliert Substanz, die Institutionen verspielen Vertrauen. Sind die Kipppunkte bereits überschritten – oder hat Deutschland noch eine Chance?",
+   "entries": [],
+   "headline": "Republik am Abgrund? Warum Deutschland vor dem gefährlichsten Kipppunkt seit 1945 steht",
+   "is_pick": false,
+   "match": "article republik am abgrund warum deutschland vor dem gefaehrlichsten kipppunkt seit 1945 steht 10667749",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/republik-am-abgrund-warum-deutschland-vor-dem-gefaehrlichsten-kipppunkt-seit-1945-steht-10667749",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der Berliner Winter muss nicht nur grau und eintönig sein. Auch in der kalten Jahreszeit gibt es jede Menge zu entdecken und auszuprobieren.",
+   "entries": [],
+   "headline": "Raus aus dem Winterblues: Fünf Ideen, um den Berliner Winter auszuhalten",
+   "is_pick": false,
+   "match": "article raus aus dem winterblues fuenf ideen um den berliner winter auszuhalten 10665755",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/raus-aus-dem-winterblues-fuenf-ideen-um-den-berliner-winter-auszuhalten-10665755",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Schön gewachsen und lange haltbar: Beim Weihnachtsbaumkauf achten die wenigsten auf Schadstoffe. Umweltschützer warnen erneut vor konventionell gezüchteten Tannen.",
+   "entries": [],
+   "headline": "Pestizide unterm Weihnachtsbaum: Auf diese Gütesiegel muss man achten",
+   "is_pick": false,
+   "match": "article pestizide unterm weihnachtsbaum diese tannen sollte man lieber nicht kaufen 10676081",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/pestizide-unterm-weihnachtsbaum-diese-tannen-sollte-man-lieber-nicht-kaufen-10676081",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die Neuköllner Linke hielt ihre Vorstandswahl unter Ausschluss der Presse ab. Das ist taktisch unklug, während die Partei über eine Regierungsbeteiligung verhandelt.",
+   "entries": [],
+   "headline": "„Ohne beobachtet zu werden“: Neuköllner Linke sperrt die Presse aus – ausgerechnet jetzt",
+   "is_pick": false,
+   "match": "article neukoellner linke vorstandswahl ohne presse trotz regierungsplaenen 10675674",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/neukoellner-linke-vorstandswahl-ohne-presse-trotz-regierungsplaenen-10675674",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Firmen sollen ihren Bedarf an Netzleistung ein Jahr vorher festlegen. Bei zusätzlichem Verbrauch drohen deutlich höhere Abgaben – der Wirtschaftsverband IZW warnt vor den Folgen.",
+   "entries": [],
+   "headline": "Netzentgeltreform: Bundesnetzagentur verschärft die Vorgaben für Deutschlands Mittelstand",
+   "is_pick": false,
+   "match": "article netzentgeltreform bundesnetzagentur plant hoehere abgaben 10675866",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/netzentgeltreform-bundesnetzagentur-plant-hoehere-abgaben-10675866",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Ein chinesischer Einwanderer stirbt nach einem Angriff von Jugendlichen in einer New Yorker U-Bahn. Am Sonntag demonstrierten Tausende – und fordern neben einem Ende der Diskriminierung auch mehr Sicherheit.",
+   "entries": [],
+   "headline": "Nach tödlicher U-Bahn-Attacke in New York – Tausende protestieren",
+   "is_pick": false,
+   "match": "article nach toedlicher u bahn attacke in new york tausende protestieren 10673868",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/nach-toedlicher-u-bahn-attacke-in-new-york-tausende-protestieren-10673868",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der DFB hat bei der WM über einen Musiala-Zwischenfall geschwiegen. Jetzt bricht Andreas Rettig das Schweigen. Auch Bundestrainer Jürgen Klopp bezieht Stellung.",
+   "entries": [],
+   "headline": "DFB-Boss Rettig erinnert Hoeneß bei Musiala an Ex-Herthaner Deisler",
+   "is_pick": false,
+   "match": "article musiala rettig hoeness deisler wm zwischenfall klopp 10675117",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/musiala-rettig-hoeness-deisler-wm-zwischenfall-klopp-10675117",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Die Berliner Deutsch-Kurdin Leyla Yenirce und ihre Kunst gegen das Verstummen. Zu sehen und zu hören in der Galerie Capitain Petzel. Warum sich das so sehr lohnt.",
+   "entries": [],
+   "headline": "Leyla Yenirces „Chor der Frauen“ an der Karl-Marx-Allee bei Capitain Petzel",
+   "is_pick": false,
+   "match": "article leyla yenirces chor der frauen an der karl marx allee bei capitain petzel 10659847",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/leyla-yenirces-chor-der-frauen-an-der-karl-marx-allee-bei-capitain-petzel-10659847",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Frankreichs Präsidentschaftsfavoritin wirft den Nachbarn Täuschung vor, umwirbt Meloni und stellt den Ukraine-Kredit infrage. Eine Expertin warnt.",
+   "entries": [],
+   "headline": "Le Pen attackiert von der Leyen und Berlin: Die EU sei zu deutsch geworden",
+   "is_pick": false,
+   "match": "article le pen greift von der leyen und deutschland an allianz mit meloni 10673687",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/le-pen-greift-von-der-leyen-und-deutschland-an-allianz-mit-meloni-10673687",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Im Sauerland verlieren 105 Bäckerei-Mitarbeiter kurz vor Weihnachten ihren Job. Auch in Berlin schließen Traditionsbetriebe. Was steckt dahinter?",
+   "entries": [],
+   "headline": "Kurz vor Weihnachten: Traditionsbäckerei schließt alle Filialen und kündigt 105 Mitarbeitern",
+   "is_pick": false,
+   "match": "article kurz vor weihnachten traditionsbaeckerei schliesst alle filialen und kuendigt 105 mitarbeitern 10674549",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/kurz-vor-weihnachten-traditionsbaeckerei-schliesst-alle-filialen-und-kuendigt-105-mitarbeitern-10674549",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Jessica Gerke wollte in Reinickendorf Nikoläuse verteilen und für den Heizkostencheck der Linken werben. Auf Instagram berichtet sie, ein Mann habe sie und ihren Begleiter verfolgt.",
+   "entries": [],
+   "headline": "„Wir sind bedroht worden“ – Linken-Abgeordnete schildert Vorfall bei Haustüraktion in Berlin",
+   "is_pick": false,
+   "match": "article jessica gerke bedrohung hausturaktion reinickendorf 10674569",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/jessica-gerke-bedrohung-hausturaktion-reinickendorf-10674569",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Israels früherer Generalstabschef setzt zunächst auf eine Minderheitsregierung mit Unterstützung arabischer Parteien. Innerhalb weniger Tage soll das Parlament entscheiden.",
+   "entries": [],
+   "headline": "Netanjahu steht vor Machtverlust: Rivale Eisenkot meldet Regierungsbildung",
+   "is_pick": false,
+   "match": "article israel machtwechsel eisenkot netanjahu regierungsbildung 10673631",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/israel-machtwechsel-eisenkot-netanjahu-regierungsbildung-10673631",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Gegenkandidaten werden eiligst gesucht, Parteiausschluss angedroht, Minister werden aus Berlin angekarrt – ach, hätte man sich nur etwas früher auf Politik konzentriert.",
+   "entries": [],
+   "headline": "Das hysterische Gehampel um Siegmund zeigt vor allem eins: pure Verzweiflung",
+   "is_pick": false,
+   "match": "article hysterie und drohungen das gehampel um siegmund zeigt vor allem eins verzweiflung 10674051",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/hysterie-und-drohungen-das-gehampel-um-siegmund-zeigt-vor-allem-eins-verzweiflung-10674051",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Nach einer Vollversammlung setzen HU-Studenten ihren Streik bis Mittwoch fort. Parallel rufen Hochschulgruppen für Dienstag zur Kundgebung in Moabit auf.",
+   "entries": [],
+   "headline": "Erst Hörsaal, dann Gericht: Streik an der HU geht weiter – und jetzt steht ein Missbrauchsvorwurf im Raum",
+   "is_pick": false,
+   "match": "article hoersaal und gericht hu studenten streiken weiter und rufen nach moabit 10675505",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/hoersaal-und-gericht-hu-studenten-streiken-weiter-und-rufen-nach-moabit-10675505",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Drogen, Sex und Geld: Henry Morris singt, wie Lana Del Rey, über das düstere Amerika. Ein Gespräch über Flagge, Kreuz, Wim Wenders und den frostigen Berliner Winter.",
+   "entries": [],
+   "headline": "Henry Morris: „Ich wollte auch ins KitKat, hatte aber kein Fetisch-Outfit dabei“",
+   "is_pick": false,
+   "match": "article henry morris ich wollte auch ins kitkat hatte aber kein fetisch outfit dabei 10674044",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/henry-morris-ich-wollte-auch-ins-kitkat-hatte-aber-kein-fetisch-outfit-dabei-10674044",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Künstliche Intelligenz verändert Wirtschaft und Gesellschaft. Doch wer bestimmt die Spielregeln? Der Politologe Daniel Kinderman spricht von einem „faustischen Pakt“.",
+   "entries": [],
+   "headline": "Freiheit ohne Demokratie? Die Machtfrage hinter dem KI-Boom",
+   "is_pick": false,
+   "match": "article freiheit ohne demokratie die machtfrage hinter dem ki boom 10667534",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/freiheit-ohne-demokratie-die-machtfrage-hinter-dem-ki-boom-10667534",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Gazproms neue Gasleitung im Fernen Osten ist zu 98,5 Prozent fertig. Der Konzern will China ab Januar über eine zweite Route beliefern.",
+   "entries": [],
+   "headline": "EU stoppt Russlands LNG: Gazprom will ab Januar über zweite Gasroute nach China liefern",
+   "is_pick": false,
+   "match": "article eu stoppt russlands lng gazprom will ab januar ueber zweite gasroute nach china liefern 10676217",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/eu-stoppt-russlands-lng-gazprom-will-ab-januar-ueber-zweite-gasroute-nach-china-liefern-10676217",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Brüssel bereitet laut Politico vor, die Russland-Sanktionen nach einem Friedensabkommen nach und nach aufzuheben. Die USA könnten früher nachgeben.",
+   "entries": [],
+   "headline": "EU-Sanktionen gegen Russland: Politico enthüllt, wie Brüssel sie aufheben will",
+   "is_pick": false,
+   "match": "article eu sanktionen gegen russland politico enthuellt wie bruessel sie aufheben will 10676201",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/eu-sanktionen-gegen-russland-politico-enthuellt-wie-bruessel-sie-aufheben-will-10676201",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Das White-Tiger-Urteil rückt das rückt das Online-Netzwerk 764 erneut in den Fokus: Wie Täter Kinder und Jugendliche online manipulieren, erpressen und zu Gewalt drängen.",
+   "entries": [],
+   "headline": "Erpressung, Sadismus, Suizid: White Tiger und das Online-Netzwerk „764“",
+   "is_pick": false,
+   "match": "article erpressung sadismus suizid white tiger und das online netzwerk 764 10674859",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/erpressung-sadismus-suizid-white-tiger-und-das-online-netzwerk-764-10674859",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Nathan Fielders Film über die Gründerin Elizabeth Holmes ist meisterhaft erzählt. Und ein Zeugnis dafür, welche Privilegien wir der wirtschaftlichen Elite immer noch einräumen.",
+   "entries": [],
+   "headline": "Elizabeth Holmes betrog Investoren: Warum die Doku über sie trotzdem fasziniert",
+   "is_pick": false,
+   "match": "article elizabeth holmes nathan fielder dokumentarfilm theranos 10673273",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/elizabeth-holmes-nathan-fielder-dokumentarfilm-theranos-10673273",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Eisregen und Glatteis ab Dienstagnacht: Wo es am Mittwoch spiegelglatt wird, wo die Schneewalze rollt und was alle Autofahrer jetzt wissen müssen.",
+   "entries": [],
+   "headline": "Eisregen und Schneewalze: Ab Dienstagnacht rollt das gefährlichste Winterwetter an",
+   "is_pick": false,
+   "match": "article eisregen und schneewalze ab dienstagnacht rollt das gefaehrlichste winterwetter an 10674942",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/eisregen-und-schneewalze-ab-dienstagnacht-rollt-das-gefaehrlichste-winterwetter-an-10674942",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Ein Ex-Armeechef will Netanjahu ablösen, ein früherer Verbündeter springt ab, und Netanjahus Partei warnt vor „Feinden des Staates“. Wer jetzt entscheidet.",
+   "entries": [],
+   "headline": "„Feinde des Staates“: Netanjahu schlägt im Koalitionskrimi zurück",
+   "is_pick": false,
+   "match": "article eisenkot minderheitsregierung likud feinde des staates bennett arabische parteien 10673704",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/eisenkot-minderheitsregierung-likud-feinde-des-staates-bennett-arabische-parteien-10673704",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der Aralsee ist Schauplatz einer der größten menschengemachten Umweltkatastrophen. Nun schlagen Wissenschaftler vor, Teile der entstandenen Wüste wieder zu fluten.",
+   "entries": [],
+   "headline": "Einst viertgrößter See der Welt: Forscher wollen Aralkum-Wüste wieder unter Wasser setzen",
+   "is_pick": false,
+   "match": "article einst viertgroesster see der welt forscher wollen aralkum wueste wieder unter wasser setzen 10676460",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/einst-viertgroesster-see-der-welt-forscher-wollen-aralkum-wueste-wieder-unter-wasser-setzen-10676460",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "In Rehden zeigt eine Beispielrechnung, was niedrige Vorräte bedeuten: Bei 20 Prozent Füllstand können Kunden nur noch 42 Prozent ihrer Stundenleistung abrufen.",
+   "entries": [],
+   "headline": "Deutschlands Gasspeicher fallen auf 48 Prozent: Sinkender Druck kann die Gasabgabe bremsen",
+   "is_pick": false,
+   "match": "article deutschlands gasspeicher fallen auf 48 prozent sinkender druck kann die gasabgabe bremsen 10676535",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/deutschlands-gasspeicher-fallen-auf-48-prozent-sinkender-druck-kann-die-gasabgabe-bremsen-10676535",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Deutschland gilt weltweit nicht als kulinarisches Schwergewicht – in Ostasien aber schwärmt man für Currywurst und Weihnachtsmärkte nach deutschem Vorbild.",
+   "entries": [],
+   "headline": "Kunstschnee, Kitsch und Currywurst – deutsche Weihnachtsmärkte in Japan",
+   "is_pick": false,
+   "match": "article currywurst und gluehwein fuer 1000 yen weihnachtsmarkt in japan 10676206",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/currywurst-und-gluehwein-fuer-1000-yen-weihnachtsmarkt-in-japan-10676206",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Bundesregierung 2024: Deutsche Soldaten dürfen nie mit Angriffszielen verknüpft sein. Nun schweigt sie zur BND-Zieleinheit in der Ukraine – Kriegspartei sei man aber nicht.",
+   "entries": [],
+   "headline": "Schweigen zu den Fakten, Gewissheit im Urteil: Berlin und die BND-Zieleinheit gegen Russland",
+   "is_pick": false,
+   "match": "article bnd und bundeswehr sollen ziele in russland aufklaeren was die regierung sagt und was nicht 10674027",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/bnd-und-bundeswehr-sollen-ziele-in-russland-aufklaeren-was-die-regierung-sagt-und-was-nicht-10674027",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Ausnahmezustand beim Rettungsdienst der Berliner Feuerwehr: Maximal zehn Rettungswagen waren verfügbar.",
+   "entries": [],
+   "headline": "Glatteis in Berlin: Krankenhaus meldet zahlreiche Unfälle, Streifenwagen kracht in Uber-Auto",
+   "is_pick": false,
+   "match": "article berlin glatteis rettungsdienst unfaelle 10676099",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/berlin-glatteis-rettungsdienst-unfaelle-10676099",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Das Debüt von Jess Thorup als Union-Trainer ist misslungen. Mit einer Ausnahme ging das auch den Vorgängern des Dänen so.",
+   "entries": [],
+   "headline": "Auch Jess Thorup schafft das nicht, was bei Union nur Nenad Bjelica gelang",
+   "is_pick": false,
+   "match": "article auch jess thorup schafft das nicht was bei union nur nenad bjelica gelang 10673137",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/auch-jess-thorup-schafft-das-nicht-was-bei-union-nur-nenad-bjelica-gelang-10673137",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Der ÖTV begrüßt die Entschuldigung von Anastasia Potapova. Am Donnerstag will der Verband mit der 25-Jährigen über ihre Zukunft sprechen.",
+   "entries": [],
+   "headline": "Erst Moskau, dann die Entschuldigung: Potapova will für Österreich zu Olympia",
+   "is_pick": false,
+   "match": "article anastasia potapova entschuldigung moskau oetv olympia 10673845",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/anastasia-potapova-entschuldigung-moskau-oetv-olympia-10673845",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Ministerpräsidentenwahl Sachsen-Anhalt: CDU nominiert laut mehreren Medienberichten Innenministerin Tamara Zieschang als Gegenkandidatin zu Ulrich Siegmund.",
+   "entries": [],
+   "headline": "Zwei Tage vor der Wahl: CDU schickt Innenministerin Zieschang gegen AfD-Mann Siegmund ins Rennen",
+   "is_pick": false,
+   "match": "article zwei tage vor der wahl cdu schickt innenministerin zieschang gegen afd mann siegmund ins rennen 10673209",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/zwei-tage-vor-der-wahl-cdu-schickt-innenministerin-zieschang-gegen-afd-mann-siegmund-ins-rennen-10673209",
+   "venues": []
+  },
+  {
    "date": "2026-12-06",
    "dek": "Der schwedische Stürmer Gustaf Nilsson knickte beim 3:3 von Hertha BSC in Hannover bei seinem Startelf-Debüt um. Hat er sich die Bänder im Knöchel verletzt?",
    "entries": [],
@@ -110945,7 +112732,7 @@
    "date": "2026-12-06",
    "dek": "Bill und Tom Kaulitz bringen Hollywood auf die deutsche Fernsehbühne. Zwischen Stars und Wetten stellt sich die Frage: Hat das modischen Unterhaltungswert?",
    "entries": [],
-   "headline": "Grönemeyer, The Rock, Vicky Leandros: Die Stilkritik zu „Wetten, dass...?“ in Halle",
+   "headline": "Grönemeyer, The Rock, Leandros: die Tops und Flops bei „Wetten, dass...?“ in Halle",
    "is_pick": false,
    "match": "article wetten dass halle mode 10671241",
    "origin": "feed",
@@ -110999,6 +112786,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.berliner-zeitung.de/article/urteil-gegen-white-tiger-erwartet-204-taten-angeklagt-10671068",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Ulrich Debler schließt sein geliebtes Papillon Delikat in Parchim am 31. Dezember. Mit der Rückforderung der Corona-Hilfen verlor der Gastronom die Motivation.",
+   "entries": [],
+   "headline": "Rückzahlung von Corona-Hilfen, Folgekosten, weniger Gäste: Ein Gastronom aus Leidenschaft gibt auf",
+   "is_pick": false,
+   "match": "article ulrich debler papillon parchim corona hilfen 10638984",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/ulrich-debler-papillon-parchim-corona-hilfen-10638984",
    "venues": []
   },
   {
@@ -111093,6 +112895,21 @@
   },
   {
    "date": "2026-12-06",
+   "dek": "Jürgen Klopp erfährt heute seine Gegner für die EM-Quali. Julian Nagelsmann steht derweil mit seiner Frau am Biathlon-Schießstand. Der Ort ist kein Zufall.",
+   "entries": [],
+   "headline": "Klopp in Belfast, Nagelsmann im Stadion: Die zweite Liebe des Ex-Bundestrainers",
+   "is_pick": false,
+   "match": "article julian nagelsmann zweite liebe biathlon klopp em qualifikation auslosung 10672366",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/julian-nagelsmann-zweite-liebe-biathlon-klopp-em-qualifikation-auslosung-10672366",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
    "dek": "Was die Welt künftig braucht, wird in Cottbus und Frankfurt (Oder) entwickelt: stromsparende Chips. Nun braucht es dringend eine Strategie für die Fertigung vor Ort.",
    "entries": [],
    "headline": "Halbleiter-High-Tech in Brandenburg: Die Elbe-Oder-Brücke muss neu gespannt werden",
@@ -111123,6 +112940,21 @@
   },
   {
    "date": "2026-12-06",
+   "dek": "Dmitri Gortschakow erläutert, wie Moskau mit Kernkraft, Uran und Arktis Einfluss gewinnt und warum Europas Verbindungen zu Rosatom so schwer zu lösen sind.",
+   "entries": [],
+   "headline": "Fast 20 russische Reaktoren in Europa in Betrieb: Wie Moskau seinen Einfluss über die Nuklearindustrie ausbaut",
+   "is_pick": false,
+   "match": "article fast 20 russische reaktoren in europa in betrieb wie moskau seinen einfluss ueber die nuklearindustrie ausbaut 10644930",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/fast-20-russische-reaktoren-in-europa-in-betrieb-wie-moskau-seinen-einfluss-ueber-die-nuklearindustrie-ausbaut-10644930",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
    "dek": "Der Künstler Neo Rauch und Sachsens Ministerpräsident Michael Kretschmer sprachen im Schloss Ettersburg über anschwellenden Verdruss und die Macht der Kunst. Das ganze Gespräch im Video.",
    "entries": [],
    "headline": "Gipfeltreffen zwischen Kunst und Politik: Neo Rauch und Michael Kretschmer im Dialog",
@@ -111134,6 +112966,21 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.berliner-zeitung.de/article/ettersburger-gespraech-10671363",
+   "venues": []
+  },
+  {
+   "date": "2026-12-06",
+   "dek": "Hierzulande ist Martin Brambach längst eine feste Größe im Filmgeschäft. Doch hätte der gebürtige Dresdner beinahe den ganz großen Sprung nach Hollywood geschafft.",
+   "entries": [],
+   "headline": "Ein Dresdner in Hollywood: Als Martin Brambach vor der Chance seines Lebens stand",
+   "is_pick": false,
+   "match": "article ein dresdner in hollywood als martin brambach vor der chance seines lebens stand 10666049",
+   "origin": "feed",
+   "outlet": "Berliner Zeitung",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://www.berliner-zeitung.de/article/ein-dresdner-in-hollywood-als-martin-brambach-vor-der-chance-seines-lebens-stand-10666049",
    "venues": []
   },
   {
@@ -112559,21 +114406,6 @@
    "stars": null,
    "subjects": [],
    "url": "https://www.berliner-zeitung.de/article/ein-stueck-berliner-normalitaet-ist-zurueck-das-brandenburger-tor-erstrahlt-wieder-10665484",
-   "venues": []
-  },
-  {
-   "date": "2026-12-04",
-   "dek": "Hierzulande ist Martin Brambach längst eine feste Größe im Filmgeschäft. Doch hätte der gebürtige Dresdner beinahe den ganz großen Sprung nach Hollywood geschafft.",
-   "entries": [],
-   "headline": "Ein Dresdner in Hollywood: Als Martin Brambach vor der Chance seines Lebens stand",
-   "is_pick": false,
-   "match": "article ein dresdner in hollywood als martin brambach vor der chance seines lebens stand 10666049",
-   "origin": "feed",
-   "outlet": "Berliner Zeitung",
-   "section": "",
-   "stars": null,
-   "subjects": [],
-   "url": "https://www.berliner-zeitung.de/article/ein-dresdner-in-hollywood-als-martin-brambach-vor-der-chance-seines-lebens-stand-10666049",
    "venues": []
   },
   {
@@ -134903,6 +136735,36 @@
    ]
   },
   {
+   "date": "2026-12-07",
+   "dek": "Black art and culture is at its most effervescent and resistant when understood not as an endeavour of individual power, but of the more transformative interdependent arrangements of influence",
+   "entries": [],
+   "headline": "What is the Artworld’s Variant of Black Influential Power?",
+   "is_pick": false,
+   "match": "what is the artworld variant of black influential power opinion clive chijioke nwonka",
+   "origin": "feed",
+   "outlet": "ArtReview",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://artreview.com/what-is-the-artworld-variant-of-black-influential-power-opinion-clive-chijioke-nwonka/",
+   "venues": []
+  },
+  {
+   "date": "2026-12-07",
+   "dek": "Their appointment marks the first time the Kassel museum will have co-directors",
+   "entries": [],
+   "headline": "Maurin Dietrich and Julia Grosse to head Fridericianum",
+   "is_pick": false,
+   "match": "news maurin dietrich and julia grosse to head fridericianum",
+   "origin": "feed",
+   "outlet": "ArtReview",
+   "section": "",
+   "stars": null,
+   "subjects": [],
+   "url": "https://artreview.com/news-maurin-dietrich-and-julia-grosse-to-head-fridericianum/",
+   "venues": []
+  },
+  {
    "date": "2026-12-04",
    "dek": "She will take over from Madeleine Grynsztejn who held the position for 18 years",
    "entries": [],
@@ -136059,11 +137921,13 @@
   }
  ],
  "log": [
+  "HTTP 404 https://taz.de/!s=%22MIGHT+%28Doom%2FSludge%2FPost-Noir%22;rss/",
+  "HTTP 404 https://taz.de/!s=Doom%2FSludge%2FPost-Noir;rss/",
   "HTTP 404 https://taz.de/!s=%22Yur+mum+%28rock+duo%2F+brazil+%2B+UK%29+%2B+g%C3%A2ndara+%28stoner+duo%2F+berlin%29%22;rss/",
   "HTTP 404 https://taz.de/!s=%22rock+duo%2F+brazil+%2B+UK%29+%2B+g%C3%A2ndara+%28stoner+duo%2F+berlin%22;rss/",
   "HTTP 404 https://taz.de/!s=%22Whippets+%28grunge-gaze+%2F+garage-post-punk%22;rss/",
   "HTTP 404 https://taz.de/!s=%22grunge-gaze+%2F+garage-post-punk%22;rss/",
-  "RemoteProtocolError https://taz.de/!s=%22KULK+%28Noise-Rock%2FSludge%22;rss/",
+  "HTTP 404 https://taz.de/!s=%22KULK+%28Noise-Rock%2FSludge%22;rss/",
   "HTTP 404 https://taz.de/!s=%22GOBLYNS+-+%22Who+Do+You+Fight%3F%22+Release+Show%22;rss/",
   "HTTP 404 https://taz.de/!s=%22Mahler%2FFondermann+%26+the+beast+%28Indie_Punk%2FHH%29+%2B+Litbarski+%28Punk%2FBln%29%22;rss/",
   "HTTP 404 https://taz.de/!s=%22Mahler%2FFondermann+%26+the+beast%22;rss/",
@@ -136087,7 +137951,7 @@
   "HTTP 404 https://taz.de/!s=%22Desperate+Journalist+%28post-punk%2Findie-rock%22;rss/",
   "HTTP 404 https://taz.de/!s=post-punk%2Findie-rock;rss/",
   "HTTP 404 https://taz.de/!s=%22MUCK+AND+THE+MIRES+%28Boston%2F+Garagerock%29+%2B+special+guest%22;rss/",
-  "RemoteProtocolError https://taz.de/!s=%22B%C3%A4rchen+und+die+Milchbubis+%28NDW%2FPop%2FPunk%29+%26+Hatless+Cat+%28Ska%2FRocksteady%29%22;rss/",
+  "HTTP 404 https://taz.de/!s=%22B%C3%A4rchen+und+die+Milchbubis+%28NDW%2FPop%2FPunk%29+%26+Hatless+Cat+%28Ska%2FRocksteady%29%22;rss/",
   "HTTP 404 https://taz.de/!s=%22NDW%2FPop%2FPunk%29+%26+Hatless+Cat+%28Ska%2FRocksteady%22;rss/",
   "HTTP 404 https://taz.de/!s=%22Lilac+Attitude+%28indie-punk%2Fch%29%22;rss/",
   "HTTP 404 https://taz.de/!s=indie-punk%2Fch;rss/",
@@ -136096,11 +137960,9 @@
   "HTTP 404 https://taz.de/!s=%22Naima+Bock+%28indie-folk%2Fuk%29%22;rss/",
   "HTTP 404 https://taz.de/!s=indie-folk%2Fuk;rss/",
   "HTTP 404 https://taz.de/!s=%22Dosenstolz+%28Punk%2FDresden%29+%2B+Eddie+%28Punk%2FNeuruppin%29%22;rss/",
-  "HTTP 404 https://taz.de/!s=%22Punk%2FDresden%29+%2B+Eddie+%28Punk%2FNeuruppin%22;rss/",
-  "RemoteProtocolError https://taz.de/!s=%22Piano+recital+with+Yuja+Wang%22;rss/",
-  "RemoteProtocolError https://taz.de/!s=%22Twins+in+Colour%22;rss/"
+  "HTTP 404 https://taz.de/!s=%22Punk%2FDresden%29+%2B+Eddie+%28Punk%2FNeuruppin%22;rss/"
  ],
- "refreshed_at": "2026-12-06T13:57:40+00:00",
+ "refreshed_at": "2026-12-07T16:19:39+00:00",
  "searches": {
   "Berlin Art Link|\"14th Berlin Biennale for Contemporary Art\"": {
    "at": 1796271654.833429,
@@ -139277,11 +141139,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"14th Berlin Biennale for Contemporary Art\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"2 Chapters Love\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"2 x Brahms\"": {
@@ -139369,7 +141231,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"A Year without Summer\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"ANTILLECTUAL (punkrock\"": {
@@ -139381,7 +141243,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Abbas Akhavan\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Absteige (nndw) + Yakama (alternative\"": {
@@ -139389,7 +141251,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"After Nature Prize 27\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Ailbhe Ní Bhriain\"": {
@@ -139428,7 +141290,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Amin Yousefi\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Angelika Express (indie punk\"": {
@@ -139440,15 +141302,15 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Anna Boghiguian\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Anna-Eva Bergman\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Anne Duk Hee Jordan\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"AntiFolk) + Gutter Romance (Akustikpunk\"": {
@@ -139487,11 +141349,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"BERLIN BREAKOUT 2027\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"BPA// Exhibition 2026\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Back to the Present\"": {
@@ -139507,7 +141369,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Banz & Bowinkel\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Barnett Cohen\"": {
@@ -139565,7 +141427,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Berliner Philharmoniker Ensembles\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Berliner Philharmoniker EnsemblesBerliner Barock Solisten and Daishin Kashimoto with Vivaldi’s “The Four Seasons”\"": {
@@ -139596,7 +141458,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Black Pearl\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Black Pope + Furie + Yetzt - Live at Urban Spree\"": {
@@ -139628,7 +141490,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"CHANEL Commission\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"COOGANS BLUFF 10 Years Of Flying To The Stars\"": {
@@ -139636,7 +141498,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Carrie Mae Weems\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Cast a Diva\"": {
@@ -139644,7 +141506,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Cemile Sahin\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/esther-dischereits-neuer-roman-ist-nominiert/"
    ]
@@ -139654,11 +141516,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Chicxulub or The Devil's Flea\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Christoph Schlingensief\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/das-unvergessliche-gesicht-des-udo-kier/",
     "https://www.juedische-allgemeine.de/politik/debatte-um-pacelliallee-und-papst-pius-xii-geht-weiter/",
@@ -139678,11 +141540,11 @@
    ]
   },
   "Jüdische Allgemeine|\"Cloks Tik (experimental-pop/ch) + Husbandry (post-rock)\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Cloks Tik\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Colectivo Los Ingrávidos\"": {
@@ -139714,7 +141576,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Dana Lixenberg\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Daniel Benyamin (ghost-pop)\"": {
@@ -139770,7 +141632,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Dawoud Bey\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"De Profundis\"": {
@@ -139811,7 +141673,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Der Liebhaber\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/mazal-tov-a-b-jehoshua/",
     "https://www.juedische-allgemeine.de/kultur/meister-und-mentsch/",
@@ -140026,7 +141888,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Die Zarenbraut\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Die Zauberflöte\"": {
@@ -140053,7 +141915,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Dima Slobodeniouk and Yo-Yo Ma\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Diogo Strausz (bra)\"": {
@@ -140073,7 +141935,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Don Carlo\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Don Giovanni\"": {
@@ -140092,11 +141954,11 @@
    ]
   },
   "Jüdische Allgemeine|\"Dosenstolz (Punk/Dresden) + Eddie (Punk/Neuruppin)\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Drag, Desire and the City — Rolf von Bergmann. Photographs\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"ERECTION (punkrock\"": {
@@ -140116,7 +141978,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Elim Chan and Seong-Jin Cho with Prokofiev’s Second Piano Concerto\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Emily Carr\"": {
@@ -140124,7 +141986,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Emo Rock\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Eugen Onegin\"": {
@@ -140152,7 +142014,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Extreme Tension\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Faux Real + Dance Arts Center + The Nightclubs\"": {
@@ -140203,7 +142065,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Frida Zack\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Fräulein Else\"": {
@@ -140251,7 +142113,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Gerhard Richter\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/berlin-zeigt-100-werke-gerhard-richters/",
     "https://www.juedische-allgemeine.de/kultur/auschwitz-komitee-ehrt-gerhard-richter/",
@@ -140324,7 +142186,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Helen Levitt\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"History of Violence\"": {
@@ -140352,11 +142214,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Hospital der Geister\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Hospital of the Spirits\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"House of Hopes\"": {
@@ -140391,7 +142253,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Il barbiere di Siviglia\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Im Herzen der Gewalt (History of Violence)\"": {
@@ -140414,7 +142276,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Intrigue and Love\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"It's Britney\"": {
@@ -140437,7 +142299,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Jaguwar (shoegaze/noise-pop) & Crush Tones (indie-rock)\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Jakub Hrůša and Yuja Wang\"": {
@@ -140465,7 +142327,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Jazz at Berlin Philharmonic“Remember Esbjörn Svensson”\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Jazz at Berlin Philharmonic“Wanderlust” with Michael Wollny & Friends\"": {
@@ -140536,11 +142398,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Kabale und Liebe (Intrigue and Love)\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Kabale und Liebe\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/esoterik-und-intrigen/",
     "https://www.juedische-allgemeine.de/kultur/gepflegter-eskapismus/",
@@ -140551,7 +142413,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Katharina Sieverding\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/unsere-woche/ich-provoziere-fragen/"
    ]
@@ -140577,7 +142439,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Kirill Petrenko conducts “Hänsel und Gretel”\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Kirill Petrenko opens the Biennale of the Berliner Philharmoniker\"": {
@@ -140585,7 +142447,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Klaus Mäkelä and Yunchan Lim\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Kolonialismus erinnern\"": {
@@ -140666,7 +142528,7 @@
    ]
   },
   "Jüdische Allgemeine|\"La forza del destino\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"La traviata\"": {
@@ -140684,7 +142546,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Lauren Greenfield\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Le città di pianura\"": {
@@ -140733,7 +142595,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Los Baby Jaguars (psych / cumbia / latin funk\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Lost Highway\"": {
@@ -140784,7 +142646,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Malmequer & Friends\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Manon Lescaut\"": {
@@ -140796,7 +142658,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Maria Lassnig\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/sie-hat-gefuehlen-farbe-gegeben/",
     "https://www.juedische-allgemeine.de/kultur/kafka-und-die-kuenstler/"
@@ -140827,7 +142689,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Maurizio Cattelan\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/juedische-welt/rekordpreis-fuer-bildnis-elisabeth-lederer-bei-auktion/"
    ]
@@ -140845,7 +142707,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Miji Ih\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Music of Changes\"": {
@@ -140861,7 +142723,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Naima Bock\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Naledi Majola\"": {
@@ -140877,7 +142739,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Next Door\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/grenzenlos-uebergriffig/",
     "https://www.juedische-allgemeine.de/kultur/timothee-chalamet-bei-berlinale-erwartet/",
@@ -140887,7 +142749,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Nicolas Polli\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Nixon in China\"": {
@@ -140919,7 +142781,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Once around the world\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"One Human Minute\"": {
@@ -140979,7 +142841,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Paint it all! 2\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Palinstar (indie\"": {
@@ -141037,7 +142899,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Poledance (Emo Rock\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Porgy and Bess\"": {
@@ -141068,7 +142930,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Punk/Dresden) + Eddie (Punk/Neuruppin\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Punkrock/Oberbillig) + Pastor Gerald (Punkrock\"": {
@@ -141124,7 +142986,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Roger Ballen\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Rome with Kirill Petrenko and Ottorino Respighi\"": {
@@ -141136,11 +142998,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Rosa L.\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Ruin and Rush\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Ruin und Rausch\"": {
@@ -141154,7 +143016,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Ryuichi Sakamoto\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"SAVE A HORSE RIDE A COWGIRL\"": {
@@ -141162,7 +143024,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"SEASON FINALE\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"SHTËPI (post-punk\"": {
@@ -141186,7 +143048,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Schatten Reich\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Scratch Theater\"": {
@@ -141194,7 +143056,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Sempf (pop-punk/ HH) + Bistro 11 (PopPunk/CollegeRock/ Bln)\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Sense and Sensibility\"": {
@@ -141210,7 +143072,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Shilpa Gupta\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Sick and Tired\"": {
@@ -141218,7 +143080,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Siegmar Zacharias\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Simone Dede Ayivi & Kompliz*innen\"": {
@@ -141242,7 +143104,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Sophie Calle\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Spooky Paradise\"": {
@@ -141258,11 +143120,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Staatliche Ballett- und Artistikschule\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Stelios Kallinikou\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Susan Hiller\"": {
@@ -141272,11 +143134,11 @@
    ]
   },
   "Jüdische Allgemeine|\"Susanne Kriemann\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Sweeney Todd\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/trauer-um-theater-legende-stephen-sondheim/",
     "https://www.juedische-allgemeine.de/kultur/somewhere/"
@@ -141299,7 +143161,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"TWIN NOIR + HINFORT\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Taryn Simon\"": {
@@ -141310,7 +143172,7 @@
    ]
   },
   "Jüdische Allgemeine|\"Ten Thousand Hours\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Thaylo x URBAN SPREE\"": {
@@ -141350,11 +143212,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"The Cold Reminder (AT)\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"The Cold Reminder\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"The Dinner\"": {
@@ -141393,7 +143255,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"The International Abstraction\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"The Klittens (post-punk\"": {
@@ -141461,7 +143323,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"The Special Guests feat\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"The Three Escapes of Hannah Arendt\"": {
@@ -141500,11 +143362,11 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Thomas Billhardt\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Tiffany Sia\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Tool-Party #4\"": {
@@ -141555,7 +143417,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Ulay, Ulay & Abramović\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Unbestimmte Bewegung\"": {
@@ -141583,7 +143445,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"WHY NOT THE BEAR? #theCage\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"WISBORG Phantomschmerz Tour - BERLIN | Special Guest\"": {
@@ -141591,7 +143453,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"War Requiem\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/bilder-des-grauens/"
    ]
@@ -141616,7 +143478,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"Weihnachtstrinken mit\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Wenn ich an Deutschland denke*\"": {
@@ -141684,7 +143546,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"all over you\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"bln, r'n'b / soul / songwriter) Rec Release! + Anna Pančenko (folk-pop, bln\"": {
@@ -141708,7 +143570,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"experimental-pop/ch) + Husbandry (post-rock\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"grunge-gaze / garage-post-punk\"": {
@@ -141795,7 +143657,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"shoegaze/noise-pop) & Crush Tones (indie-rock\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"ska- + pop-punk) + Buster Beat (ska\"": {
@@ -141803,7 +143665,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|\"ugly duckling\"": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|\"Çağla Ilk in conversation with Marco Fusinato (in English)\"": {
@@ -141861,7 +143723,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|AT": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|Akhnaten": {
@@ -141912,7 +143774,7 @@
    ]
   },
   "Jüdische Allgemeine|Antikrist": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|Apart": {
@@ -141946,7 +143808,7 @@
    ]
   },
   "Jüdische Allgemeine|Bookpink": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|Bretter": {
@@ -141965,7 +143827,7 @@
    ]
   },
   "Jüdische Allgemeine|CURSED": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|Carmen": {
@@ -142058,7 +143920,7 @@
    ]
   },
   "Jüdische Allgemeine|Dosenstolz": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|EXXY": {
@@ -142208,7 +144070,7 @@
    ]
   },
   "Jüdische Allgemeine|Idomeneo": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/irgendwann-wird-wagner-auch-in-israel-gesungen/",
     "https://www.juedische-allgemeine.de/kultur/madonna-metal-west-side-story/",
@@ -142216,7 +144078,7 @@
    ]
   },
   "Jüdische Allgemeine|Jaguwar": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|Justices": {
@@ -142242,7 +144104,7 @@
    ]
   },
   "Jüdische Allgemeine|KKUBA102": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|KONVENT": {
@@ -142359,7 +144221,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|NEOZOON": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/israel/auf-die-schnelle-275/"
    ]
@@ -142436,7 +144298,7 @@
    ]
   },
   "Jüdische Allgemeine|Poledance": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/israel/auf-die-schnelle-165/"
    ]
@@ -142567,7 +144429,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|ZEITFENSTER": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/politik/israelische-experten-rechnen-mit-neuer-protestwelle-im-iran/",
     "https://www.juedische-allgemeine.de/israel/israelische-experten-rechnen-mit-fortsetzung-der-proteste/",
@@ -142676,7 +144538,7 @@
    "urls": []
   },
   "Jüdische Allgemeine|indie-folk/uk": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://www.juedische-allgemeine.de/kultur/ein-tag-am-strand/",
     "https://www.juedische-allgemeine.de/kultur/bob-dylan-der-geniale-sonderling/",
@@ -142685,9 +144547,9 @@
     "https://www.juedische-allgemeine.de/kultur/carole-king-die-lebende-legende/",
     "https://www.juedische-allgemeine.de/kultur/zwischen-den-welten-3/",
     "https://www.juedische-allgemeine.de/juedische-welt/angekommen-4/",
-    "https://www.juedische-allgemeine.de/kultur/adam-cohen-bringt-leonard-cohens-musik-nach-berlin/",
-    "https://www.juedische-allgemeine.de/juedische-welt/paul-simon-der-brueckenbauer/",
-    "https://www.juedische-allgemeine.de/kultur/carly-simon-das-phaenomen/"
+    "https://www.juedische-allgemeine.de/kultur/das-schlagende-herz-des-albums/",
+    "https://www.juedische-allgemeine.de/kultur/musikalisches-multitalent/",
+    "https://www.juedische-allgemeine.de/kultur/chanukka-fuer-die-ohren/"
    ]
   },
   "Jüdische Allgemeine|indie-pop": {
@@ -142759,7 +144621,7 @@
    ]
   },
   "Jüdische Allgemeine|materialistin": {
-   "at": 1796271654.833429,
+   "at": 1796660379.40103,
    "urls": []
   },
   "Jüdische Allgemeine|post-punk": {
@@ -148944,7 +150806,7 @@
    "urls": []
   },
   "The Berliner|\"2 Chapters Love\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"2 x Brahms\"": {
@@ -149144,7 +151006,7 @@
    "urls": []
   },
   "The Berliner|\"Berlin Release Show von Angela Aux w/ \"Das Nichts macht Kopien von sich selbst\" + TBA\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Berlin Review x Volksbühne\"": {
@@ -149252,11 +151114,11 @@
    "urls": []
   },
   "The Berliner|\"Cloks Tik (experimental-pop/ch) + Husbandry (post-rock)\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Cloks Tik\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Colectivo Los Ingrávidos\"": {
@@ -149412,11 +151274,11 @@
    "urls": []
   },
   "The Berliner|\"Die Dreigroschenoper (The Threepenny Opera)\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Die Dreigroschenoper\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Die Entführung aus dem Serail\"": {
@@ -149532,7 +151394,7 @@
    "urls": []
   },
   "The Berliner|\"ERECTION (punkrock\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Echnaton (Akhnaten)\"": {
@@ -149556,7 +151418,7 @@
    "urls": []
   },
   "The Berliner|\"Emo Rock\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Eugen Onegin\"": {
@@ -149732,15 +151594,15 @@
    "urls": []
   },
   "The Berliner|\"Hospital der Geister (Hospital of the Spirits)\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Hospital der Geister\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Hospital of the Spirits\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"House of Hopes\"": {
@@ -149784,7 +151646,7 @@
    "urls": []
   },
   "The Berliner|\"Intrigue and Love\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"It's Britney\"": {
@@ -149796,7 +151658,7 @@
    "urls": []
   },
   "The Berliner|\"Jaguwar (shoegaze/noise-pop) & Crush Tones (indie-rock)\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Jakub Hrůša and Yuja Wang\"": {
@@ -149876,11 +151738,11 @@
    "urls": []
   },
   "The Berliner|\"Kabale und Liebe (Intrigue and Love)\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Kabale und Liebe\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Katharina Sieverding\"": {
@@ -150008,7 +151870,7 @@
    "urls": []
   },
   "The Berliner|\"Los Baby Jaguars (psych / cumbia / latin funk\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Lost Highway\"": {
@@ -150268,7 +152130,7 @@
    "urls": []
   },
   "The Berliner|\"Poledance (Emo Rock\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Porgy and Bess\"": {
@@ -150356,7 +152218,7 @@
    "urls": []
   },
   "The Berliner|\"Rosa L.\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Ruin and Rush\"": {
@@ -150512,7 +152374,7 @@
    "urls": []
   },
   "The Berliner|\"TWIN NOIR + HINFORT\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Taryn Simon\"": {
@@ -150560,11 +152422,11 @@
    "urls": []
   },
   "The Berliner|\"The Cold Reminder (AT)\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"The Cold Reminder\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"The Dinner\"": {
@@ -150572,7 +152434,7 @@
    "urls": []
   },
   "The Berliner|\"The Dutch Women\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"The Farndale Avenue ..\"": {
@@ -150648,7 +152510,7 @@
    "urls": []
   },
   "The Berliner|\"The Special Guests feat\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"The Three Escapes of Hannah Arendt\"": {
@@ -150748,7 +152610,7 @@
    "urls": []
   },
   "The Berliner|\"WHY NOT THE BEAR? #theCage\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"WISBORG Phantomschmerz Tour - BERLIN | Special Guest\"": {
@@ -150768,7 +152630,7 @@
    "urls": []
   },
   "The Berliner|\"Weihnachtstrinken mit\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Wenn ich an Deutschland denke*\"": {
@@ -150800,7 +152662,7 @@
    "urls": []
   },
   "The Berliner|\"Wood In Di Fire\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"WorldLast Breaths from Aleppo\"": {
@@ -150828,7 +152690,7 @@
    "urls": []
   },
   "The Berliner|\"all over you\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"bln, r'n'b / soul / songwriter) Rec Release! + Anna Pančenko (folk-pop, bln\"": {
@@ -150852,7 +152714,7 @@
    "urls": []
   },
   "The Berliner|\"experimental-pop/ch) + Husbandry (post-rock\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"grunge-gaze / garage-post-punk\"": {
@@ -150928,7 +152790,7 @@
    "urls": []
   },
   "The Berliner|\"shoegaze/noise-pop) & Crush Tones (indie-rock\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"ska- + pop-punk) + Buster Beat (ska\"": {
@@ -150936,7 +152798,7 @@
    "urls": []
   },
   "The Berliner|\"ugly duckling\"": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|\"Çağla Ilk in conversation with Marco Fusinato (in English)\"": {
@@ -150972,7 +152834,7 @@
    "urls": []
   },
   "The Berliner|AT": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Akhnaten": {
@@ -151004,7 +152866,7 @@
    "urls": []
   },
   "The Berliner|Bookpink": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Bretter": {
@@ -151092,11 +152954,11 @@
    "urls": []
   },
   "The Berliner|Heimsuchung": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Heimsuchung (Visitation)": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Idomeneo": {
@@ -151104,7 +152966,7 @@
    "urls": []
   },
   "The Berliner|Jaguwar": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Justices": {
@@ -151196,7 +153058,7 @@
    "urls": []
   },
   "The Berliner|Poledance": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Quivers": {
@@ -151248,7 +153110,7 @@
    "urls": []
   },
   "The Berliner|Visitation": {
-   "at": 1795873046.137808,
+   "at": 1796660379.40103,
    "urls": []
   },
   "The Berliner|Whippets": {
@@ -151593,7 +153455,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Berliner Philharmoniker EnsemblesLet’s jazz\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Berliner Philharmoniker EnsemblesPhilharmonic String Quartet with Beethoven\"": {
@@ -151661,7 +153523,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Cast a Diva\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/ritterbands-klassikwelt-20-lockdown-auf-der-insel/"
    ]
@@ -151855,7 +153717,7 @@
    ]
   },
   "klassik-begeistert|\"Der goldene Hahn\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/nikolai-rimski-korsakow-der-goldene-hahn-komische-oper-berlin-28-januar-2024-premiere/",
     "https://klassik-begeistert.de/der-goldene-hahn-nikolai-rimsky-korsakow-deutsches-nationaltheater-weimar-5-november-2022-premiere/",
@@ -151932,7 +153794,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Die Entführung aus dem Serail\" Deutsche Oper Berlin": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Die Gehaltserhöhung\"": {
@@ -152026,7 +153888,7 @@
    ]
   },
   "klassik-begeistert|\"Die Zauberflöte\" Staatsoper Linden": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/kb-im-gespraech-mit-kady-evanyshyn-und-hubert-kowalczyk-hamburgische-staatsoper-16-oktober-2026/"
    ]
@@ -152048,11 +153910,11 @@
    "urls": []
   },
   "klassik-begeistert|\"Diogo Strausz (bra)\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Diogo Strausz\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Disrupt the Default\"": {
@@ -152080,8 +153942,9 @@
    ]
   },
   "klassik-begeistert|\"Don Giovanni\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
+    "https://klassik-begeistert.de/wiener-kammerorchester-alma-deutscher-don-giovanni-wiener-konzerthaus-mozartsaal-28-november-2026/",
     "https://klassik-begeistert.de/grosse-stimmen-1-gundula-janowitz-2-august-1937-lyrischer-sopran-klassik-begeistert-de-22-november-2026/",
     "https://klassik-begeistert.de/cecilia-bartoli-glucks-orfeo-ed-euridice-staatsoper-unter-den-linden-berlin-12-november-2026/",
     "https://klassik-begeistert.de/hillary-hahn-omer-meir-wellber-bruch-mozart-schumann-die-glocke-5-november-2026/"
@@ -152288,11 +154151,11 @@
    "urls": []
   },
   "klassik-begeistert|\"Gustavo Dudamel and Mitsuko Uchida\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Gustavo Dudamel conducts Mahler’s Seventh Symphony\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"HANDS LABEL NIGHT BERLIN 2027\"": {
@@ -152324,7 +154187,7 @@
    ]
   },
   "klassik-begeistert|\"Hansel and Gretel\" Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/die-mittwoch-presse-25-dezember-2024-1-weihnachtstag-christtag/",
     "https://klassik-begeistert.de/die-mittwoch-presse-1-mai-2024/"
@@ -152392,13 +154255,13 @@
    ]
   },
   "klassik-begeistert|\"Hänsel und Gretel\" Deutsche Oper Berlin": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/kb-im-gespraech-mit-kady-evanyshyn-und-hubert-kowalczyk-hamburgische-staatsoper-16-oktober-2026/"
    ]
   },
   "klassik-begeistert|\"Hänsel und Gretel\" Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/grigori-frid-das-tagebuch-der-anne-frank-a-graphic-opera-nest-neue-staatsoper-im-kuenstlerhaus-18-oktober-2026/"
    ]
@@ -152490,7 +154353,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Jazz at Berlin Philharmonic“Wanderlust” with Michael Wollny & Friends\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Jeder stirbt für sich allein (Every Man Dies Alone)\"": {
@@ -152567,7 +154430,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Kirill Gerstein\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/kirill-gerstein-klavier-frankfurter-opern-und-museumsorchester-thomas-guggeis-alte-oper-frankfurt-9-maerz-2026/",
     "https://klassik-begeistert.de/ravel-festival-2025-urrugne-eglise-saint-vincent-1-september-2025/"
@@ -152619,11 +154482,10 @@
    ]
   },
   "klassik-begeistert|\"La Bohème\" Staatsoper Linden": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
-    "https://klassik-begeistert.de/liederabend-des-internationalen-opernstudios-staatsoper-unter-den-linden-27-oktober-2026/",
-    "https://klassik-begeistert.de/richard-wagner-der-fliegende-hollaender-inszenierung-philipp-stoelzl-musiktheater-an-der-wien-20-oktober-2026/",
-    "https://klassik-begeistert.de/kb-im-gespraech-mit-kady-evanyshyn-und-hubert-kowalczyk-hamburgische-staatsoper-16-oktober-2026/"
+    "https://klassik-begeistert.de/grosse-stimmen-3-anna-netrebko-klassik-begeistert-de-6-november-2026/",
+    "https://klassik-begeistert.de/liederabend-des-internationalen-opernstudios-staatsoper-unter-den-linden-27-oktober-2026/"
    ]
   },
   "klassik-begeistert|\"La Calisto\"": {
@@ -152642,7 +154504,7 @@
    ]
   },
   "klassik-begeistert|\"La Vestale\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/premiere-gaspare-spontini-la-vestale-sonya-yoncheva-staatsoper-unter-den-linden-berlin-26-september-2026/",
     "https://klassik-begeistert.de/spielzeitpraesentation-2026-staatsoper-unter-den-linden-klassik-begeistert-de-2-september-2026/"
@@ -152662,8 +154524,10 @@
    ]
   },
   "klassik-begeistert|\"La bohème\" Deutsche Oper Berlin": {
-   "at": 1795703372.923008,
-   "urls": []
+   "at": 1796660379.40103,
+   "urls": [
+    "https://klassik-begeistert.de/grosse-stimmen-3-anna-netrebko-klassik-begeistert-de-6-november-2026/"
+   ]
   },
   "klassik-begeistert|\"La forza del destino\"": {
    "at": 1795703372.923008,
@@ -152688,10 +154552,10 @@
    ]
   },
   "klassik-begeistert|\"La traviata\" Deutsche Oper Berlin": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
-    "https://klassik-begeistert.de/kb-im-gespraech-mit-kady-evanyshyn-und-hubert-kowalczyk-hamburgische-staatsoper-16-oktober-2026/",
-    "https://klassik-begeistert.de/die-mittwoch-presse-14-oktober-2026/"
+    "https://klassik-begeistert.de/grosse-stimmen-3-anna-netrebko-klassik-begeistert-de-6-november-2026/",
+    "https://klassik-begeistert.de/weihnachtskonzerte-sir-john-eliot-gardiner-daniel-harding-wiener-konzerthaus-3-4-dezember-2026/"
    ]
   },
   "klassik-begeistert|\"La traviata\" Staatsoper Linden": {
@@ -152744,7 +154608,7 @@
    ]
   },
   "klassik-begeistert|\"Les pêcheurs de perles\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Les pêcheurs de perles\" Staatsoper Linden": {
@@ -152812,7 +154676,7 @@
    ]
   },
   "klassik-begeistert|\"Madama Butterfly\" Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/premiere-giacomo-puccini-madama-butterfly-andrea-breth-giacomo-puccini-madama-butterfly/"
    ]
@@ -152834,12 +154698,11 @@
    "urls": []
   },
   "klassik-begeistert|\"Manon Lescaut\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
+    "https://klassik-begeistert.de/grosse-stimmen-3-anna-netrebko-klassik-begeistert-de-6-november-2026/",
     "https://klassik-begeistert.de/die-kameliendame-ballett-von-john-neumeier-hamburgische-staatsoper-25-oktober-2026/",
-    "https://klassik-begeistert.de/die-kameliendame-ballett-von-john-neumeier-hamburgische-staatsoper-hamburg-ballett-21-oktober-2026/",
-    "https://klassik-begeistert.de/spielzeitpraesentation-2026-staatsoper-unter-den-linden-klassik-begeistert-de-2-september-2026/",
-    "https://klassik-begeistert.de/puccini-eine-hoerbiographie-von-joerg-handstein-klassik-begeistert-de-6-august/"
+    "https://klassik-begeistert.de/die-kameliendame-ballett-von-john-neumeier-hamburgische-staatsoper-hamburg-ballett-21-oktober-2026/"
    ]
   },
   "klassik-begeistert|\"Manon Lescaut\" Staatsoper Linden": {
@@ -153007,7 +154870,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Organ matinee with Alma Bettencourt\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Organ matinee with Isabelle Demers\"": {
@@ -153023,7 +154886,7 @@
    "urls": []
   },
   "klassik-begeistert|\"OriginalklangIl Caravaggio and Camille Delaforge\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"OriginalklangIl pomo d’oro & Jakub Józef Orliński\"": {
@@ -153031,7 +154894,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Originalklang“Vivaldi e Venezia”\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Orpheus in der Unterwelt\"": {
@@ -153043,7 +154906,7 @@
    ]
   },
   "klassik-begeistert|\"Orpheus in der Unterwelt\" Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/orpheus-in-der-unterwelt-jacques-offenbach-komische-oper-berlin-schillertheater-9-oktober/",
     "https://klassik-begeistert.de/jacques-offenbach-les-contes-dhoffmann-staatsoper-unter-den-linden-berlin-premiere-16-november-2025/",
@@ -153058,7 +154921,7 @@
    ]
   },
   "klassik-begeistert|\"Orpheus in the Underworld\" Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"P.O. BOX (FR) | „The 25th-Something Anniversary Tour“ + guest\"": {
@@ -153089,11 +154952,11 @@
    "urls": []
   },
   "klassik-begeistert|\"Piano recital with Daniil Trifonov\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Piano recital with Leif Ove AndsnesBeethoven’s legacy\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Piano recital with Yuja Wang\"": {
@@ -153125,7 +154988,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Porgy and Bess\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/cd-gramola-ikonen-13-15-strauss-heifetz-gershwin-klassik-beggeistert-de-30-september-2026/"
    ]
@@ -153163,7 +155026,7 @@
    "urls": []
   },
   "klassik-begeistert|\"QuartetFinale of the Beethoven cycle with the Quatuor Ébène\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Queen of Spades\"": {
@@ -153233,7 +155096,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Russian Modernism with Christian Tetzlaff and Paavo Järvi\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Ryuichi Sakamoto\"": {
@@ -153338,7 +155201,7 @@
    "urls": []
   },
   "klassik-begeistert|\"St Matthew Passion\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"St Matthew Passion\" Deutsche Oper Berlin": {
@@ -153416,7 +155279,7 @@
    "urls": []
   },
   "klassik-begeistert|\"The Abduction from the Seraglio\" Deutsche Oper Berlin": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"The Arsonists (Biedermann und die Brandstifter)\"": {
@@ -153480,7 +155343,7 @@
    "urls": []
   },
   "klassik-begeistert|\"The Golden Cockerel\"": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/blu-ray-rezension-nikolay-rimsky-korsakov-the-golden-cockerel-klassik-begeistert-de/"
    ]
@@ -153598,7 +155461,7 @@
    "urls": []
   },
   "klassik-begeistert|\"Treading the boards\" Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|\"Tristan und Isolde\"": {
@@ -153997,7 +155860,7 @@
    ]
   },
   "klassik-begeistert|Bretter Komische Oper": {
-   "at": 1795703372.923008,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/albert-lortzing-zar-und-zimmermann-deutsche-oper-berlin-premiere-20-juni-2026/",
     "https://klassik-begeistert.de/cabaret-musik-von-john-kander-inszenierung-claus-guth-residenztheater-muenchen-13-maerz-2026/",
@@ -154190,14 +156053,13 @@
    "urls": []
   },
   "klassik-begeistert|KONVENT": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
+    "https://klassik-begeistert.de/grosse-stimmen-2-birgit-nilsson-1918-2005-und-eva-marton-1943-klassik-begeistert-de-4-dezember-2026/",
     "https://klassik-begeistert.de/gustav-mahler-sinfonie-nr-2-auferstehung-paavo-jaervi-klassik-begeistert-de-13-november-2026/",
     "https://klassik-begeistert.de/schostakowitsch-und-strawinsky-teodor-currentzis-philharmonie-berlin-10-november-2026/",
     "https://klassik-begeistert.de/klassik-begeistert-tosca-aus-berlin-im-forumopera-com-klassik-begeistert-de-3-november-2026/",
-    "https://klassik-begeistert.de/schweitzers-klassikwelt-175-und-immer-wieder-britten-klassik-begeistert-de-27-oktober-2026/",
-    "https://klassik-begeistert.de/kaija-saariaho-hush-mahler-sinfonie-nr-1-susanna-maelkki-alte-oper-frankfurt-23-oktober-2026/",
-    "https://klassik-begeistert.de/tonhalle-orchester-zuerich-nathalie-stutzmann-christina-nilsson-tonhalle-zuerich-21-oktober-2026/"
+    "https://klassik-begeistert.de/schweitzers-klassikwelt-175-und-immer-wieder-britten-klassik-begeistert-de-27-oktober-2026/"
    ]
   },
   "klassik-begeistert|KOROWA": {
@@ -154259,7 +156121,7 @@
    "urls": []
   },
   "klassik-begeistert|Matthäus-Passion": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/interview-jose-cura-im-gespraech-mit-klassik-begeistert-teil-ii-klassik-begeistert-de-17-november-2026/",
     "https://klassik-begeistert.de/karl-richter-bach-sacred-works-klassik-begeistert-de-1-oktober-2026/",
@@ -154313,11 +156175,13 @@
    ]
   },
   "klassik-begeistert|Norma": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
+    "https://klassik-begeistert.de/marek-janowski-wagner-und-brucker-koelner-philharmonie-27-november-2026/",
+    "https://klassik-begeistert.de/cuarteto-quiroga-arriga-koelner-philharmonie-25-november-2026/",
+    "https://klassik-begeistert.de/klassik-begeistert-im-gespraech-mit-szymon-nehring-pianist-klassik-begeistert-de-26-november-2026/",
     "https://klassik-begeistert.de/ebenezer-eine-weihnachtsgeschichte-klassik-begeistert-de-19-november-2026/",
-    "https://klassik-begeistert.de/interview-jose-cura-im-gespraech-mit-klassik-begeistert-teil-i-klassik-begeistert-de-16-november-2026/",
-    "https://klassik-begeistert.de/thomas-borchert-der-vampir-am-klavier-deutsches-haus-flensburg-31-oktober-2026/"
+    "https://klassik-begeistert.de/interview-jose-cura-im-gespraech-mit-klassik-begeistert-teil-i-klassik-begeistert-de-16-november-2026/"
    ]
   },
   "klassik-begeistert|Norma Staatsoper Linden": {
@@ -154422,7 +156286,7 @@
    ]
   },
   "klassik-begeistert|Semele": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/semele-georg-friedrich-haendel-michael-spyres-und-jakub-jozef-orlinski-nationaltheater-muenchen-25-september-2026/"
    ]
@@ -154455,13 +156319,12 @@
    ]
   },
   "klassik-begeistert|Tannhäuser": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
     "https://klassik-begeistert.de/interview-jose-cura-im-gespraech-mit-klassik-begeistert-teil-ii-klassik-begeistert-de-17-november-2026/",
     "https://klassik-begeistert.de/dornroeschen-ein-animationsgeladenes-spektakel-premiere-hamburgische-staatsoper-8-november-2026/",
     "https://klassik-begeistert.de/wagner-mozart-dvorak-stadttheater-flensburg-8-november-2026/",
-    "https://klassik-begeistert.de/interview-hans-juergen-mende-klassik-auf-wunsch-klassik-begeistert-de-1-november-2026/",
-    "https://klassik-begeistert.de/tonhalle-orchester-zuerich-nathalie-stutzmann-christina-nilsson-tonhalle-zuerich-21-oktober-2026/"
+    "https://klassik-begeistert.de/interview-hans-juergen-mende-klassik-auf-wunsch-klassik-begeistert-de-1-november-2026/"
    ]
   },
   "klassik-begeistert|Tannhäuser Staatsoper Linden": {
@@ -154497,8 +156360,9 @@
    ]
   },
   "klassik-begeistert|Turandot": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
+    "https://klassik-begeistert.de/grosse-stimmen-2-birgit-nilsson-1918-2005-und-eva-marton-1943-klassik-begeistert-de-4-dezember-2026/",
     "https://klassik-begeistert.de/sommereggers-klassikwelt-298-zum-100-geburtstag-von-leonie-rysanek-klassik-begeistert-de/"
    ]
   },
@@ -154527,16 +156391,15 @@
    ]
   },
   "klassik-begeistert|bra": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": [
-    "https://klassik-begeistert.de/grosse-stimmen-1-gundula-janowitz-2-august-1937-lyrischer-sopran-klassik-begeistert-de-22-november-2026/",
-    "https://klassik-begeistert.de/joshua-hyde-saxophone-antoine-alerini-klavier-klassik-begeistert-de-25-november-2026/",
-    "https://klassik-begeistert.de/la-boheme-von-giacomo-puccini-harish-shankar-schleswig-holsteinisches-landestheater-24-november-2026/",
-    "https://klassik-begeistert.de/benjamin-bernheim-jules-massenet-werther-klassik-begeistert-de-24-november-2026/",
-    "https://klassik-begeistert.de/schweitzers-klassikwelt-177-die-oper-tiefland-klassik-begeistert-de-24-november-2026/",
-    "https://klassik-begeistert.de/royal-concertgebouw-orchestra-klaus-maekelae-musikverein-wien-19-20-november-2026/",
-    "https://klassik-begeistert.de/premiere-giacomo-puccini-madama-butterfly-andrea-breth-giacomo-puccini-madama-butterfly/",
-    "https://klassik-begeistert.de/ensemble-phoenix-munich-zwischen-mars-und-venus-xix-somnia-bayerisches-nationalmuseum-muenchen-22-november-2026/"
+    "https://klassik-begeistert.de/grosse-stimmen-3-anna-netrebko-klassik-begeistert-de-6-november-2026/",
+    "https://klassik-begeistert.de/ballettabend-neue-welten-edvin-revazov-und-justin-peck-hamburgische-staatsoper-5-dezember-2026-premiere/",
+    "https://klassik-begeistert.de/paavo-jaervi-schubert-symphonies-n0-1-3-klassik-begeistert-de-6-dezember-2026/",
+    "https://klassik-begeistert.de/weihnachtskonzerte-sir-john-eliot-gardiner-daniel-harding-wiener-konzerthaus-3-4-dezember-2026/",
+    "https://klassik-begeistert.de/quatuor-ebene-beethoven-streichquartette-wiener-konzerthaus-mozart-saal-3-dezember-2026/",
+    "https://klassik-begeistert.de/netrebko-koepeczi-misi-boros-liszt-und-bartok-wiener-konzerthaus-2-dezember-2026/",
+    "https://klassik-begeistert.de/grosse-stimmen-2-birgit-nilsson-1918-2005-und-eva-marton-1943-klassik-begeistert-de-4-dezember-2026/"
    ]
   },
   "klassik-begeistert|electro-punk": {
@@ -154560,7 +156423,7 @@
    "urls": []
   },
   "klassik-begeistert|hubris": {
-   "at": 1795618702.745956,
+   "at": 1796660379.40103,
    "urls": []
   },
   "klassik-begeistert|indie-folk/uk": {
@@ -154641,7 +156504,7 @@
    "urls": []
   },
   "taz|\"2 Chapters Love\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/verweis/!5977617/"
    ]
@@ -154689,7 +156552,7 @@
    "urls": []
   },
   "taz|\"60 Minuten\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/US-Forensiker-widerspricht-Suizid-These/!6230922/",
     "https://taz.de/Repraesentative-Befragung/!6228319/",
@@ -155010,7 +156873,7 @@
    "urls": []
   },
   "taz|\"Biedermann und die Brandstifter\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/wortwechsel/!5946310/",
     "https://taz.de/tazde/!5899094/",
@@ -155163,7 +157026,7 @@
    ]
   },
   "taz|\"Cloks Tik\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Colectivo Los Ingrávidos\"": {
@@ -155360,7 +157223,7 @@
    ]
   },
   "taz|\"Der fliegende Holländer\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Oper-Der-Fliegende-Hollaender-in-Berlin/!6224762/",
     "https://taz.de/Seltsamkeiten-des-Nahverkehrs/!6150651/",
@@ -155618,11 +157481,11 @@
    ]
   },
   "taz|\"Die Wildente (The Wild Duck)\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Die Wildente\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/79-Theaterfestival-Avignon/!6098686/",
     "https://taz.de/Kinoempfehlungen-fuer-Berlin/!5967544/",
@@ -155651,7 +157514,7 @@
    ]
   },
   "taz|\"Die Zauberflöte\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Zum-Tod-von-Janosch/!6227330/",
     "https://taz.de/Kindliche-Kleintierforschung/!6217883/",
@@ -155692,11 +157555,11 @@
    "urls": []
   },
   "taz|\"Diogo Strausz (bra)\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Diogo Strausz\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Disrupt the Default\"": {
@@ -155978,7 +157841,7 @@
    "urls": []
   },
   "taz|\"Gier (Crave)\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Die-Muehsal-des-Mosaikstein-Suchens/!1209440/",
     "https://taz.de/Tussen-Tod-und-Rituale/!1210069/"
@@ -156085,7 +157948,7 @@
    ]
   },
   "taz|\"History of Violence\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Chris-Brown-erneut-verurteilt/!6225093/",
     "https://taz.de/sieben-sachen/!5868221/",
@@ -156108,11 +157971,11 @@
    "urls": []
   },
   "taz|\"Hospital der Geister (Hospital of the Spirits)\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Hospital der Geister\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Nachruf-auf-Schauspieler-Udo-Kier/!6132099/",
     "https://taz.de/Hospital-der-Geister-als-Theaterstueck/!6075849/",
@@ -156127,7 +157990,7 @@
    ]
   },
   "taz|\"Hospital of the Spirits\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"House of Hopes\"": {
@@ -156186,11 +158049,11 @@
    ]
   },
   "taz|\"Im Herzen der Gewalt (History of Violence)\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Im Herzen der Gewalt\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Diskussion-mit-queeren-linken-Autoren/!6199166/",
     "https://taz.de/Theatertipps-der-Woche/!5805282/",
@@ -156220,7 +158083,7 @@
    ]
   },
   "taz|\"Intrigue and Love\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"It's Britney\"": {
@@ -156365,11 +158228,11 @@
    ]
   },
   "taz|\"Kabale und Liebe (Intrigue and Love)\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Kabale und Liebe\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Kabale-und-Liebe-am-Deutschen-Theater/!6234473/",
     "https://taz.de/Die-Wahrheit/!6199779/",
@@ -156528,7 +158391,7 @@
    "urls": []
   },
   "taz|\"La bohème\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Kinotipp-der-Woche/!6084556/",
     "https://taz.de/Puccini-Oper-in-Bremen/!6054099/",
@@ -156757,7 +158620,7 @@
    ]
   },
   "taz|\"Marek Janowski conducts Bruckner’s Eighth\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Maria Lassnig\"": {
@@ -157051,7 +158914,7 @@
    "urls": []
   },
   "taz|\"Piano recital with Yuja Wang\"": {
-   "at": 1795960053.132436,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Piece of Changes\"": {
@@ -157133,11 +158996,11 @@
    ]
   },
   "taz|\"Qui a tué mon père (Who killed my father)\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Qui a tué mon père\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Die-Geschichte-des-geschundenen-Koerpers/!5522137/",
     "https://taz.de/Annabelle-HirschAir-de-Paris/!5509253/"
@@ -157167,11 +159030,11 @@
    ]
   },
   "taz|\"Read the Room with Ana Teixeira Pinto\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Reading List Berlin\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Roger Ballen\"": {
@@ -157498,7 +159361,7 @@
    ]
   },
   "taz|\"T-Boy on Grindr\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"THE SIRES (UK) + VISTA VISION (Berlin)\"": {
@@ -157525,7 +159388,7 @@
    "urls": []
   },
   "taz|\"TWIN NOIR + HINFORT\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Taryn Simon\"": {
@@ -157556,11 +159419,11 @@
    "urls": []
   },
   "taz|\"The Arsonists (Biedermann und die Brandstifter)\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"The Arsonists\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"The Art of Asking Your Boss for a Raise\"": {
@@ -157585,15 +159448,15 @@
    ]
   },
   "taz|\"The Cassandra Complex - Special Guests\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"The Cold Reminder (AT)\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"The Cold Reminder\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"The Dinner\"": {
@@ -157620,7 +159483,7 @@
    "urls": []
   },
   "taz|\"The Flying Dutchman\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Ausgehen-und-rumstehen-von-Katja-Kollmann/!5969502/",
     "https://taz.de/Klischeefreies-Kiffen-in-Groningen/!5648812/",
@@ -157683,7 +159546,7 @@
    "urls": []
   },
   "taz|\"The Nutcracker\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/US-Trompeter-Steve-Lands/!6089052/",
     "https://taz.de/!5650888/",
@@ -157745,7 +159608,7 @@
    ]
   },
   "taz|\"The Special Guests feat\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/stefan-tommek-saenger-von-kensington-road/!267328/"
    ]
@@ -157786,7 +159649,7 @@
    ]
   },
   "taz|\"The Wild Duck\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"Thomas Billhardt\"": {
@@ -157849,7 +159712,7 @@
    ]
   },
   "taz|\"Twins in Colour\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"UK) + VISTA VISION (Berlin\"": {
@@ -157959,7 +159822,7 @@
    ]
   },
   "taz|\"Who killed my father\"": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|\"William Forsythe II\"": {
@@ -157975,7 +159838,7 @@
    "urls": []
   },
   "taz|\"Wood In Di Fire\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/freitag-13-maerz-2020/!5670139/",
     "https://taz.de/freitag-10-januar-2020/!5653769/",
@@ -158010,7 +159873,7 @@
    "urls": []
   },
   "taz|\"all over you\"": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/One-of-these-days-these-boots-are-gonna-walk-all-over-you/!700967/",
     "https://taz.de/Das-Paradies-im-Kokon/!1153840/",
@@ -158169,18 +160032,18 @@
    ]
   },
   "taz|AT": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
+    "https://taz.de/Letzte-Nahost-Reise-als-Bundespraesident/!6236656/",
+    "https://taz.de/Eine-Seefahrt-die-ist-schmutzig/!6231885/",
+    "https://taz.de/Queerness-im-Islam/!6231865/",
     "https://taz.de/Lobbyismus-bei-der-Klimakonferenz/!6232144/",
-    "https://taz.de/Briefe-an-das-Morgen/!6223587/",
     "https://taz.de/Kindheit-von-Freddie-Mercury/!6223542/",
+    "https://taz.de/Briefe-an-das-Morgen/!6223587/",
     "https://taz.de/tv-programm/!6231031/",
     "https://taz.de/Blaue-Welle-bei-den-US-Midterms/!6226893/",
     "https://taz.de/TV-Programm/!6225275/",
-    "https://taz.de/Historiker-ueber-Wikingerlegenden/!6223664/",
-    "https://taz.de/Tod-von-RJ-Mitte/!6221227/",
-    "https://taz.de/tv-programm/!6219580/",
-    "https://taz.de/Buergerkrieg-in-Mali/!6219566/"
+    "https://taz.de/Historiker-ueber-Wikingerlegenden/!6223664/"
    ]
   },
   "taz|Akhnaten": {
@@ -158304,7 +160167,7 @@
    ]
   },
   "taz|CURSED": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Horrorfilm-Kinki-Cursed-Land/!6230970/",
     "https://taz.de/Album-Full-Moon-von-Moonchild-Sanelly/!6062436/",
@@ -158356,7 +160219,7 @@
    ]
   },
   "taz|Crave": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Droge-Monkey-Dust/!6198959/",
     "https://taz.de/Horrorroman-Verbrenn-das-Negativ/!6144989/",
@@ -158481,8 +160344,9 @@
    ]
   },
   "taz|Gier": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
+    "https://taz.de/Jahresrueckblick-Film-von-Tim-Caspar-Boehme/!6233116/",
     "https://taz.de/Testspielpleite-der-DFB-Auswahl/!6234464/",
     "https://taz.de/Comeback-von-Johnny-Depp-mit-Ebenezer/!6233018/",
     "https://taz.de/Neuer-Bundeshaushalt/!6227792/",
@@ -158491,8 +160355,7 @@
     "https://taz.de/TV-Programm/!6228849/",
     "https://taz.de/tv-programm/!6228335/",
     "https://taz.de/Nach-dem-US-Midterms/!6224222/",
-    "https://taz.de/Album-und-Tour-von-Die-Verlierer/!6227526/",
-    "https://taz.de/tv-programm/!6226610/"
+    "https://taz.de/Album-und-Tour-von-Die-Verlierer/!6227526/"
    ]
   },
   "taz|Hamlet": {
@@ -158541,7 +160404,7 @@
    ]
   },
   "taz|Heimsuchung": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Debatte-ueber-Rapper-Macklemore/!6215254/",
     "https://taz.de/Selbstbewusst-und-unverstellt/!6213542/",
@@ -158621,7 +160484,7 @@
    "urls": []
   },
   "taz|KONVENT": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/SPD-in-der-Krise/!6218249/",
     "https://taz.de/Sozialisten-in-Frankreich/!6220856/",
@@ -158636,7 +160499,7 @@
    ]
   },
   "taz|KOROWA": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": []
   },
   "taz|Kintsugi": {
@@ -158682,7 +160545,7 @@
    ]
   },
   "taz|LLL": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Antifaschismus-in-Rheinland-Pfalz/!6163906/",
     "https://taz.de/Wenn-die-alte-Ordnung-wiederhergestellt-wird/!6072505/",
@@ -158832,18 +160695,18 @@
    ]
   },
   "taz|Opening": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
+    "https://taz.de/Die-Anfaenge-des-Punk/!6231875/",
     "https://taz.de/Neuordnung-der-Kulturszene-in-Georgien/!6233421/",
     "https://taz.de/Kuenstliche-Intelligenz/!6227845/",
     "https://taz.de/Kuenstlerische-Sabotage-in-Berlin/!6232681/",
     "https://taz.de/Versorgungssicherheit-und-Nachhaltigkeit/!6231795/",
     "https://taz.de/Grosser-Berliner-Verlagspreis/!6231209/",
-    "https://taz.de/Neu-im-Abgeordnetenhaus-fuer-Die-Linke/!6227261/",
     "https://taz.de/Riskante-Wette-auf-KI/!6232434/",
+    "https://taz.de/Neu-im-Abgeordnetenhaus-fuer-Die-Linke/!6227261/",
     "https://taz.de/Kuenstliche-Intelligenz-und-Arbeit/!6211497/",
-    "https://taz.de/Geschlechtstests-im-Sport/!6223508/",
-    "https://taz.de/Keynote-ueber-Bedrohung-durch-Big-Tech/!6215570/"
+    "https://taz.de/Geschlechtstests-im-Sport/!6223508/"
    ]
   },
   "taz|Otello": {
@@ -158945,7 +160808,7 @@
    "urls": []
   },
   "taz|Salome": {
-   "at": 1796166759.026605,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Neuordnung-der-Kulturszene-in-Georgien/!6233421/",
     "https://taz.de/Gesundheitswesen-in-Afrika/!6197789/",
@@ -159031,7 +160894,7 @@
    ]
   },
   "taz|Tosca": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Buergergesellschaft-in-der-Ukraine/!6108913/",
     "https://taz.de/Mezzosopran/!6111071/",
@@ -159061,7 +160924,7 @@
    ]
   },
   "taz|Visitation": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/Judenverfolgung-in-der-Nazi-Zeit/!5865427/",
     "https://taz.de/Hamburger-Erzbischof-Stefan-Hesse/!5801966/",
@@ -159106,7 +160969,7 @@
    ]
   },
   "taz|bra": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/tv-programm/!6234077/",
     "https://taz.de/TV-Programm/!6232176/",
@@ -159181,7 +161044,7 @@
    ]
   },
   "taz|hubris": {
-   "at": 1796055231.33773,
+   "at": 1796660379.40103,
    "urls": [
     "https://taz.de/sonntag-1-maerz-2020/!5665696/",
     "https://taz.de/zwischen-den-rillen/!5501558/",
@@ -159350,124 +161213,125 @@
  },
  "sources": {
   "ArtReview (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 20,
    "ok": true,
-   "seconds": 1.4
+   "seconds": 1.1
   },
   "Berlin Art Link (RSS)": {
    "at": "2026-12-06T13:57:40+00:00",
    "count": 12,
-   "ok": true,
+   "last_try": "2026-12-07T16:19:39+00:00",
+   "ok": false,
    "seconds": 2.1
   },
   "Berliner Zeitung (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 100,
+   "ok": true,
+   "seconds": 2.4
+  },
+  "Berliner Zeitung (sitemap)": {
+   "at": "2026-12-07T16:19:39+00:00",
+   "count": 26,
+   "ok": true,
+   "seconds": 126.2
+  },
+  "Deutschlandfunk Kultur (RSS)": {
+   "at": "2026-12-07T16:19:39+00:00",
+   "count": 170,
+   "ok": true,
+   "seconds": 6.4
+  },
+  "FAZ (RSS)": {
+   "at": "2026-12-07T16:19:39+00:00",
+   "count": 18,
    "ok": true,
    "seconds": 1.7
   },
-  "Berliner Zeitung (sitemap)": {
-   "at": "2026-12-06T13:57:40+00:00",
-   "count": 26,
-   "ok": true,
-   "seconds": 75.7
-  },
-  "Deutschlandfunk Kultur (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
-   "count": 170,
-   "ok": true,
-   "seconds": 6.1
-  },
-  "FAZ (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
-   "count": 18,
-   "ok": true,
-   "seconds": 1.3
-  },
   "Jüdische Allgemeine (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 20,
    "ok": true,
-   "seconds": 4.9
+   "seconds": 5.0
   },
   "Monopol (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 13,
    "ok": true,
-   "seconds": 1.6
+   "seconds": 1.7
   },
   "SZ (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 15,
    "ok": true,
-   "seconds": 1.4
+   "seconds": 1.7
   },
   "Tagesspiegel (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 100,
    "ok": true,
-   "seconds": 1.9
+   "seconds": 1.5
   },
   "Tagesspiegel (sitemap)": {
-   "at": "2026-12-06T13:57:40+00:00",
-   "count": 262,
+   "at": "2026-12-07T16:19:39+00:00",
+   "count": 267,
    "ok": true,
-   "seconds": 6.2
+   "seconds": 7.6
   },
   "The Berliner": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 51,
    "ok": true,
    "seconds": 11.8
   },
   "Welt (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 30,
    "ok": true,
-   "seconds": 1.3
+   "seconds": 1.5
   },
   "Zeit (RSS)": {
    "at": "2026-11-15T12:17:45+00:00",
    "count": 15,
-   "last_try": "2026-12-06T13:57:40+00:00",
+   "last_try": "2026-12-07T16:19:39+00:00",
    "ok": false,
    "seconds": 1.2
   },
   "enrich": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "ok": true,
    "pages": 0
   },
   "klassik-begeistert (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 23,
    "ok": true,
-   "seconds": 5.7
+   "seconds": 6.2
   },
   "rbb24 (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 112,
    "ok": true,
-   "seconds": 2.0
+   "seconds": 2.1
   },
   "search": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "ok": true,
    "queries": 3617,
-   "results": 1356
+   "results": 395
   },
   "taz (RSS)": {
-   "at": "2026-12-06T13:57:40+00:00",
+   "at": "2026-12-07T16:19:39+00:00",
    "count": 48,
    "ok": true,
-   "seconds": 2.0
+   "seconds": 2.4
   },
   "tip Berlin": {
-   "at": "2026-12-06T13:57:40+00:00",
-   "count": 341,
+   "at": "2026-12-07T16:19:39+00:00",
+   "count": 342,
    "ok": true,
-   "seconds": 10.8
+   "seconds": 5.4
   }
  },
  "version": 3,
