@@ -47,6 +47,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Ensemble",
+  "title": "The Picture of Dorian Gray (Das Bildnis des Dorian Gray)",
+  "url": "https://www.berliner-ensemble.de/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
+  "opens": "2026-12-16",
+  "aliases": [
+   "The Picture of Dorian Gray",
+   "Das Bildnis des Dorian Gray"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Sophiensæle",
   "title": "María F. Giacaman Hasbún: ghostbox – caja fantasma",
   "url": "https://sophiensaele.com/en/stueck/ghostbox-caja-fantasma",
@@ -134,6 +145,14 @@
   "title": "60 Minuten: A Visual Diary",
   "url": "https://www.volksbuehne-berlin.de/en/series-and-projects/20-minuten/60-minuten-a-visual-diary/",
   "opens": "2027-01-14",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schaubühne",
+  "title": "Stereophonic",
+  "url": "https://www.schaubuehne.de/en/produktionen/stereophonic.html?ID_Vorstellung=7346&m=398",
+  "opens": "2027-01-15",
   "aliases": []
  },
  {
@@ -239,17 +258,6 @@
   "aliases": [
    "Happening",
    "Das Ereignis"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "The Picture of Dorian Gray (Das Bildnis des Dorian Gray)",
-  "url": "https://www.berliner-ensemble.de/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
-  "opens": "2027-02-04",
-  "aliases": [
-   "The Picture of Dorian Gray",
-   "Das Bildnis des Dorian Gray"
   ]
  },
  {
@@ -484,6 +492,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "OriginalklangBaroque Christmas music with Les Accents",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57071/",
+  "opens": "2026-12-08",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "ANTILLECTUAL (punkrock, NL) + GOOD VIEWS, BAD NEWS (punkrock, BLN)",
   "url": "https://www.schokoladen-mitte.de/#e20261208",
@@ -612,14 +628,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "House of Hopes",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261212-1930/",
-  "opens": "2026-12-12",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Maxim Gorki Theater",
   "title": "Back to the Present. New Version",
   "url": "https://www.gorki.de/en/back-to-the-present",
@@ -653,6 +661,14 @@
   "title": "TWIN NOIR + HINFORT",
   "url": "https://www.urbanspree.com/program/concerts/twin-noir-hinfort-urban-spree,-berlin.html",
   "opens": "2026-12-12",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "House of Hopes",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261213-1800/",
+  "opens": "2026-12-13",
   "aliases": []
  },
  {
@@ -1316,6 +1332,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Piano recital with Bertrand Chamayou",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57092/",
+  "opens": "2027-01-19",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "L'Orne (post-rock, nl) & Dusk Saffron (shoegaze, bln)",
   "url": "https://www.schokoladen-mitte.de/?page=4#e20270120",
@@ -1415,11 +1439,27 @@
   "aliases": []
  },
  {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Organ matinee with Wayne Marshall",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57097/",
+  "opens": "2027-01-24",
+  "aliases": []
+ },
+ {
   "kind": "expo",
   "venue": "Fotografiska Berlin",
   "title": "Paul McCartney — Photographs 1963–64: Eyes of the Storm",
   "url": "https://berlin.fotografiska.com/en/exhibitions/paul-mccartney",
   "opens": "2027-01-24",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "WorldLast Breaths from Aleppo",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57100/",
+  "opens": "2027-01-25",
   "aliases": []
  },
  {
@@ -1788,6 +1828,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Beethoven cycle with the Quatuor Ébène",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57109/",
+  "opens": "2027-02-16",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Alien Chicks (post-punk/london) + Bellevue Blood (alt-indie)",
   "url": "https://www.schokoladen-mitte.de/?page=6#e20270217",
@@ -2017,6 +2065,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "Organ matinee with Alma Bettencourt",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57123/",
+  "opens": "2027-03-14",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Chéri Chéri (glam-rock, paris)",
   "url": "https://www.schokoladen-mitte.de/?page=7#e20270318",
@@ -2083,6 +2139,14 @@
   "title": "Semele",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/semele/",
   "opens": "2027-03-20",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "OriginalklangIl Caravaggio and Camille Delaforge",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57126/",
+  "opens": "2027-03-21",
   "aliases": []
  },
  {
@@ -2232,6 +2296,14 @@
  {
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
+  "title": "Berliner Philharmoniker EnsemblesLet’s jazz – Bolero Berlin",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57138/",
+  "opens": "2027-04-13",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
   "title": "Kirill Gerstein, Andrés Orozco-Estrada and the Chamber Orchestra of Europe with Beethoven and Schumann",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57140/",
   "opens": "2027-04-14",
@@ -2376,6 +2448,14 @@
   "venue": "Staatsoper Unter den Linden",
   "title": "La Vestale",
   "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-vestale.27273/",
+  "opens": "2027-04-30",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "QuartetFinale of the Beethoven cycle with the Quatuor Ébène",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57152/",
   "opens": "2027-04-30",
   "aliases": []
  },
@@ -2661,6 +2741,14 @@
  {
   "kind": "theatre",
   "venue": "Berliner Philharmoniker",
+  "title": "Organ matinee with Isabelle Demers",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57179/",
+  "opens": "2027-06-13",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
   "title": "2 x Brahms: Yuja Wang and the Mahler Chamber Orchestra",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57180/",
   "opens": "2027-06-15",
@@ -2714,6 +2802,14 @@
   "title": "Jazz at Berlin Philharmonic“Remember Esbjörn Svensson”",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57183/",
   "opens": "2027-06-19",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Philharmoniker",
+  "title": "WorldSenegal meets Sweden & the Zawose Queens",
+  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57185/",
+  "opens": "2027-06-22",
   "aliases": []
  },
  {
