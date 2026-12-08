@@ -12,17 +12,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "Twelfth Night (Was ihr wollt)",
-  "url": "https://www.berliner-ensemble.de/en/production/twelfth-night-was-ihr-wollt",
-  "opens": "2026-12-08",
-  "aliases": [
-   "Twelfth Night",
-   "Was ihr wollt"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "HAU Hebbel am Ufer",
   "title": "KIDS",
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/boris-nikitin-kids/",
@@ -454,14 +443,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Chamäleon Berlin",
-  "title": "Kintsugi",
-  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-08",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Deutsches Theater",
   "title": "Deutscher Herbst (German Autumn)",
   "url": "https://www.deutschestheater.de/en/program/productions/deutscher-herbst",
@@ -473,14 +454,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "OriginalklangBaroque Christmas music with Les Accents",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57071/",
-  "opens": "2026-12-08",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "ANTILLECTUAL (punkrock, NL) + unease (HC/ Potsdam)",
   "url": "https://www.schokoladen-mitte.de/#e20261208",
@@ -489,6 +462,14 @@
    "ANTILLECTUAL",
    "punkrock, NL) + unease (HC/ Potsdam"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Chamäleon Berlin",
+  "title": "Kintsugi",
+  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
+  "opens": "2026-12-09",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -664,14 +645,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Nabucco",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
-  "opens": "2026-12-14",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Volksbühne",
   "title": "Mononoke",
   "url": "https://www.volksbuehne-berlin.de/en/productions/mononoke/20261215-1930/",
@@ -739,6 +712,14 @@
   "venue": "Deutsches Theater",
   "title": "Rosa L.",
   "url": "https://www.deutschestheater.de/en/program/productions/rosa-l",
+  "opens": "2026-12-17",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Nabucco",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
   "opens": "2026-12-17",
   "aliases": []
  },
@@ -1586,7 +1567,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Whippets (grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln)",
-  "url": "https://www.schokoladen-mitte.de/?page=4#e20270130",
+  "url": "https://www.schokoladen-mitte.de/?page=5#e20270130",
   "opens": "2027-01-30",
   "aliases": [
    "Whippets",
@@ -2031,7 +2012,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "DORFTERROR (Punkrock/Oberbillig) + Pastor Gerald (Punkrock)",
-  "url": "https://www.schokoladen-mitte.de/?page=6#e20270306",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270306",
   "opens": "2027-03-06",
   "aliases": [
    "DORFTERROR",
@@ -2360,7 +2341,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Marla Moya (Americana, Soft-Rock, Psychedelic Folk)",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270421",
+  "url": "https://www.schokoladen-mitte.de/?page=8#e20270421",
   "opens": "2027-04-21",
   "aliases": [
    "Marla Moya",
