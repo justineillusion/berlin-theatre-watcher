@@ -36,17 +36,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "The Picture of Dorian Gray (Das Bildnis des Dorian Gray)",
-  "url": "https://www.berliner-ensemble.de/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
-  "opens": "2026-12-16",
-  "aliases": [
-   "The Picture of Dorian Gray",
-   "Das Bildnis des Dorian Gray"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Sophiensæle",
   "title": "María F. Giacaman Hasbún: ghostbox – caja fantasma",
   "url": "https://sophiensaele.com/en/stueck/ghostbox-caja-fantasma",
@@ -239,6 +228,17 @@
   "aliases": [
    "Happening",
    "Das Ereignis"
+  ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Ensemble",
+  "title": "The Picture of Dorian Gray (Das Bildnis des Dorian Gray)",
+  "url": "https://www.berliner-ensemble.de/en/production/picture-dorian-gray-das-bildnis-des-dorian-gray",
+  "opens": "2027-02-04",
+  "aliases": [
+   "The Picture of Dorian Gray",
+   "Das Bildnis des Dorian Gray"
   ]
  },
  {
@@ -443,14 +443,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Chamäleon Berlin",
-  "title": "Kintsugi",
-  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-09",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Deutsches Theater",
   "title": "Die Holländerinnen (The Dutch Women)",
   "url": "https://www.deutschestheater.de/en/program/productions/die-hollaenderinnen",
@@ -476,6 +468,14 @@
   "title": "Berlin Release Show von Angela Aux w/ \"Das Nichts macht Kopien von sich selbst\" + TBA",
   "url": "https://www.schokoladen-mitte.de/#e20261209",
   "opens": "2026-12-09",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Chamäleon Berlin",
+  "title": "Kintsugi",
+  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
+  "opens": "2026-12-10",
   "aliases": []
  },
  {
