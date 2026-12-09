@@ -438,30 +438,8 @@
   "venue": "Maxim Gorki Theater",
   "title": "The Hearing Trumpet",
   "url": "https://www.gorki.de/en/the-hearing-trumpet",
-  "opens": "2026-12-08",
+  "opens": "2026-12-09",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Deutscher Herbst (German Autumn)",
-  "url": "https://www.deutschestheater.de/en/program/productions/deutscher-herbst",
-  "opens": "2026-12-08",
-  "aliases": [
-   "Deutscher Herbst",
-   "German Autumn"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "ANTILLECTUAL (punkrock, NL) + unease (HC/ Potsdam)",
-  "url": "https://www.schokoladen-mitte.de/#e20261208",
-  "opens": "2026-12-08",
-  "aliases": [
-   "ANTILLECTUAL",
-   "punkrock, NL) + unease (HC/ Potsdam"
-  ]
  },
  {
   "kind": "theatre",
@@ -491,14 +469,6 @@
   "aliases": [
    "Die Entführung aus dem Serail"
   ]
- },
- {
-  "kind": "theatre",
-  "venue": "Berliner Philharmoniker",
-  "title": "QuartetBeethoven cycle with the Quatuor Ébène",
-  "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57073/",
-  "opens": "2026-12-09",
-  "aliases": []
  },
  {
   "kind": "theatre",
@@ -571,16 +541,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Orpheus in the Underworld",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
-  "opens": "2026-12-11",
-  "aliases": [
-   "Orpheus in der Unterwelt"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Wood In Di Fire (rocksteady / reggae / jamaican jazz)",
   "url": "https://www.schokoladen-mitte.de/#e20261211",
@@ -596,6 +556,14 @@
   "title": "KOROWA — A Night of Live & Dark Sounds",
   "url": "https://www.urbanspree.com/program/concerts/korowa-—-a-night-of-live-and-dark-sounds.html",
   "opens": "2026-12-11",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "House of Hopes",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261212-1930/",
+  "opens": "2026-12-12",
   "aliases": []
  },
  {
@@ -637,10 +605,10 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "House of Hopes",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261213-1800/",
-  "opens": "2026-12-13",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "Nabucco",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
+  "opens": "2026-12-14",
   "aliases": []
  },
  {
@@ -717,14 +685,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "Nabucco",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/nabucco.15505/",
-  "opens": "2026-12-17",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Maxime Pascal makes his debut with Berlioz’s “L’Enfance du Christ”",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57079/",
@@ -794,7 +754,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "The Special Guests feat. Willie Ocean",
-  "url": "https://www.schokoladen-mitte.de/?page=2#e20261219",
+  "url": "https://www.schokoladen-mitte.de/#e20261219",
   "opens": "2026-12-19",
   "aliases": []
  },
@@ -882,6 +842,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Jeder stirbt für sich allein (Every Man Dies Alone)",
+  "url": "https://www.deutschestheater.de/en/program/productions/jeder-stirbt-fuer-sich-allein",
+  "opens": "2026-12-25",
+  "aliases": [
+   "Jeder stirbt für sich allein",
+   "Every Man Dies Alone"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Weihnachtstrinken mit: Klinge Komplex (rap, le) & Carmel Zoum (singer/dj/solar-punk) live",
   "url": "https://www.schokoladen-mitte.de/?page=2#e20261225",
@@ -907,10 +878,13 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Weihnachtstrinken II mit: Menstruationsmassaker (feminist punk, x-berg) + tba",
+  "title": "Weihnachtstrinken II mit: Menstruationsmassaker (feminist punk, x-berg) & Krankenschwester (queer-indie / punk-pop)",
   "url": "https://www.schokoladen-mitte.de/?page=2#e20261226",
   "opens": "2026-12-26",
-  "aliases": []
+  "aliases": [
+   "Weihnachtstrinken II mit: Menstruationsmassaker",
+   "feminist punk, x-berg) & Krankenschwester (queer-indie / punk-pop"
+  ]
  },
  {
   "kind": "theatre",
@@ -952,6 +926,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Deutscher Herbst (German Autumn)",
+  "url": "https://www.deutschestheater.de/en/program/productions/deutscher-herbst",
+  "opens": "2026-12-30",
+  "aliases": [
+   "Deutscher Herbst",
+   "German Autumn"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Berliner Ensemble",
   "title": "The Arsonists (Biedermann und die Brandstifter)",
   "url": "https://www.berliner-ensemble.de/en/production/arsonists-biedermann-und-die-brandstifter",
@@ -979,8 +964,29 @@
  },
  {
   "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Das Dinner (The Dinner)",
+  "url": "https://www.deutschestheater.de/en/program/productions/das-dinner",
+  "opens": "2026-12-31",
+  "aliases": [
+   "Das Dinner",
+   "The Dinner"
+  ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Orpheus in the Underworld",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
+  "opens": "2026-12-31",
+  "aliases": [
+   "Orpheus in der Unterwelt"
+  ]
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Van Urst/Fevering + Third Lung (weirdo mutant punk, mmbrs milemarker, big eater) + tba live",
+  "title": "Van Urst/Fevering (indie/post-punk) + Third Lung (weirdo mutant punk) + Big Gainer (synth-punk) live",
   "url": "https://www.schokoladen-mitte.de/?page=2#e20261231",
   "opens": "2026-12-31",
   "aliases": []
@@ -1003,6 +1009,17 @@
   "url": "https://www.urbanspree.com/program/concerts/hands-label-night-berlin-2027.html",
   "opens": "2027-01-02",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schokoladen",
+  "title": "Slowraw (indie rock, alternative) + Lucy Francesca Dron (alternative, shoegaze)",
+  "url": "https://www.schokoladen-mitte.de/?page=3#e20270104",
+  "opens": "2027-01-04",
+  "aliases": [
+   "Slowraw",
+   "indie rock, alternative) + Lucy Francesca Dron (alternative, shoegaze"
+  ]
  },
  {
   "kind": "theatre",
@@ -1087,6 +1104,14 @@
    "Death Party",
    "garage-punk, us) + Bikinizone (synth-punk, bln"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Berliner Ensemble",
+  "title": "#Motherfuckinghood",
+  "url": "https://www.berliner-ensemble.de/en/production/motherfuckinghood",
+  "opens": "2027-01-08",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -1247,17 +1272,6 @@
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/gn-mc-guy-nader-maria-campos-time-takes-the-time-time-takes/",
   "opens": "2027-01-16",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Jeder stirbt für sich allein (Every Man Dies Alone)",
-  "url": "https://www.deutschestheater.de/en/program/productions/jeder-stirbt-fuer-sich-allein",
-  "opens": "2027-01-16",
-  "aliases": [
-   "Jeder stirbt für sich allein",
-   "Every Man Dies Alone"
-  ]
  },
  {
   "kind": "theatre",
