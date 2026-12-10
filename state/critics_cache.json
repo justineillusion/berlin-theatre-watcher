@@ -2,7 +2,7 @@
  "listings": {
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble": {
    "0": {
-    "at": 1796840056.8604453,
+    "at": 1796933002.9314485,
     "items": [
      {
       "date": "5. Dezember 2026.",
@@ -789,7 +789,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele": {
    "0": {
-    "at": 1796840092.2941117,
+    "at": 1796933039.3495524,
     "items": [
      {
       "date": "13. November 2026.",
@@ -1003,7 +1003,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/chamaeleon-berlin": {
    "0": {
-    "at": 1796840088.6779158,
+    "at": 1796933035.0746076,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -1027,7 +1027,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin": {
    "0": {
-    "at": 1796840067.3032813,
+    "at": 1796933014.1497483,
     "items": [
      {
       "date": "28. November 2026.",
@@ -1829,7 +1829,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/english-theatre-berlin": {
    "0": {
-    "at": 1796840086.2672756,
+    "at": 1796933032.7047205,
     "items": [
      {
       "date": "Berlin, 31. Mai 2018.",
@@ -1863,7 +1863,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin": {
    "0": {
-    "at": 1796840077.9826279,
+    "at": 1796933024.91517,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -2565,7 +2565,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin": {
    "0": {
-    "at": 1796840072.113318,
+    "at": 1796933019.2972786,
     "items": [
      {
       "date": "4. Dezember 2026.",
@@ -3367,7 +3367,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin": {
    "0": {
-    "at": 1796840051.4279165,
+    "at": 1796932997.0901356,
     "items": [
      {
       "date": "25. Oktober 2026.",
@@ -4169,7 +4169,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin": {
    "0": {
-    "at": 1796840083.2795935,
+    "at": 1796933029.7928474,
     "items": [
      {
       "date": "26. November 2026.",
@@ -4454,7 +4454,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin": {
    "0": {
-    "at": 1796840062.3210573,
+    "at": 1796933008.6987083,
     "items": [
      {
       "date": "26. November 2026.",
@@ -5322,6 +5322,16 @@
    ],
    "theater_ok": true
   },
+  "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/inter-alia-berliner-ensemble-susanne-wolff-inszeniert-suzie-millers-gerichtsdrama": {
+   "at": 1796933043.697085,
+   "published": 1796554242.0,
+   "scores": [
+    0.8438,
+    0.0,
+    0.8734
+   ],
+   "theater_ok": true
+  },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble/motherfuckinghood-berliner-ensemble-claude-de-demo-und-jorinde-droese-mit-einem-abend-ueber-mutterschaft": {
    "at": 1794147000.9520671,
    "published": 1706970343.0,
@@ -5489,7 +5499,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk": {
-   "at": 1796840095.9011345,
+   "at": 1796933043.7488065,
    "published": 1795857104.0,
    "scores": [
     0.0,
@@ -5641,7 +5651,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/alles-glueck-der-welt-volksbuehne-berlin-lena-brasch-inszeniert-ein-generationenkonflikt-musical-frei-nach-einem-bisher-unveroeffentlichten-drehbuch-von-thomas-brasch": {
-   "at": 1796840096.573535,
+   "at": 1796933043.7974565,
    "published": 1795680279.0,
    "scores": [
     -0.6,
@@ -12925,6 +12935,10 @@
    "at": 1795138153.2488785,
    "results": []
   },
+  "Los Baby Jaguars": {
+   "at": 1796933217.7109396,
+   "results": []
+  },
   "Los Baby Jaguars (psych / cumbia / latin funk, bln), 2 sets!": {
    "at": 1796840305.0532563,
    "results": []
@@ -15042,7 +15056,7 @@
    "results": []
   },
   "Who killed my father": {
-   "at": 1796478264.4232857,
+   "at": 1796933201.5944674,
    "results": []
   },
   "WorldKlezmer, Hora and love songs with She’Koyokh and Çiğdem Aslan": {
