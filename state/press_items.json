@@ -435,59 +435,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Maxim Gorki Theater",
-  "title": "The Hearing Trumpet",
-  "url": "https://www.gorki.de/en/the-hearing-trumpet",
-  "opens": "2026-12-09",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Die Holländerinnen (The Dutch Women)",
-  "url": "https://www.deutschestheater.de/en/program/productions/die-hollaenderinnen",
-  "opens": "2026-12-09",
-  "aliases": [
-   "Die Holländerinnen",
-   "The Dutch Women"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "The Abduction from the Seraglio",
-  "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
-  "opens": "2026-12-09",
-  "aliases": [
-   "Die Entführung aus dem Serail"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "Berlin Release Show von Angela Aux w/ \"Das Nichts macht Kopien von sich selbst\" + TBA",
-  "url": "https://www.schokoladen-mitte.de/#e20261209",
-  "opens": "2026-12-09",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Chamäleon Berlin",
-  "title": "Kintsugi",
-  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-10",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsoper Unter den Linden",
-  "title": "La Bohème",
-  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-boheme.24/",
-  "opens": "2026-12-10",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "Around the World in 80 Days",
   "url": "https://deutscheoperberlin.de/en_EN/production/around-the-world-in-80-days.1385725",
@@ -514,10 +461,10 @@
  },
  {
   "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "ERECTION (punkrock, Regensburg) + Träsh",
-  "url": "https://www.schokoladen-mitte.de/#e20261210",
-  "opens": "2026-12-10",
+  "venue": "Chamäleon Berlin",
+  "title": "Kintsugi",
+  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
+  "opens": "2026-12-11",
   "aliases": []
  },
  {
@@ -560,14 +507,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "House of Hopes",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261212-1930/",
-  "opens": "2026-12-12",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Maxim Gorki Theater",
   "title": "Back to the Present. New Version",
   "url": "https://www.gorki.de/en/back-to-the-present",
@@ -587,6 +526,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Staatsoper Unter den Linden",
+  "title": "La Bohème",
+  "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/la-boheme.24/",
+  "opens": "2026-12-12",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Komische Oper Berlin",
   "title": "Eugene Onegin",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/eugene-onegin/",
@@ -601,6 +548,14 @@
   "title": "TWIN NOIR + HINFORT",
   "url": "https://www.urbanspree.com/program/concerts/twin-noir-hinfort-urban-spree,-berlin.html",
   "opens": "2026-12-12",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "House of Hopes",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261213-1800/",
+  "opens": "2026-12-13",
   "aliases": []
  },
  {
@@ -694,10 +649,13 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Los Baby Jaguars (psych / cumbia / latin funk, bln), 2 sets!",
+  "title": "Los Baby Jaguars (psych / cumbia / latin funk, bln) + Chow Chow Disco (disco/funk/glam/bln)",
   "url": "https://www.schokoladen-mitte.de/#e20261217",
   "opens": "2026-12-17",
-  "aliases": []
+  "aliases": [
+   "Los Baby Jaguars",
+   "psych / cumbia / latin funk, bln) + Chow Chow Disco (disco/funk/glam/bln"
+  ]
  },
  {
   "kind": "theatre",
@@ -730,6 +688,16 @@
   "url": "https://www.acud-theater.de/programm/5741-why-not-the-bear-thecage.html",
   "opens": "2026-12-18",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "The Abduction from the Seraglio",
+  "url": "https://deutscheoperberlin.de/en_EN/production/the-abduction-from-the-seraglio.1383413",
+  "opens": "2026-12-18",
+  "aliases": [
+   "Die Entführung aus dem Serail"
+  ]
  },
  {
   "kind": "theatre",
@@ -788,7 +756,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Jaguwar (shoegaze/noise-pop) & Crush Tones (indie-rock)",
-  "url": "https://www.schokoladen-mitte.de/?page=2#e20261221",
+  "url": "https://www.schokoladen-mitte.de/#e20261221",
   "opens": "2026-12-21",
   "aliases": [
    "Jaguwar",
@@ -823,6 +791,14 @@
    "Poledance",
    "Emo Rock, Alternative Pop) + Milo030 (Alternative Rock"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Maxim Gorki Theater",
+  "title": "The Hearing Trumpet",
+  "url": "https://www.gorki.de/en/the-hearing-trumpet",
+  "opens": "2026-12-23",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -861,14 +837,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "Alles Glück der Welt",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/vb04-alles-glueck-der-welt/20261226-1930/",
-  "opens": "2026-12-26",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "La traviata",
   "url": "https://deutscheoperberlin.de/en_EN/production/la-traviata.1385739",
@@ -891,7 +859,7 @@
   "venue": "Berliner Ensemble",
   "title": "Die Dreigroschenoper (The Threepenny Opera)",
   "url": "https://www.berliner-ensemble.de/en/inszenierung/die-dreigroschenoper",
-  "opens": "2026-12-27",
+  "opens": "2026-12-28",
   "aliases": [
    "Die Dreigroschenoper",
    "The Threepenny Opera"
@@ -964,27 +932,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Das Dinner (The Dinner)",
-  "url": "https://www.deutschestheater.de/en/program/productions/das-dinner",
-  "opens": "2026-12-31",
-  "aliases": [
-   "Das Dinner",
-   "The Dinner"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Orpheus in the Underworld",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
-  "opens": "2026-12-31",
-  "aliases": [
-   "Orpheus in der Unterwelt"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Van Urst/Fevering (indie/post-punk) + Third Lung (weirdo mutant punk) + Big Gainer (synth-punk) live",
   "url": "https://www.schokoladen-mitte.de/?page=2#e20261231",
@@ -1012,9 +959,17 @@
  },
  {
   "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "Alles Glück der Welt",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/vb04-alles-glueck-der-welt/20270103-1800/",
+  "opens": "2027-01-03",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Slowraw (indie rock, alternative) + Lucy Francesca Dron (alternative, shoegaze)",
-  "url": "https://www.schokoladen-mitte.de/?page=3#e20270104",
+  "url": "https://www.schokoladen-mitte.de/?page=2#e20270104",
   "opens": "2027-01-04",
   "aliases": [
    "Slowraw",
@@ -1107,30 +1062,11 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "#Motherfuckinghood",
-  "url": "https://www.berliner-ensemble.de/en/production/motherfuckinghood",
-  "opens": "2027-01-08",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Staatsoper Unter den Linden",
   "title": "Tosca",
   "url": "https://www.staatsoper-berlin.de/en/veranstaltungen/tosca.23/",
   "opens": "2027-01-08",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Echnaton (Akhnaten)",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/akhnaten-echnaton/",
-  "opens": "2027-01-09",
-  "aliases": [
-   "Echnaton",
-   "Akhnaten"
-  ]
  },
  {
   "kind": "theatre",
@@ -1266,6 +1202,14 @@
   ]
  },
  {
+  "kind": "expo",
+  "venue": "Fotografiska Berlin",
+  "title": "Anna Tiessen — Kommando Korn",
+  "url": "https://berlin.fotografiska.com/en/exhibitions/anna-tiessen",
+  "opens": "2027-01-15",
+  "aliases": []
+ },
+ {
   "kind": "theatre",
   "venue": "HAU Hebbel am Ufer",
   "title": "TIME TAKES THE TIME TIME TAKES",
@@ -1293,7 +1237,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Angelika Express (indie punk, köln) + Power Müsli of Death (punkrock, berlin)",
-  "url": "https://www.schokoladen-mitte.de/?page=4#e20270116",
+  "url": "https://www.schokoladen-mitte.de/?page=3#e20270116",
   "opens": "2027-01-16",
   "aliases": [
    "Angelika Express",
@@ -1318,6 +1262,17 @@
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57091/",
   "opens": "2027-01-17",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Die Holländerinnen (The Dutch Women)",
+  "url": "https://www.deutschestheater.de/en/program/productions/die-hollaenderinnen",
+  "opens": "2027-01-18",
+  "aliases": [
+   "Die Holländerinnen",
+   "The Dutch Women"
+  ]
  },
  {
   "kind": "theatre",
@@ -1380,6 +1335,17 @@
   "url": "https://www.schokoladen-mitte.de/?page=4#e20270121",
   "opens": "2027-01-21",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Echnaton (Akhnaten)",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/akhnaten-echnaton/",
+  "opens": "2027-01-22",
+  "aliases": [
+   "Echnaton",
+   "Akhnaten"
+  ]
  },
  {
   "kind": "theatre",
@@ -1581,7 +1547,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Whippets (grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln)",
-  "url": "https://www.schokoladen-mitte.de/?page=5#e20270130",
+  "url": "https://www.schokoladen-mitte.de/?page=4#e20270130",
   "opens": "2027-01-30",
   "aliases": [
    "Whippets",
@@ -2026,7 +1992,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "DORFTERROR (Punkrock/Oberbillig) + Pastor Gerald (Punkrock)",
-  "url": "https://www.schokoladen-mitte.de/?page=7#e20270306",
+  "url": "https://www.schokoladen-mitte.de/?page=6#e20270306",
   "opens": "2027-03-06",
   "aliases": [
    "DORFTERROR",
@@ -2355,7 +2321,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Marla Moya (Americana, Soft-Rock, Psychedelic Folk)",
-  "url": "https://www.schokoladen-mitte.de/?page=8#e20270421",
+  "url": "https://www.schokoladen-mitte.de/?page=7#e20270421",
   "opens": "2027-04-21",
   "aliases": [
    "Marla Moya",
