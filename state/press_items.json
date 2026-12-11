@@ -435,24 +435,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "Around the World in 80 Days",
-  "url": "https://deutscheoperberlin.de/en_EN/production/around-the-world-in-80-days.1385725",
-  "opens": "2026-12-10",
-  "aliases": [
-   "In 80 Tagen um die Welt"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Madama Butterfly",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/madama-butterfly/",
-  "opens": "2026-12-10",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Berliner Philharmoniker",
   "title": "Marek Janowski conducts Bruckner’s Eighth",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57074/",
@@ -701,6 +683,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Madama Butterfly",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/madama-butterfly/",
+  "opens": "2026-12-18",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Staatsballett Berlin",
   "title": "2 Chapters Love",
   "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html",
@@ -929,6 +919,16 @@
   "url": "https://chamaeleonberlin.com/en/shows/new-years-eve-at-chamaeleon-berlin/",
   "opens": "2026-12-31",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Orpheus in the Underworld",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
+  "opens": "2026-12-31",
+  "aliases": [
+   "Orpheus in der Unterwelt"
+  ]
  },
  {
   "kind": "theatre",
@@ -2260,6 +2260,16 @@
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57138/",
   "opens": "2027-04-13",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "Around the World in 80 Days",
+  "url": "https://deutscheoperberlin.de/en_EN/production/around-the-world-in-80-days.1385725",
+  "opens": "2027-04-14",
+  "aliases": [
+   "In 80 Tagen um die Welt"
+  ]
  },
  {
   "kind": "theatre",
