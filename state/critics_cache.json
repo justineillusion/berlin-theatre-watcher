@@ -2,7 +2,7 @@
  "listings": {
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-ensemble": {
    "0": {
-    "at": 1796933002.9314485,
+    "at": 1797023683.2244031,
     "items": [
      {
       "date": "5. Dezember 2026.",
@@ -789,7 +789,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/berliner-festspiele": {
    "0": {
-    "at": 1796933039.3495524,
+    "at": 1797023721.4679189,
     "items": [
      {
       "date": "13. November 2026.",
@@ -1003,7 +1003,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/chamaeleon-berlin": {
    "0": {
-    "at": 1796933035.0746076,
+    "at": 1797023717.1080658,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -1027,7 +1027,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin": {
    "0": {
-    "at": 1796933014.1497483,
+    "at": 1797023694.7507596,
     "items": [
      {
       "date": "28. November 2026.",
@@ -1829,7 +1829,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/english-theatre-berlin": {
    "0": {
-    "at": 1796933032.7047205,
+    "at": 1797023714.1269803,
     "items": [
      {
       "date": "Berlin, 31. Mai 2018.",
@@ -1863,7 +1863,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/hau-berlin": {
    "0": {
-    "at": 1796933024.91517,
+    "at": 1797023705.8615036,
     "items": [
      {
       "date": "11. Juni 2026.",
@@ -2565,7 +2565,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/maxim-gorki-theater-berlin": {
    "0": {
-    "at": 1796933019.2972786,
+    "at": 1797023700.5633004,
     "items": [
      {
       "date": "4. Dezember 2026.",
@@ -3367,7 +3367,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/schaubuehne-berlin": {
    "0": {
-    "at": 1796932997.0901356,
+    "at": 1797023677.5846825,
     "items": [
      {
       "date": "25. Oktober 2026.",
@@ -4169,7 +4169,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/sophiensaele-berlin": {
    "0": {
-    "at": 1796933029.7928474,
+    "at": 1797023711.322558,
     "items": [
      {
       "date": "26. November 2026.",
@@ -4454,7 +4454,7 @@
   },
   "/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin": {
    "0": {
-    "at": 1796933008.6987083,
+    "at": 1797023688.9469163,
     "items": [
      {
       "date": "26. November 2026.",
@@ -5499,7 +5499,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/kabale-und-liebe-deutsches-theater-berlin-anne-lenk": {
-   "at": 1796933043.7488065,
+   "at": 1797023725.403592,
    "published": 1795857104.0,
    "scores": [
     0.0,
@@ -5651,7 +5651,7 @@
    "theater_ok": true
   },
   "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/volksbuehne-am-rosa-luxemburg-platz-berlin/alles-glueck-der-welt-volksbuehne-berlin-lena-brasch-inszeniert-ein-generationenkonflikt-musical-frei-nach-einem-bisher-unveroeffentlichten-drehbuch-von-thomas-brasch": {
-   "at": 1796933043.7974565,
+   "at": 1797023725.6500869,
    "published": 1795680279.0,
    "scores": [
     -0.6,
@@ -5814,6 +5814,16 @@
   }
  },
  "searches": {
+  "2 Chapters Love": {
+   "at": 1797023937.7172189,
+   "results": [
+    [
+     "Festival Theaterformen 2018 \"Watch & Write\" – Ismael Fayed on \"Saigon\" by Caroline Guiela Nguyen and Les Hommes Approximatifs",
+     "https://nachtkritik.de/nachtkritiken/deutschland/bremen-niedersachsen/niedersachsen/festival-theaterformen/festival-theaterformen-2018-watch-write-ismail-fayed-on-saigon-by-caroline-guiela-nguyen-and-les-hommes-approximatifs",
+     "2018-06-10T13:02:39+02:00"
+    ]
+   ]
+  },
   "20 Minuten": {
    "at": 1796271184.1958725,
    "results": [
@@ -6695,8 +6705,13 @@
    ]
   },
   "60 Minuten": {
-   "at": 1796745221.2629035,
+   "at": 1797023791.1930091,
    "results": [
+    [
+     "Die Möwe – Burgtheater Wien – Amelie Grashof inszeniert Tschechows Drama in der Werkstück-Reihe",
+     "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/burgtheater-wien/die-moewe-burgtheater-wien-amelie-grashof-inszeniert-tschechows-drama",
+     "2026-12-11T08:12:38+01:00"
+    ],
     [
      "Mietmarkt – TEATA im Nestroyhof Hamakon Wien – Das Institut für Medien, Politik und Theater durchleuchtet die lokale Wohnsituation",
      "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-nestroyhof-hamakom/mietmarkt-teata-wien",
@@ -7156,16 +7171,11 @@
      "Hospital der Geister – Deutsches Theater Berlin – Jan-Christoph Gockel inszeniert eine neue Version von Lars von Triers Krankenhausserie",
      "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/hospital-der-geister-deutsches-theater-berlin-jan-christoph-gockel-inszeniert-eine-neue-version-von-lars-von-triers-krankenhausserie",
      "2025-03-30T10:07:35+02:00"
-    ],
-    [
-     "Warten auf Godot – Residenztheater München – Claudia Bauer macht mit Beckett den Balanceakt zwischen Abstrusität und Komik",
-     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/warten-auf-godot-residenztheater-muenchen-claudia-bauer-macht-mit-beckett-den-balanceakt-zwischen-abstrusitaet-und-komik",
-     "2025-03-29T08:11:37+01:00"
     ]
    ]
   },
   "60 Minuten Volksbühne": {
-   "at": 1796745225.0827162,
+   "at": 1797023795.240779,
    "results": [
     [
      "Gesellschaft mit besonderer Hingabe (GmbH) – Theater Basel – Die Teams von Christoph Marthaler und vom Theater Hora vereinigen sich zu einem wunderbar schrägen Bühnen-Unternehmen",
@@ -8636,7 +8646,7 @@
    "results": []
   },
   "Black Pearl": {
-   "at": 1796745261.1385217,
+   "at": 1797023830.123564,
    "results": [
     [
      "Hillbrowification – Maxim Gorki Theater / Ruhrtriennale – Constanza Macras und das Hillbrow Theatre Project versetzen dem Tanztheater einen Energiestoß",
@@ -8646,7 +8656,7 @@
    ]
   },
   "Black Pearl Sophiensaele": {
-   "at": 1796745263.2518024,
+   "at": 1797023832.5467024,
    "results": []
   },
   "Black Pope + Furie + Yetzt": {
@@ -8682,7 +8692,7 @@
    "results": []
   },
   "Crave": {
-   "at": 1796745251.8009138,
+   "at": 1797023819.7246156,
    "results": [
     [
      "Gier:Crave – Schauspiel Frankfurt – Robert Borgmann findet schwindelerregende Bilder für Sarah Kanes Existenzschmerz",
@@ -8860,7 +8870,7 @@
    ]
   },
   "Di/STRAUSS technique": {
-   "at": 1796745205.8592389,
+   "at": 1797023783.1391308,
    "results": []
   },
   "Di/STRAUSS technique HAU": {
@@ -9212,7 +9222,7 @@
    "results": []
   },
   "Die Wildente": {
-   "at": 1796745169.1333735,
+   "at": 1797023745.6417606,
    "results": [
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
@@ -9939,11 +9949,11 @@
    "results": []
   },
   "Fiddler! One Night Only HAU": {
-   "at": 1796745175.252469,
+   "at": 1797023751.5740325,
    "results": []
   },
   "Frida Zack": {
-   "at": 1796745226.6313632,
+   "at": 1797023796.959198,
    "results": [
     [
      "Die Eroberung von Mexico – Die Salzburger Festspiele zeigen als erste szenische Produktion Wolfgang Rihms Musik-Theater in einer Inszenierung von Peter Konwitschny",
@@ -9953,7 +9963,7 @@
    ]
   },
   "Frida Zack Sophiensaele": {
-   "at": 1796745228.4735832,
+   "at": 1797023799.2629547,
    "results": []
   },
   "Fräulein Else": {
@@ -10039,8 +10049,13 @@
    "results": []
   },
   "Gier": {
-   "at": 1796745250.4363918,
+   "at": 1797023818.3056257,
    "results": [
+    [
+     "Ich lüge, um zu weinen – Kunsthalle Hamburg – Das Performance-Kollektiv SIGNA zeigt eine düstere Ausstellung zu Weiblichkeit im Rahmen des 20. Nordwind-Festivals",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/kampnagel-hamburg/ich-luege-um-zu-weinen-kunsthalle-hamburg-das-performance-kollektiv-signa-zeigt-eine-duestere-ausstellung-zu-weiblichkeit-im-rahmen-des-20-nordwind-festivals",
+     "2026-12-09T08:24:13+01:00"
+    ],
     [
      "Der Herzog & Ich – Staatstheater Meiningen – Titus Hoffmann und Christoph Zirngibl erzählen die Geschichte der \"Meininger\" als Liebeserklärung ans Theater",
      "https://nachtkritik.de/nachtkritiken/deutschland/thueringen/meiningen/staatstheater-meiningen/der-herzog-ich-staatstheater-meiningen-titus-hoffmann-und-christoph-zirngibl-erzaehlen-die-geschichte-der-meininger-als-liebeserklaerung-ans-theater",
@@ -10072,7 +10087,7 @@
      "2026-12-05T00:12:36+01:00"
     ],
     [
-     "Guten Abend, Herr Morgan! – Theater in der Josefstadt Wien – Ruth Brauer-Kvam inszeniert das Theaterdebüt von Teresa Präauer",
+     "Guten Abend, Herr Morgan! – Theater in der Josefstadt Wien – Ruth Brauer-Kvam inszeniert das neue Stück von Teresa Präauer",
      "https://nachtkritik.de/nachtkritiken/oesterreich/wien-niederoesterreich/wien/theater-in-der-josefstadt-wien/guten-abend-herr-morgan-theater-in-der-josefstadt-wien-ruth-brauer-kvam-inszeniert-das-theaterdebuet-von-teresa-praeauer",
      "2026-12-04T08:30:09+01:00"
     ],
@@ -10340,36 +10355,11 @@
      "Fremde Sonne II und III – Schauspielhaus Hamburg – Karin Beier und Roland Schimmelpfennig legen die nächsten Folgen ihrer Antiken-Serie vor",
      "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/deutsches-schauspielhaus-hamburg/fremde-sonne-ii-und-iii-schauspielhaus-hamburg-karin-beier-und-roland-schimmelpfennig-legen-die-naechsten-folgen-ihrer-antiken-serie-vor",
      "2026-09-28T09:39:32+02:00"
-    ],
-    [
-     "Die Dreigroschenoper – Residenztheater München – Philipp Stölzl zelebriert Kurt Weills Musik und grenzt sich von der Oper ab",
-     "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/residenztheater/die-dreigroschenoper-residenztheater-muenchen-philipp-stoelzl-macht-dem-oktoberfest-mit-brecht-weill-haupmann-konkurrenz",
-     "2026-09-28T07:48:44+02:00"
-    ],
-    [
-     "Tag und Nacht – Schauspiel Köln – Lily Sykes inszeniert die Uraufführung des neuen Stücks von Roland Schimmelpfennig",
-     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/koeln/schauspiel-koeln/tag-und-nacht-schauspiel-koeln-lily-sykes-inszeniert-die-urauffuehrung-des-neuen-stuecks-von-roland-schimmelpfennig",
-     "2026-09-28T07:12:59+02:00"
-    ],
-    [
-     "Neuer Versuch – Staatsschauspiel Dresden – Clément und Guillaume Papachristou bringen die Unterschiede von behinderten und nichtbehinderten Menschen zum Tanzen",
-     "https://nachtkritik.de/nachtkritiken/deutschland/sachsen/dresden/staatsschauspiel-dresden/neuer-versuch-staatsschauspiel-dresden-clement-und-guillaume-papachristou-bringen-die-unterschiede-von-behinderten-und-nichtbehinderten-menschen-zum-tanzen",
-     "2026-09-27T09:02:47+02:00"
-    ],
-    [
-     "Deutscher Herbst – Ruhrtriennale – Christopher Rüping assoziiert sich durch einen Gehörgang",
-     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/ruhrtriennale/deutscher-herbst-ruhrtriennale-christopher-rueping-assoziiert-sich-durch-einen-gehoergang",
-     "2026-09-27T07:43:59+02:00"
-    ],
-    [
-     "Thyestes – Mecklenburgisches Staatstheater – Joanna Lewicka gibt ihren Einstand als Schweriner Schauspieldirektorin mit Senecas düsterem Bruderkampf",
-     "https://nachtkritik.de/nachtkritiken/deutschland/mecklenburg-vorpommern/schwerin/mecklenburgisches-staatstheater-schwerin/thyestes-mecklenburgisches-staatstheater-joanna-lewicka-gibt-ihren-einstand-als-schweriner-schauspieldirektorin-mit-senecas-duesterem-bruderkampf",
-     "2026-09-26T09:59:04+02:00"
     ]
    ]
   },
   "Gier Deutsches Theater": {
-   "at": 1796745273.6898506,
+   "at": 1797023845.9568417,
    "results": [
     [
      "Der Herzog & Ich – Staatstheater Meiningen – Titus Hoffmann und Christoph Zirngibl erzählen die Geschichte der \"Meininger\" als Liebeserklärung ans Theater",
@@ -10717,11 +10707,11 @@
    "results": []
   },
   "Hanako Hayakawa": {
-   "at": 1796745151.420395,
+   "at": 1797023727.4449885,
    "results": []
   },
   "Hanako Hayakawa Sophiensaele": {
-   "at": 1796745153.0671642,
+   "at": 1797023729.493056,
    "results": []
   },
   "Hansel and Gretel": {
@@ -11616,7 +11606,7 @@
    ]
   },
   "KIDS HAU": {
-   "at": 1796745170.3138983,
+   "at": 1797023745.9144416,
    "results": [
     [
      "Der kleine Prinz / Kleine Prinzen – Schauspielhaus Zürich & Theater Basel – Antú Romero Nunes erkundet den berühmten Stoff von Antoine de Saint-Exupéry",
@@ -12014,7 +12004,7 @@
    ]
   },
   "Kintsugi Chamäleon": {
-   "at": 1796745279.7236297,
+   "at": 1797023898.4891646,
    "results": []
   },
   "Kolonialismus erinnern. Vom Konzept zum Ort": {
@@ -12047,8 +12037,13 @@
    "results": []
   },
   "LLL": {
-   "at": 1796745222.0141501,
+   "at": 1797023793.1271398,
    "results": [
+    [
+     "Ich lüge, um zu weinen – Kunsthalle Hamburg – Das Performance-Kollektiv SIGNA zeigt eine düstere Ausstellung zu Weiblichkeit im Rahmen des 20. Nordwind-Festivals",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/kampnagel-hamburg/ich-luege-um-zu-weinen-kunsthalle-hamburg-das-performance-kollektiv-signa-zeigt-eine-duestere-ausstellung-zu-weiblichkeit-im-rahmen-des-20-nordwind-festivals",
+     "2026-12-09T08:24:13+01:00"
+    ],
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
      "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/essen/schauspiel-essen/die-wildente-schauspiel-essen-selen-kara-begibt-sich-mit-einem-glaenzenden-ensemble-auf-die-spur-der-lebensluegen-im-ibsen-klassiker",
@@ -12388,17 +12383,17 @@
      "Berlin Alexanderplatz – Sebastian Hartmann erzählt Alfred Döblins Roman am Deutschen Theater Berlin als totentänzerische Passionsgeschichte",
      "https://nachtkritik.de/nachtkritiken/deutschland/berlin-brandenburg/berlin/deutsches-theater-berlin/berlin-alexanderplatz-sebastian-hartmann-inzeniert-alfred-doeblins-roman-am-deutschen-theater-als-totentanz-und-passionsgeschichte",
      "2016-05-12T23:23:00+02:00"
-    ],
-    [
-     "Die Borderline Prozession – Im Megastore in Dortmund kreiert Kay Voges eine fazsinierende und überfordernde Gesamtkunstwerkwelt",
-     "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/dortmund/theater-dortmund/die-borderline-prozession-im-megastore-in-dortmund-kreiert-kay-voges-eine-netzhaut-wie-videokamera-ueberfordernde-gesamtkunstwerkwelt",
-     "2016-04-15T22:14:56+02:00"
     ]
    ]
   },
   "LLL HAU": {
-   "at": 1796745241.88562,
+   "at": 1797023814.8635356,
    "results": [
+    [
+     "Ich lüge, um zu weinen – Kunsthalle Hamburg – Das Performance-Kollektiv SIGNA zeigt eine düstere Ausstellung zu Weiblichkeit im Rahmen des 20. Nordwind-Festivals",
+     "https://nachtkritik.de/nachtkritiken/deutschland/hamburg-schleswig-holstein/hamburg/kampnagel-hamburg/ich-luege-um-zu-weinen-kunsthalle-hamburg-das-performance-kollektiv-signa-zeigt-eine-duestere-ausstellung-zu-weiblichkeit-im-rahmen-des-20-nordwind-festivals",
+     "2026-12-09T08:24:13+01:00"
+    ],
     [
      "Die Wildente – Schauspiel Essen – Selen Kara begibt sich mit einem glänzenden Ensemble auf die Spur der Lebenslügen im Ibsen-Klassiker",
      "https://nachtkritik.de/nachtkritiken/deutschland/nordrhein-westfalen/essen/schauspiel-essen/die-wildente-schauspiel-essen-selen-kara-begibt-sich-mit-einem-glaenzenden-ensemble-auf-die-spur-der-lebensluegen-im-ibsen-klassiker",
@@ -14362,7 +14357,7 @@
    "results": []
   },
   "Reading List Berlin": {
-   "at": 1796745211.7872283,
+   "at": 1797023781.6083524,
    "results": [
     [
      "De Profundis – Berliner Ensemble – Jens Harzer debütiert am BE mit einem Liebesbrief von Oscar Wilde, inszeniert von BE-Intendant Oliver Reese",
@@ -14372,7 +14367,7 @@
    ]
   },
   "Reading List Berlin Volksbühne": {
-   "at": 1796745218.2341814,
+   "at": 1797023788.3557417,
    "results": []
   },
   "Rome with Kirill Petrenko and Ottorino Respighi": {
@@ -14380,7 +14375,7 @@
    "results": []
   },
   "SEASON FINALE": {
-   "at": 1796745199.7549138,
+   "at": 1797023753.3358471,
    "results": [
     [
      "Bark of Millions – Berliner Festspiele – Taylor Mac und Matt Ray besingen und beschwören in 55 Songs den queeren Geist",
@@ -14395,7 +14390,7 @@
    ]
   },
   "SEASON FINALE Sophiensaele": {
-   "at": 1796745201.6263583,
+   "at": 1797023755.2170706,
    "results": []
   },
   "SPK + ALVAR": {
@@ -14497,19 +14492,19 @@
    ]
   },
   "Sick and Tired": {
-   "at": 1796745201.1367145,
+   "at": 1797023771.899877,
    "results": []
   },
   "Sick and Tired English Theatre": {
-   "at": 1796745227.6540256,
+   "at": 1797023800.7365122,
    "results": []
   },
   "Siegmar Zacharias": {
-   "at": 1796745243.5206845,
+   "at": 1797023801.8169265,
    "results": []
   },
   "Siegmar Zacharias Sophiensaele": {
-   "at": 1796745245.266025,
+   "at": 1797023804.28788,
    "results": []
   },
   "Simone Dede Ayivi & Kompliz*innen": {
@@ -14565,7 +14560,7 @@
    "results": []
   },
   "The Farndale Avenue ... Production of Macbeth": {
-   "at": 1796745277.4422169,
+   "at": 1797023848.192518,
    "results": []
   },
   "The Flying Dutchman": {
@@ -15099,6 +15094,10 @@
    "at": 1796054561.8364515,
    "results": []
   },
+  "psych / cumbia / latin funk, bln) + Chow Chow Disco (disco/funk/glam/bln": {
+   "at": 1797023959.477678,
+   "results": []
+  },
   "punkrock, NL) + GOOD VIEWS, BAD NEWS (punkrock, BLN": {
    "at": 1796478276.8007073,
    "results": []
@@ -15108,7 +15107,7 @@
    "results": []
   },
   "read the room mit ana teixeira pinto the world ends masculinity": {
-   "at": 1796745291.5386808,
+   "at": 1797023854.8761868,
    "results": []
   },
   "read the room mit ana teixeira pinto the world ends masculinity Volksbühne": {
