@@ -155,7 +155,7 @@
  {
   "kind": "theatre",
   "venue": "Sophiensæle",
-  "title": "Siegmar Zacharias: How do we work through conflict?",
+  "title": "Siegmar Zacharias: How do we work through conflict",
   "url": "https://tanztage.sophiensaele.com/en/stueck/siegmar-zacharias-how-do-we-work-through-conflict",
   "opens": "2027-01-19",
   "aliases": []
@@ -267,14 +267,6 @@
  },
  {
   "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Joseph Beuys",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/joseph-beuys/",
-  "opens": "2024-04-12",
-  "aliases": []
- },
- {
-  "kind": "expo",
   "venue": "Neue Nationalgalerie",
   "title": "Christoph Schlingensief. Deutschlandsuche ’99",
   "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/christoph-schlingensief-deutschlandsuche-99/",
@@ -283,34 +275,10 @@
  },
  {
   "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Shilpa Gupta",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/shilpa-gupta/",
-  "opens": "2026-03-27",
-  "aliases": []
- },
- {
-  "kind": "expo",
   "venue": "Neue Nationalgalerie",
   "title": "Ruin and Rush",
   "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/ruin-and-rush/",
   "opens": "2026-04-25",
-  "aliases": []
- },
- {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/chanel-commission-lina-lapelyte-we-make-years-out-of-hours/",
-  "opens": "2026-05-01",
-  "aliases": []
- },
- {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "[ materialistin ]",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/materialistin/",
-  "opens": "2026-07-03",
   "aliases": []
  },
  {
@@ -333,7 +301,7 @@
   "kind": "expo",
   "venue": "Neue Nationalgalerie",
   "title": "Maurizio Cattelan. NIGHT",
-  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/maurizio-cattelan-night/",
+  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/current/",
   "opens": "2026-09-10",
   "aliases": []
  },
@@ -343,14 +311,6 @@
   "title": "Kreuzberg",
   "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/ausstellungen/kreuzberg",
   "opens": "2026-09-10",
-  "aliases": []
- },
- {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Ryuichi Sakamoto",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/ryuichi-sakamoto/",
-  "opens": "2026-09-11",
   "aliases": []
  },
  {
@@ -387,14 +347,6 @@
  },
  {
   "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Next Door",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/next-door/",
-  "opens": "2026-10-09",
-  "aliases": []
- },
- {
-  "kind": "expo",
   "venue": "Gropius Bau",
   "title": "Christoph Schlingensief",
   "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2026/ausstellungen/christoph-schlingensief",
@@ -419,14 +371,6 @@
  },
  {
   "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Sophie Calle",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/sophie-calle/",
-  "opens": "2026-11-13",
-  "aliases": []
- },
- {
-  "kind": "expo",
   "venue": "Neue Nationalgalerie",
   "title": "Ulay, Ulay & Abramović",
   "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/ulay-ulay-abramovic/",
@@ -439,14 +383,6 @@
   "title": "Marek Janowski conducts Bruckner’s Eighth",
   "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57074/",
   "opens": "2026-12-10",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Chamäleon Berlin",
-  "title": "Kintsugi",
-  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
-  "opens": "2026-12-11",
   "aliases": []
  },
  {
@@ -465,6 +401,24 @@
   "venue": "Deutsche Oper Berlin",
   "title": "La bohème",
   "url": "https://deutscheoperberlin.de/en_EN/production/la-boheme.1385732",
+  "opens": "2026-12-11",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Orpheus in the Underworld",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
+  "opens": "2026-12-11",
+  "aliases": [
+   "Orpheus in der Unterwelt"
+  ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Staatsballett Berlin",
+  "title": "2 Chapters Love",
+  "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html",
   "opens": "2026-12-11",
   "aliases": []
  },
@@ -489,9 +443,25 @@
  },
  {
   "kind": "theatre",
+  "venue": "Volksbühne",
+  "title": "House of Hopes",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261212-1930/",
+  "opens": "2026-12-12",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Maxim Gorki Theater",
   "title": "Back to the Present. New Version",
   "url": "https://www.gorki.de/en/back-to-the-present",
+  "opens": "2026-12-12",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Chamäleon Berlin",
+  "title": "Kintsugi",
+  "url": "https://chamaeleonberlin.com/en/shows/kintsugi-berlin/",
   "opens": "2026-12-12",
   "aliases": []
  },
@@ -534,11 +504,14 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "House of Hopes",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261213-1800/",
+  "venue": "Deutsches Theater",
+  "title": "Kabale und Liebe (Intrigue and Love)",
+  "url": "https://www.deutschestheater.de/en/program/productions/kabale-und-liebe",
   "opens": "2026-12-13",
-  "aliases": []
+  "aliases": [
+   "Kabale und Liebe",
+   "Intrigue and Love"
+  ]
  },
  {
   "kind": "theatre",
@@ -555,17 +528,6 @@
   "url": "https://www.volksbuehne-berlin.de/en/productions/mononoke/20261215-1930/",
   "opens": "2026-12-15",
   "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Kabale und Liebe (Intrigue and Love)",
-  "url": "https://www.deutschestheater.de/en/program/productions/kabale-und-liebe",
-  "opens": "2026-12-15",
-  "aliases": [
-   "Kabale und Liebe",
-   "Intrigue and Love"
-  ]
  },
  {
   "kind": "theatre",
@@ -609,14 +571,6 @@
   "venue": "HAU Hebbel am Ufer",
   "title": "BODEN",
   "url": "https://www.hebbel-am-ufer.de/en/programme/pdetail/sophie-yukiko-zoe-boden/",
-  "opens": "2026-12-17",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Rosa L.",
-  "url": "https://www.deutschestheater.de/en/program/productions/rosa-l",
   "opens": "2026-12-17",
   "aliases": []
  },
@@ -691,10 +645,10 @@
  },
  {
   "kind": "theatre",
-  "venue": "Staatsballett Berlin",
-  "title": "2 Chapters Love",
-  "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html",
-  "opens": "2026-12-18",
+  "venue": "Volksbühne",
+  "title": "Fräulein Else",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/fraeulein-else/20261219-1930/",
+  "opens": "2026-12-19",
   "aliases": []
  },
  {
@@ -775,7 +729,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Poledance (Emo Rock, Alternative Pop) + Milo030 (Alternative Rock)",
-  "url": "https://www.schokoladen-mitte.de/?page=2#e20261222",
+  "url": "https://www.schokoladen-mitte.de/#e20261222",
   "opens": "2026-12-22",
   "aliases": [
    "Poledance",
@@ -846,17 +800,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Berliner Ensemble",
-  "title": "Die Dreigroschenoper (The Threepenny Opera)",
-  "url": "https://www.berliner-ensemble.de/en/inszenierung/die-dreigroschenoper",
-  "opens": "2026-12-28",
-  "aliases": [
-   "Die Dreigroschenoper",
-   "The Threepenny Opera"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Volksbühne",
   "title": "Spooky Paradise",
   "url": "https://www.volksbuehne-berlin.de/en/productions/spooky-paradise/20261228-1930/",
@@ -876,11 +819,14 @@
  },
  {
   "kind": "theatre",
-  "venue": "Schaubühne",
-  "title": "Antigone. Der Abschied",
-  "url": "https://www.schaubuehne.de/en/produktionen/antigone-der-abschied.html?ID_Vorstellung=7302&m=398",
+  "venue": "Berliner Ensemble",
+  "title": "Die Dreigroschenoper (The Threepenny Opera)",
+  "url": "https://www.berliner-ensemble.de/en/inszenierung/die-dreigroschenoper",
   "opens": "2026-12-29",
-  "aliases": []
+  "aliases": [
+   "Die Dreigroschenoper",
+   "The Threepenny Opera"
+  ]
  },
  {
   "kind": "theatre",
@@ -906,14 +852,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Volksbühne",
-  "title": "Fräulein Else",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/fraeulein-else/20261231-1900/",
-  "opens": "2026-12-31",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Chamäleon Berlin",
   "title": "New Year’s Eve at Chamäleon",
   "url": "https://chamaeleonberlin.com/en/shows/new-years-eve-at-chamaeleon-berlin/",
@@ -922,18 +860,8 @@
  },
  {
   "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Orpheus in the Underworld",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
-  "opens": "2026-12-31",
-  "aliases": [
-   "Orpheus in der Unterwelt"
-  ]
- },
- {
-  "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Van Urst/Fevering (indie/post-punk) + Third Lung (weirdo mutant punk) + Big Gainer (synth-punk) live",
+  "title": "Van Urst x Fevering & Co (cover set!) + Third Lung (weirdo mutant punk) + Big Gainer (synth-punk) live",
   "url": "https://www.schokoladen-mitte.de/?page=2#e20261231",
   "opens": "2026-12-31",
   "aliases": []
@@ -1314,6 +1242,14 @@
  },
  {
   "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Rosa L.",
+  "url": "https://www.deutschestheater.de/en/program/productions/rosa-l",
+  "opens": "2027-01-21",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
   "venue": "Sophiensæle",
   "title": "Johhan Rosenberg: TRIBUNAL",
   "url": "https://tanztage.sophiensaele.com/en/stueck/tribunal",
@@ -1417,12 +1353,12 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "knitting (indie-rock, can)",
+  "title": "knitting (indie-rock, can) & Blick (dream-pop / post-punk, bln/swe)",
   "url": "https://www.schokoladen-mitte.de/?page=4#e20270125",
   "opens": "2027-01-25",
   "aliases": [
    "knitting",
-   "indie-rock, can"
+   "indie-rock, can) & Blick (dream-pop / post-punk, bln/swe"
   ]
  },
  {
@@ -1546,12 +1482,12 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Whippets (grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln)",
+  "title": "Whippets (grunge-gaze / garage-post-punk, us) & ZIGARETTI (dadaistic post-punk, bln)",
   "url": "https://www.schokoladen-mitte.de/?page=4#e20270130",
   "opens": "2027-01-30",
   "aliases": [
    "Whippets",
-   "grunge-gaze / garage-post-punk, us) & & ZIGARETTI (dadaistic post-punk, bln"
+   "grunge-gaze / garage-post-punk, us) & ZIGARETTI (dadaistic post-punk, bln"
   ]
  },
  {
@@ -1798,7 +1734,7 @@
   "kind": "theatre",
   "venue": "Schokoladen",
   "title": "Alien Chicks (post-punk/london) + Bellevue Blood (alt-indie)",
-  "url": "https://www.schokoladen-mitte.de/?page=6#e20270217",
+  "url": "https://www.schokoladen-mitte.de/?page=5#e20270217",
   "opens": "2027-02-17",
   "aliases": [
    "Alien Chicks",
@@ -1816,12 +1752,12 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "The Klittens (post-punk, nl)",
+  "title": "The Klittens (post-punk, nl) & Matching Outfits (indie-pop, bln)",
   "url": "https://www.schokoladen-mitte.de/?page=6#e20270218",
   "opens": "2027-02-18",
   "aliases": [
    "The Klittens",
-   "post-punk, nl"
+   "post-punk, nl) & Matching Outfits (indie-pop, bln"
   ]
  },
  {
@@ -1869,6 +1805,17 @@
   "url": "https://www.schokoladen-mitte.de/?page=6#e20270223",
   "opens": "2027-02-23",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Schokoladen",
+  "title": "Coup Dur (twist-twee-pop / jangle-indie, bel/fr) & Luna Vega (kraut-wave, le/bln)",
+  "url": "https://www.schokoladen-mitte.de/?page=6#e20270224",
+  "opens": "2027-02-24",
+  "aliases": [
+   "Coup Dur",
+   "twist-twee-pop / jangle-indie, bel/fr) & Luna Vega (kraut-wave, le/bln"
+  ]
  },
  {
   "kind": "theatre",
@@ -2071,17 +2018,9 @@
  },
  {
   "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Huma Bhabha",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/huma-bhabha/",
-  "opens": "2027-03-19",
-  "aliases": []
- },
- {
-  "kind": "expo",
   "venue": "Gropius Bau",
-  "title": "Wenn ich an Deutschland denke*",
-  "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2027/ausstellungen/wenn-ich-an-deutschland-denke",
+  "title": "Deutschland und Ich",
+  "url": "https://www.berlinerfestspiele.de/en/gropius-bau/programm/2027/ausstellungen/deutschland-und-ich",
   "opens": "2027-03-19",
   "aliases": []
  },
@@ -2151,12 +2090,12 @@
  {
   "kind": "theatre",
   "venue": "Schokoladen",
-  "title": "Desperate Journalist (post-punk/indie-rock, london)",
+  "title": "Desperate Journalist (post-punk/indie-rock, london) + Shoun Shoun (art-rock, bristol)",
   "url": "https://www.schokoladen-mitte.de/?page=7#e20270327",
   "opens": "2027-03-27",
   "aliases": [
    "Desperate Journalist",
-   "post-punk/indie-rock, london"
+   "post-punk/indie-rock, london) + Shoun Shoun (art-rock, bristol"
   ]
  },
  {
@@ -2441,14 +2380,6 @@
   ]
  },
  {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "CHANEL Commission: Firelei Baez",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/chanel-commission-firelei-baez/",
-  "opens": "2027-04-30",
-  "aliases": []
- },
- {
   "kind": "theatre",
   "venue": "Deutsche Oper Berlin",
   "title": "Turandot",
@@ -2512,14 +2443,6 @@
    "Naima Bock",
    "indie-folk/uk"
   ]
- },
- {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Emily Carr",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/emily-carr/",
-  "opens": "2027-05-14",
-  "aliases": []
  },
  {
   "kind": "theatre",
@@ -2633,14 +2556,6 @@
   "venue": "Staatsballett Berlin",
   "title": "Der Liebhaber",
   "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/der-liebhaber-en/350.html",
-  "opens": "2027-06-05",
-  "aliases": []
- },
- {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "14th Berlin Biennale for Contemporary Art",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/14th-berlin-biennale-for-contemporary-art/",
   "opens": "2027-06-05",
   "aliases": []
  },
@@ -2799,12 +2714,15 @@
   "aliases": []
  },
  {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Hans Op de Beeck",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/hans-op-de-beeck/",
-  "opens": "2027-09-03",
-  "aliases": []
+  "kind": "theatre",
+  "venue": "Schokoladen",
+  "title": "RATSALAD. (WESTERN AUSTRALIAN PUB PUNK)",
+  "url": "https://www.schokoladen-mitte.de/?page=8#e20270727",
+  "opens": "2027-07-27",
+  "aliases": [
+   "RATSALAD.",
+   "WESTERN AUSTRALIAN PUB PUNK"
+  ]
  },
  {
   "kind": "expo",
@@ -2840,14 +2758,6 @@
  },
  {
   "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Cosima von Bonin",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/cosima-von-bonin/",
-  "opens": "2027-10-08",
-  "aliases": []
- },
- {
-  "kind": "expo",
   "venue": "KW Institute for Contemporary Art",
   "title": "Vlassis Caniaris — Red Carnations",
   "url": "https://www.kw-berlin.de/en/exhibitions/vlassis-caniaris-red-carnations",
@@ -2871,26 +2781,10 @@
   "aliases": []
  },
  {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Taryn Simon",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/taryn-simon/",
-  "opens": "2027-11-05",
-  "aliases": []
- },
- {
-  "kind": "expo",
-  "venue": "Hamburger Bahnhof",
-  "title": "Ailbhe Ní Bhriain",
-  "url": "https://www.smb.museum/en/museums-institutions/hamburger-bahnhof/exhibitions/detail/ailbhe-ni-bhriain/",
-  "opens": "2027-12-03",
-  "aliases": []
- },
- {
   "kind": "theatre",
   "venue": "Volksbühne",
   "title": "CURSED – a preinvented world.",
-  "url": "https://www.volksbuehne-berlin.de/en/productions/cursed-a-preinvented-world/20261210-1900/",
+  "url": "https://www.volksbuehne-berlin.de/en/productions/cursed-a-preinvented-world/20261211-1900/",
   "opens": null,
   "aliases": []
  },
