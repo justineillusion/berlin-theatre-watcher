@@ -261,7 +261,7 @@
   "kind": "expo",
   "venue": "Neue Nationalgalerie",
   "title": "Extreme Tension. Art between Politics and Society",
-  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/extreme-tension-art-between-politics-and-society/",
+  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/current/",
   "opens": "2023-11-18",
   "aliases": []
  },
@@ -301,7 +301,7 @@
   "kind": "expo",
   "venue": "Neue Nationalgalerie",
   "title": "Maurizio Cattelan. NIGHT",
-  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/current/",
+  "url": "https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/exhibitions/detail/maurizio-cattelan-night/",
   "opens": "2026-09-10",
   "aliases": []
  },
@@ -387,62 +387,6 @@
  },
  {
   "kind": "theatre",
-  "venue": "Deutsches Theater",
-  "title": "Heimsuchung (Visitation)",
-  "url": "https://www.deutschestheater.de/en/program/productions/heimsuchung",
-  "opens": "2026-12-11",
-  "aliases": [
-   "Heimsuchung",
-   "Visitation"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Deutsche Oper Berlin",
-  "title": "La bohème",
-  "url": "https://deutscheoperberlin.de/en_EN/production/la-boheme.1385732",
-  "opens": "2026-12-11",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Komische Oper Berlin",
-  "title": "Orpheus in the Underworld",
-  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
-  "opens": "2026-12-11",
-  "aliases": [
-   "Orpheus in der Unterwelt"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Staatsballett Berlin",
-  "title": "2 Chapters Love",
-  "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html",
-  "opens": "2026-12-11",
-  "aliases": []
- },
- {
-  "kind": "theatre",
-  "venue": "Schokoladen",
-  "title": "Wood In Di Fire (rocksteady / reggae / jamaican jazz)",
-  "url": "https://www.schokoladen-mitte.de/#e20261211",
-  "opens": "2026-12-11",
-  "aliases": [
-   "Wood In Di Fire",
-   "rocksteady / reggae / jamaican jazz"
-  ]
- },
- {
-  "kind": "theatre",
-  "venue": "Urban Spree",
-  "title": "KOROWA — A Night of Live & Dark Sounds",
-  "url": "https://www.urbanspree.com/program/concerts/korowa-—-a-night-of-live-and-dark-sounds.html",
-  "opens": "2026-12-11",
-  "aliases": []
- },
- {
-  "kind": "theatre",
   "venue": "Volksbühne",
   "title": "House of Hopes",
   "url": "https://www.volksbuehne-berlin.de/en/productions/house-of-hopes/20261212-1930/",
@@ -512,6 +456,14 @@
    "Kabale und Liebe",
    "Intrigue and Love"
   ]
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsche Oper Berlin",
+  "title": "La bohème",
+  "url": "https://deutscheoperberlin.de/en_EN/production/la-boheme.1385732",
+  "opens": "2026-12-13",
+  "aliases": []
  },
  {
   "kind": "theatre",
@@ -640,6 +592,14 @@
   "venue": "Komische Oper Berlin",
   "title": "Madama Butterfly",
   "url": "https://www.komische-oper-berlin.de/en/what/a-z/madama-butterfly/",
+  "opens": "2026-12-18",
+  "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Staatsballett Berlin",
+  "title": "2 Chapters Love",
+  "url": "https://www.staatsballett-berlin.de/en/spielplan/event-detail/stid/2-chapters-love-en/63.html",
   "opens": "2026-12-18",
   "aliases": []
  },
@@ -857,6 +817,16 @@
   "url": "https://chamaeleonberlin.com/en/shows/new-years-eve-at-chamaeleon-berlin/",
   "opens": "2026-12-31",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Komische Oper Berlin",
+  "title": "Orpheus in the Underworld",
+  "url": "https://www.komische-oper-berlin.de/en/what/a-z/orpheus-in-the-underworld/",
+  "opens": "2026-12-31",
+  "aliases": [
+   "Orpheus in der Unterwelt"
+  ]
  },
  {
   "kind": "theatre",
@@ -1090,6 +1060,17 @@
   "url": "https://www.volksbuehne-berlin.de/en/productions/prick-prick-boom/20270114-2000/",
   "opens": "2027-01-14",
   "aliases": []
+ },
+ {
+  "kind": "theatre",
+  "venue": "Deutsches Theater",
+  "title": "Heimsuchung (Visitation)",
+  "url": "https://www.deutschestheater.de/en/program/productions/heimsuchung",
+  "opens": "2027-01-14",
+  "aliases": [
+   "Heimsuchung",
+   "Visitation"
+  ]
  },
  {
   "kind": "theatre",
